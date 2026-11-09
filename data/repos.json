@@ -3,14 +3,6 @@
   "note": "Registry of the @perrylink dsh plugin ecosystem (99 plugin repos + this kit). Star counts re-read on 2026-10-19; `status` re-derived on 2026-10-31. `status` is the maintenance state: active, frozen (no new features, only real breakages fixed), retired (npm-deprecated). The roster rule is the same one plugins.txt uses: `dsh.bundle.patch` declared, published, and not retired.",
   "repos": [
     {
-      "name": "dsh-scaffold",
-      "github": "https://github.com/PerryLink/dsh-scaffold",
-      "group": "基建",
-      "role": "infra",
-      "star": 1,
-      "status": "active"
-    },
-    {
       "name": "dsh-check-pack",
       "github": "https://github.com/PerryLink/dsh-check-pack",
       "group": "质量",

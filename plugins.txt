@@ -129,6 +129,5 @@ dsh-translate
 dsh-check-pack
 dsh-github-bot
 dsh-clinic
-dsh-scaffold
 dsh-security-pack
 dsh-dida

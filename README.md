@@ -162,7 +162,6 @@ This project is part of the DeepSeek Harness plugin family from [PerryLink](http
 | **[dsh-pleading-draft](https://github.com/PerryLink/dsh-pleading-draft)** |  |
 | **[dsh-clinic](https://github.com/PerryLink/dsh-clinic)** |  |
 | **[dsh-primer](https://github.com/PerryLink/dsh-primer)** |  |
-| **[dsh-scaffold](https://github.com/PerryLink/dsh-scaffold)** |  |
 | **[dsh-codemod](https://github.com/PerryLink/dsh-codemod)** |  |
 | **[dsh-policy-brief-draft](https://github.com/PerryLink/dsh-policy-brief-draft)** |  |
 | **[dsh-power-loss-split](https://github.com/PerryLink/dsh-power-loss-split)** |  |
