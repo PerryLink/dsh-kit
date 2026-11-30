@@ -4,7 +4,7 @@ Resumen: Installer, parity gate and maintenance surface for the PerryLink DSH pl
 
 Esta página es una entrada localizada; la documentación técnica completa está en el README en inglés.
 
-[English](README.md) · [简体中文](README-zh.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
+[English](README.md) · [简体中文](README.zh.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 ## Docs
 
