@@ -1,34 +1,34 @@
 {
   "schema": "dsh-family/2",
-  "generatedAt": "2026-11-30T13:11:52.041Z",
+  "generatedAt": "2026-11-30T13:28:10.937Z",
   "generatedBy": "dsh-kit/scripts/gen-family.mjs",
   "note": "Full-family registry. Install rosters remain plugins.txt (mainline) and plugins-domain.txt (opt-in); data/repos.json remains the legacy curated roster view.",
   "workspace": "/mnt/d/Projects/dsh/plugins",
   "npmSnapshot": "2026-11-30T13:11:52.038Z",
   "counts": {
-    "entries": 178,
+    "entries": 183,
     "external": 5,
     "byKind": {
-      "plugin": 159,
+      "plugin": 164,
       "infra": 14,
       "workspace": 4,
       "registry": 1
     },
     "byTier": {
-      "U": 76,
+      "U": 81,
       "DOM": 62,
       "UI": 22,
       "INF": 18
     },
     "byStatus": {
-      "active": 167,
+      "active": 172,
       "frozen": 8,
       "retired": 3
     },
     "byInstallScope": {
       "domain": 15,
       "mainline-opt-in": 53,
-      "none": 54,
+      "none": 59,
       "mainline-default": 45,
       "catalog-only": 9,
       "domain-opt-in": 2
@@ -37,24 +37,29 @@
     "npmProvenance": 150,
     "npmUnpublished": [
       "dsh-catalog",
+      "dsh-decision-record",
+      "dsh-install-audit",
+      "dsh-install-ledger",
       "dsh-plugin-certification",
+      "dsh-plugin-ci",
       "dsh-plugin-upgrade-016",
       "dsh-research-bench",
+      "dsh-review-lenses",
       "dsh-skill-pack-security",
       "dsh-security-pack"
     ],
     "drift": {
-      "sync": 151,
-      "behind": 14,
-      "none": 6,
+      "sync": 152,
+      "behind": 13,
+      "none": 11,
       "ahead": 6,
       "no-npm": 1
     },
     "craft": {
-      "agents": 97,
+      "agents": 170,
       "lint": 64,
       "coverage": 34,
-      "check": 11,
+      "check": 70,
       "socialPreview": 0,
       "withBigFiles": 82
     }
@@ -87,16 +92,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "1aff3ed",
-        "lastCommit": "2026-11-23T00:08:50+08:00"
+        "head": "6a52c88",
+        "lastCommit": "2026-11-30T21:26:58+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -191,16 +196,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "c00c51b",
-        "lastCommit": "2026-11-23T00:08:13+08:00"
+        "head": "40008dc",
+        "lastCommit": "2026-11-30T21:19:11+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -242,16 +247,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "77de3d4",
-        "lastCommit": "2026-11-23T00:08:23+08:00"
+        "head": "4e98878",
+        "lastCommit": "2026-11-30T21:27:08+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -346,16 +351,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "490f19c",
-        "lastCommit": "2026-11-23T00:12:07+08:00"
+        "head": "034b82e",
+        "lastCommit": "2026-11-30T21:27:15+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -559,16 +564,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "c5be27e",
-        "lastCommit": "2026-11-22T23:59:37+08:00"
+        "head": "e50a875",
+        "lastCommit": "2026-11-30T21:15:32+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -875,11 +880,11 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "b3e1efc",
-        "lastCommit": "2026-11-21T18:43:00+08:00"
+        "head": "16c269e",
+        "lastCommit": "2026-11-30T21:27:05+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": false,
         "test": false,
@@ -924,16 +929,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "2ab670c",
-        "lastCommit": "2026-11-23T00:53:48+08:00"
+        "head": "fed4445",
+        "lastCommit": "2026-11-30T21:27:09+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 6,
         "readmeLanguages": 5,
         "locales": 2,
@@ -977,11 +982,11 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "73e0a4e",
-        "lastCommit": "2026-11-23T00:04:13+08:00"
+        "head": "8221b51",
+        "lastCommit": "2026-11-30T21:27:15+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": false,
         "test": false,
@@ -1082,17 +1087,17 @@
       "localVersion": "0.2.4",
       "git": {
         "branch": "main",
-        "dirty": 8,
-        "head": "697ddf2",
-        "lastCommit": "2026-11-23T00:47:59+08:00"
+        "dirty": 0,
+        "head": "363848d",
+        "lastCommit": "2026-11-30T21:26:59+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -1136,16 +1141,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "e7567f0",
-        "lastCommit": "2026-11-23T00:06:58+08:00"
+        "head": "acaf44e",
+        "lastCommit": "2026-11-30T21:19:12+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -1390,16 +1395,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "b629616",
-        "lastCommit": "2026-11-23T00:47:59+08:00"
+        "head": "210223e",
+        "lastCommit": "2026-11-30T21:26:58+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": true,
-        "check": false,
+        "check": true,
         "ciWorkflows": 5,
         "readmeLanguages": 5,
         "locales": 2,
@@ -1494,16 +1499,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "b54fc6c",
-        "lastCommit": "2026-11-23T00:14:14+08:00"
+        "head": "4fd07e2",
+        "lastCommit": "2026-11-30T21:27:09+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -1600,11 +1605,11 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "e04ff20",
-        "lastCommit": "2026-11-23T00:15:51+08:00"
+        "head": "e61ba34",
+        "lastCommit": "2026-11-30T21:27:16+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": false,
         "test": true,
@@ -1759,16 +1764,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "e15004d",
-        "lastCommit": "2026-11-23T00:47:59+08:00"
+        "head": "9f9b369",
+        "lastCommit": "2026-11-30T21:26:59+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -1783,6 +1788,53 @@
         "provenance": true,
         "license": "Apache-2.0",
         "drift": "sync"
+      }
+    },
+    {
+      "name": "dsh-decision-record",
+      "pkg": "dsh-decision-record",
+      "kind": "plugin",
+      "role": "plugin",
+      "repo": "https://github.com/PerryLink/dsh-decision-record",
+      "dir": "plugins/dsh-decision-record",
+      "tier": "U",
+      "status": "active",
+      "group": "",
+      "categories": [],
+      "installScope": "none",
+      "install": {
+        "pluginsTxt": false,
+        "pluginsDomainTxt": false,
+        "familyScope": null
+      },
+      "stars": null,
+      "displayName": "",
+      "displayNameZh": "",
+      "npmName": "dsh-decision-record",
+      "localVersion": "0.1.0",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "6a58560",
+        "lastCommit": "2026-11-30T21:22:24+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": false,
+        "typecheck": false,
+        "test": true,
+        "coverage": false,
+        "check": false,
+        "ciWorkflows": 1,
+        "readmeLanguages": 1,
+        "locales": 0,
+        "bigCodeFiles": 0,
+        "socialPreview": false
+      },
+      "npm": {
+        "name": "dsh-decision-record",
+        "published": false,
+        "status": null
       }
     },
     {
@@ -1971,16 +2023,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "e0a73c8",
-        "lastCommit": "2026-11-23T00:48:00+08:00"
+        "head": "a5c0ef5",
+        "lastCommit": "2026-11-30T21:19:13+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -2024,16 +2076,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "849a9f3",
-        "lastCommit": "2026-11-23T00:15:08+08:00"
+        "head": "08121d7",
+        "lastCommit": "2026-11-30T21:27:10+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -2077,16 +2129,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "62b17a1",
-        "lastCommit": "2026-11-23T00:15:16+08:00"
+        "head": "113d506",
+        "lastCommit": "2026-11-30T21:27:17+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -2342,16 +2394,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "bdf960e",
-        "lastCommit": "2026-11-23T00:15:57+08:00"
+        "head": "3657b4e",
+        "lastCommit": "2026-11-30T21:26:59+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -2501,16 +2553,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "5ba784d",
-        "lastCommit": "2026-11-23T00:17:21+08:00"
+        "head": "766998f",
+        "lastCommit": "2026-11-30T21:19:14+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -2766,11 +2818,11 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "d7c1e90",
-        "lastCommit": "2026-11-23T00:19:28+08:00"
+        "head": "0a38a1a",
+        "lastCommit": "2026-11-30T21:27:09+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": false,
         "test": true,
@@ -2925,16 +2977,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "d97d9af",
-        "lastCommit": "2026-11-23T00:18:45+08:00"
+        "head": "1f4fca0",
+        "lastCommit": "2026-11-30T21:27:17+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -3031,16 +3083,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "4618a7f",
-        "lastCommit": "2026-11-23T00:18:43+08:00"
+        "head": "426f416",
+        "lastCommit": "2026-11-30T21:27:00+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -3082,16 +3134,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "0868384",
-        "lastCommit": "2026-11-23T00:06:58+08:00"
+        "head": "8f280bd",
+        "lastCommit": "2026-11-30T21:19:08+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": true,
-        "check": false,
+        "check": true,
         "ciWorkflows": 6,
         "readmeLanguages": 5,
         "locales": 2,
@@ -3271,16 +3323,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "53e44ec",
-        "lastCommit": "2026-11-23T00:48:18+08:00"
+        "head": "57dd8e4",
+        "lastCommit": "2026-11-30T21:19:15+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -3536,16 +3588,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "683eebd",
-        "lastCommit": "2026-11-23T00:21:06+08:00"
+        "head": "add1a20",
+        "lastCommit": "2026-11-30T21:27:09+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -3695,16 +3747,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "2bb72b5",
-        "lastCommit": "2026-11-23T00:21:53+08:00"
+        "head": "5efb40e",
+        "lastCommit": "2026-11-30T21:27:17+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -3748,16 +3800,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "dd4807c",
-        "lastCommit": "2026-11-23T00:48:10+08:00"
+        "head": "95fead7",
+        "lastCommit": "2026-11-30T21:27:00+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -3799,16 +3851,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "732557f",
-        "lastCommit": "2026-11-23T00:22:17+08:00"
+        "head": "f8c92b4",
+        "lastCommit": "2026-11-30T21:19:16+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -3876,6 +3928,100 @@
         "provenance": true,
         "license": "Apache-2.0",
         "drift": "sync"
+      }
+    },
+    {
+      "name": "dsh-install-audit",
+      "pkg": "dsh-install-audit",
+      "kind": "plugin",
+      "role": "plugin",
+      "repo": "https://github.com/PerryLink/dsh-install-audit",
+      "dir": "plugins/dsh-install-audit",
+      "tier": "U",
+      "status": "active",
+      "group": "",
+      "categories": [],
+      "installScope": "none",
+      "install": {
+        "pluginsTxt": false,
+        "pluginsDomainTxt": false,
+        "familyScope": null
+      },
+      "stars": null,
+      "displayName": "",
+      "displayNameZh": "",
+      "npmName": "dsh-install-audit",
+      "localVersion": "0.1.0",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "81435df",
+        "lastCommit": "2026-11-30T21:22:23+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": false,
+        "typecheck": false,
+        "test": true,
+        "coverage": false,
+        "check": false,
+        "ciWorkflows": 1,
+        "readmeLanguages": 1,
+        "locales": 0,
+        "bigCodeFiles": 0,
+        "socialPreview": false
+      },
+      "npm": {
+        "name": "dsh-install-audit",
+        "published": false,
+        "status": null
+      }
+    },
+    {
+      "name": "dsh-install-ledger",
+      "pkg": "dsh-install-ledger",
+      "kind": "plugin",
+      "role": "plugin",
+      "repo": "https://github.com/PerryLink/dsh-install-ledger",
+      "dir": "plugins/dsh-install-ledger",
+      "tier": "U",
+      "status": "active",
+      "group": "",
+      "categories": [],
+      "installScope": "none",
+      "install": {
+        "pluginsTxt": false,
+        "pluginsDomainTxt": false,
+        "familyScope": null
+      },
+      "stars": null,
+      "displayName": "",
+      "displayNameZh": "",
+      "npmName": "dsh-install-ledger",
+      "localVersion": "0.1.0",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "9d914cd",
+        "lastCommit": "2026-11-30T21:22:23+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": false,
+        "typecheck": false,
+        "test": true,
+        "coverage": false,
+        "check": false,
+        "ciWorkflows": 1,
+        "readmeLanguages": 1,
+        "locales": 0,
+        "bigCodeFiles": 0,
+        "socialPreview": false
+      },
+      "npm": {
+        "name": "dsh-install-ledger",
+        "published": false,
+        "status": null
       }
     },
     {
@@ -3958,16 +4104,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "e73072b",
-        "lastCommit": "2026-11-23T00:48:01+08:00"
+        "head": "ca89299",
+        "lastCommit": "2026-11-30T21:27:09+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -4030,16 +4176,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "4766c0e",
-        "lastCommit": "2026-11-23T00:22:46+08:00"
+        "head": "69b2188",
+        "lastCommit": "2026-11-30T21:27:18+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -4137,11 +4283,11 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "a747708",
-        "lastCommit": "2026-11-24T18:43:42+08:00"
+        "head": "9b977d9",
+        "lastCommit": "2026-11-30T21:27:00+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": false,
         "test": true,
@@ -4296,16 +4442,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "616e870",
-        "lastCommit": "2026-11-23T00:23:38+08:00"
+        "head": "5a19062",
+        "lastCommit": "2026-11-30T21:19:17+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -4349,16 +4495,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "266cf6a",
-        "lastCommit": "2026-11-23T00:23:38+08:00"
+        "head": "0dc96e7",
+        "lastCommit": "2026-11-30T21:27:10+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -4455,16 +4601,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "f4c7582",
-        "lastCommit": "2026-11-14T01:34:11+08:00"
+        "head": "56f67e4",
+        "lastCommit": "2026-11-30T21:27:18+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 1,
         "readmeLanguages": 2,
         "locales": 0,
@@ -4508,16 +4654,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "3fd6ebb",
-        "lastCommit": "2026-11-23T00:48:13+08:00"
+        "head": "c2976f0",
+        "lastCommit": "2026-11-30T21:27:01+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -4612,11 +4758,11 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "d5ec6c4",
-        "lastCommit": "2026-11-27T14:17:26+08:00"
+        "head": "b72176e",
+        "lastCommit": "2026-11-30T21:27:08+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
@@ -4665,16 +4811,16 @@
       "git": {
         "branch": "heads/main",
         "dirty": 0,
-        "head": "4ab83a9",
-        "lastCommit": "2026-11-23T13:09:34+08:00"
+        "head": "071c326",
+        "lastCommit": "2026-11-30T21:19:18+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": true,
-        "check": false,
+        "check": true,
         "ciWorkflows": 5,
         "readmeLanguages": 5,
         "locales": 2,
@@ -4718,16 +4864,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "7238597",
-        "lastCommit": "2026-11-23T00:48:13+08:00"
+        "head": "1a65787",
+        "lastCommit": "2026-11-30T21:27:10+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -4983,16 +5129,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "c425673",
-        "lastCommit": "2026-11-23T00:48:22+08:00"
+        "head": "596672a",
+        "lastCommit": "2026-11-30T21:15:30+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -5036,16 +5182,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "346ec6b",
-        "lastCommit": "2026-11-23T00:48:51+08:00"
+        "head": "0ee24ca",
+        "lastCommit": "2026-11-30T21:27:01+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -5354,16 +5500,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "51b6759",
-        "lastCommit": "2026-11-23T00:48:34+08:00"
+        "head": "ebc1924",
+        "lastCommit": "2026-11-30T21:27:14+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": true,
-        "check": false,
+        "check": true,
         "ciWorkflows": 5,
         "readmeLanguages": 5,
         "locales": 2,
@@ -5564,16 +5710,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "017b088",
-        "lastCommit": "2026-11-23T00:25:33+08:00"
+        "head": "27b6afd",
+        "lastCommit": "2026-11-30T21:19:19+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -5776,11 +5922,11 @@
       "git": {
         "branch": "main",
         "dirty": 1,
-        "head": "0091767",
-        "lastCommit": "2026-11-23T13:10:35+08:00"
+        "head": "970d2df",
+        "lastCommit": "2026-11-30T21:27:10+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": false,
         "test": true,
@@ -5883,16 +6029,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "29c8c1b",
-        "lastCommit": "2026-11-23T00:25:41+08:00"
+        "head": "ee9015b",
+        "lastCommit": "2026-11-30T21:27:18+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -6040,11 +6186,11 @@
       "git": {
         "branch": "main",
         "dirty": 14,
-        "head": "9fd4544",
-        "lastCommit": "2026-11-09T21:28:32+08:00"
+        "head": "9c67974",
+        "lastCommit": "2026-11-30T21:27:02+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": false,
         "test": false,
@@ -6060,6 +6206,53 @@
         "name": "@perrylink/dsh-plugin-certification",
         "published": false,
         "status": 404
+      }
+    },
+    {
+      "name": "dsh-plugin-ci",
+      "pkg": "dsh-plugin-ci",
+      "kind": "plugin",
+      "role": "plugin",
+      "repo": "https://github.com/PerryLink/dsh-plugin-ci",
+      "dir": "plugins/dsh-plugin-ci",
+      "tier": "U",
+      "status": "active",
+      "group": "",
+      "categories": [],
+      "installScope": "none",
+      "install": {
+        "pluginsTxt": false,
+        "pluginsDomainTxt": false,
+        "familyScope": null
+      },
+      "stars": null,
+      "displayName": "",
+      "displayNameZh": "",
+      "npmName": "dsh-plugin-ci",
+      "localVersion": "0.1.0",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "2055e18",
+        "lastCommit": "2026-11-30T21:22:23+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": false,
+        "typecheck": false,
+        "test": true,
+        "coverage": false,
+        "check": true,
+        "ciWorkflows": 1,
+        "readmeLanguages": 1,
+        "locales": 0,
+        "bigCodeFiles": 0,
+        "socialPreview": false
+      },
+      "npm": {
+        "name": "dsh-plugin-ci",
+        "published": false,
+        "status": null
       }
     },
     {
@@ -6087,11 +6280,11 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "753b4aa",
-        "lastCommit": "2026-11-21T18:58:29+08:00"
+        "head": "6baf65a",
+        "lastCommit": "2026-11-30T21:27:06+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": false,
         "test": true,
@@ -6138,11 +6331,11 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "69cd81e",
-        "lastCommit": "2026-11-23T13:09:41+08:00"
+        "head": "934fd89",
+        "lastCommit": "2026-11-30T21:27:11+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": false,
         "test": true,
@@ -6189,11 +6382,11 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "f8fc071",
-        "lastCommit": "2026-11-09T21:24:08+08:00"
+        "head": "c964aab",
+        "lastCommit": "2026-11-30T21:27:19+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": false,
         "test": true,
@@ -6240,11 +6433,11 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "705eb13",
-        "lastCommit": "2026-11-21T18:58:31+08:00"
+        "head": "96f89f5",
+        "lastCommit": "2026-11-30T21:27:02+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": false,
         "test": true,
@@ -6444,16 +6637,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "155d5cc",
-        "lastCommit": "2026-11-23T00:26:14+08:00"
+        "head": "c84748f",
+        "lastCommit": "2026-11-30T21:19:21+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -6656,16 +6849,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "66ffca6",
-        "lastCommit": "2026-11-23T12:58:23+08:00"
+        "head": "df08a3c",
+        "lastCommit": "2026-11-30T21:27:12+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 7,
         "readmeLanguages": 5,
         "locales": 2,
@@ -6707,16 +6900,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "f5fab4e",
-        "lastCommit": "2026-11-23T00:26:19+08:00"
+        "head": "8e03357",
+        "lastCommit": "2026-11-30T21:27:19+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -6811,16 +7004,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "0021176",
-        "lastCommit": "2026-11-23T00:26:42+08:00"
+        "head": "6ad340e",
+        "lastCommit": "2026-11-30T21:27:02+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -6864,16 +7057,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "b16661a",
-        "lastCommit": "2026-11-23T00:26:19+08:00"
+        "head": "fd9335c",
+        "lastCommit": "2026-11-30T21:19:22+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -7023,16 +7216,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "0682069",
-        "lastCommit": "2026-11-11T12:35:21+08:00"
+        "head": "ed5960a",
+        "lastCommit": "2026-11-30T21:27:12+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 1,
         "readmeLanguages": 2,
         "locales": 0,
@@ -7129,16 +7322,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "70bb40e",
-        "lastCommit": "2026-11-23T00:48:34+08:00"
+        "head": "93bbf86",
+        "lastCommit": "2026-11-30T21:27:19+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -7180,11 +7373,11 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "dfb2e61",
-        "lastCommit": "2026-11-21T17:33:57+08:00"
+        "head": "0a14296",
+        "lastCommit": "2026-11-30T21:27:03+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": false,
         "test": false,
@@ -7229,16 +7422,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "663fadf",
-        "lastCommit": "2026-11-23T00:10:58+08:00"
+        "head": "309a82c",
+        "lastCommit": "2026-11-30T21:19:23+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -7335,16 +7528,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "b367306",
-        "lastCommit": "2026-11-11T12:35:24+08:00"
+        "head": "3992a98",
+        "lastCommit": "2026-11-30T21:27:13+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 1,
         "readmeLanguages": 2,
         "locales": 0,
@@ -7388,16 +7581,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "285738f",
-        "lastCommit": "2026-11-14T01:34:08+08:00"
+        "head": "a0be349",
+        "lastCommit": "2026-11-30T21:27:20+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 1,
         "readmeLanguages": 2,
         "locales": 0,
@@ -7441,16 +7634,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "b74254c",
-        "lastCommit": "2026-11-23T00:48:32+08:00"
+        "head": "0fe362a",
+        "lastCommit": "2026-11-30T21:27:03+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -7494,16 +7687,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "0e80108",
-        "lastCommit": "2026-11-23T00:48:42+08:00"
+        "head": "0e7e571",
+        "lastCommit": "2026-11-30T21:19:24+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -7518,6 +7711,53 @@
         "provenance": true,
         "license": "Apache-2.0",
         "drift": "sync"
+      }
+    },
+    {
+      "name": "dsh-review-lenses",
+      "pkg": "dsh-review-lenses",
+      "kind": "plugin",
+      "role": "plugin",
+      "repo": "https://github.com/PerryLink/dsh-review-lenses",
+      "dir": "plugins/dsh-review-lenses",
+      "tier": "U",
+      "status": "active",
+      "group": "",
+      "categories": [],
+      "installScope": "none",
+      "install": {
+        "pluginsTxt": false,
+        "pluginsDomainTxt": false,
+        "familyScope": null
+      },
+      "stars": null,
+      "displayName": "",
+      "displayNameZh": "",
+      "npmName": "dsh-review-lenses",
+      "localVersion": "0.1.0",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "8ea5f7b",
+        "lastCommit": "2026-11-30T21:22:24+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": false,
+        "typecheck": false,
+        "test": true,
+        "coverage": false,
+        "check": false,
+        "ciWorkflows": 1,
+        "readmeLanguages": 1,
+        "locales": 0,
+        "bigCodeFiles": 0,
+        "socialPreview": false
+      },
+      "npm": {
+        "name": "dsh-review-lenses",
+        "published": false,
+        "status": null
       }
     },
     {
@@ -7598,16 +7838,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "4b7c739",
-        "lastCommit": "2026-11-23T00:26:38+08:00"
+        "head": "837b379",
+        "lastCommit": "2026-11-30T21:15:31+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -7993,16 +8233,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "61d4bfe",
-        "lastCommit": "2026-11-23T00:27:01+08:00"
+        "head": "5843372",
+        "lastCommit": "2026-11-30T21:27:20+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -8046,11 +8286,11 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "59b3a19",
-        "lastCommit": "2026-11-22T17:11:25+08:00"
+        "head": "6549243",
+        "lastCommit": "2026-11-30T21:27:04+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
@@ -8150,11 +8390,11 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "cd35a24",
-        "lastCommit": "2026-11-21T18:46:08+08:00"
+        "head": "8ca4653",
+        "lastCommit": "2026-11-30T21:27:07+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": false,
         "test": false,
@@ -8358,16 +8598,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "eabae27",
-        "lastCommit": "2026-11-23T00:48:45+08:00"
+        "head": "acd7912",
+        "lastCommit": "2026-11-30T21:27:13+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -8464,16 +8704,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "56b39b6",
-        "lastCommit": "2026-11-23T00:48:46+08:00"
+        "head": "f6b16b1",
+        "lastCommit": "2026-11-30T21:27:20+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -8517,16 +8757,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "53f13dd",
-        "lastCommit": "2026-11-23T00:51:54+08:00"
+        "head": "4d18690",
+        "lastCommit": "2026-11-30T21:27:04+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -8568,16 +8808,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "832a608",
-        "lastCommit": "2026-11-23T00:27:08+08:00"
+        "head": "bf790c4",
+        "lastCommit": "2026-11-30T21:19:28+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -8990,16 +9230,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "60d566f",
-        "lastCommit": "2026-11-21T18:58:42+08:00"
+        "head": "26ab4d4",
+        "lastCommit": "2026-11-30T21:27:14+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 1,
         "readmeLanguages": 5,
         "locales": 0,
@@ -9097,16 +9337,16 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "41a94b2",
-        "lastCommit": "2026-11-23T00:27:22+08:00"
+        "head": "cbb17ce",
+        "lastCommit": "2026-11-30T21:27:21+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": true,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
+        "check": true,
         "ciWorkflows": 2,
         "readmeLanguages": 5,
         "locales": 2,
@@ -9250,22 +9490,22 @@
       "displayName": "Zotero Bridge",
       "displayNameZh": "Zotero 桥",
       "npmName": "dsh-zotero-bridge",
-      "localVersion": "0.1.0",
+      "localVersion": "0.1.2",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "5ecaadf",
-        "lastCommit": "2026-11-14T01:34:09+08:00"
+        "head": "5ed88a3",
+        "lastCommit": "2026-11-30T21:27:05+08:00"
       },
       "craft": {
-        "agents": false,
+        "agents": true,
         "lint": false,
         "typecheck": true,
         "test": true,
         "coverage": false,
-        "check": false,
-        "ciWorkflows": 1,
-        "readmeLanguages": 2,
+        "check": true,
+        "ciWorkflows": 2,
+        "readmeLanguages": 5,
         "locales": 0,
         "bigCodeFiles": 0,
         "socialPreview": false
@@ -9277,7 +9517,7 @@
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "behind"
+        "drift": "sync"
       }
     },
     {
