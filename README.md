@@ -34,6 +34,23 @@ dsh plugin --profile web add dsh-permission-rules    # allow/deny/ask rules
 dsh plugin --profile web add dsh-output-styles       # outputStyles equivalent
 ```
 
+## Install by task / 按任务安装
+
+**中文**：不必一次装完整个 roster。`packs/packs.json` 把插件按任务分成 8 个精选包（办公、法务、财务、招投标、科研、合规、外贸、插件开发），每包 3–8 个成员；运行 `./install-all.sh --pack legal`（Windows：`.\install-all.ps1 -Pack legal`）只安装该包成员，`--list-packs` / `-ListPacks` 列出全部包及其成员。包内可以包含默认跳过的 opt-in 核查器——选定某个包即视为显式要求安装它们。`node scripts/check-packs.mjs` 校验每个成员都在 `plugins.txt`、`family.txt` 或 `data/family.json` 中，每包 3–8 个、无重复，并核对两个安装脚本与包定义一致。
+
+**English**: You do not have to install the whole roster at once. [`packs/packs.json`](packs/packs.json) groups the plugins into eight task packs — office, legal, finance, tender, research, compliance, foreign trade and plugin development — with 3–8 members each. Run `./install-all.sh --pack legal` (Windows: `.\install-all.ps1 -Pack legal`) to install only that pack, and `--list-packs` / `-ListPacks` to list every pack and its members. A pack may include opt-in checkers; choosing the pack is an explicit request for them. `node scripts/check-packs.mjs` verifies that every member is on `plugins.txt`, `family.txt` or `data/family.json`, that each pack has 3–8 members with no duplicates, and that both installers agree with the pack definition.
+
+| Pack | 任务 / Task |
+|---|---|
+| `office` | 办公与文档 / Office & Documents |
+| `legal` | 法务与合同 / Legal & Contracts |
+| `finance` | 财务与对账 / Finance & Reconciliation |
+| `tender` | 招投标 / Tender & Bidding |
+| `research` | 科研与文献 / Research & Literature |
+| `compliance` | 合规抽查 / Compliance Sampling |
+| `foreign-trade` | 外贸与关务 / Foreign Trade & Customs |
+| `dev` | 插件开发 / Plugin Development |
+
 ## What's inside (curated highlights — the installers cover 43 npm specs, plus 53 opt-in (96 total))
 
 Two of the highlights below are **retired** and one is **frozen**. They all stay listed, and stay

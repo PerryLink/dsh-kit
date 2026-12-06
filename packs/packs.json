@@ -1,0 +1,172 @@
+{
+  "schema": "dsh-packs/1",
+  "note": "Curated per-task selections over plugins.txt and data/family.json. scripts/check-packs.mjs validates every member and every install command.",
+  "packs": [
+    {
+      "id": "office",
+      "title_zh": "办公与文档",
+      "title_en": "Office & Documents",
+      "summary": "公文、表格和文档的格式核对、PDF/Excel 提取、红线比对与归档，覆盖日常办公的文档流水线。",
+      "summary_en": "Format checks for official documents and spreadsheets, PDF/Excel extraction, redlining and archiving for the everyday document pipeline.",
+      "members": [
+        "dsh-docx-redline",
+        "dsh-pdf-table",
+        "dsh-excel-reconcile",
+        "dsh-table-ingest",
+        "dsh-doc-anchor",
+        "dsh-gongwen-word-check",
+        "dsh-gongwen-flow-check",
+        "dsh-archive-check"
+      ],
+      "install": {
+        "sh": "./install-all.sh --pack office",
+        "ps1": ".\\install-all.ps1 -Pack office"
+      }
+    },
+    {
+      "id": "legal",
+      "title_zh": "法务与合同",
+      "title_en": "Legal & Contracts",
+      "summary": "从法务需求收件、合同条款审查到法条引用、证据清单和起诉状要素，覆盖企业法务的日常审查链路。",
+      "summary_en": "Intake, clause review, statute citation, evidence lists and pleading elements — the day-to-day corporate legal review chain.",
+      "members": [
+        "dsh-legal-intake",
+        "dsh-legal-clause",
+        "dsh-lawcite-adapter",
+        "dsh-evidence-check",
+        "dsh-pleading-draft",
+        "dsh-contract-renewal",
+        "dsh-labor-contract"
+      ],
+      "install": {
+        "sh": "./install-all.sh --pack legal",
+        "ps1": ".\\install-all.ps1 -Pack legal"
+      }
+    },
+    {
+      "id": "finance",
+      "title_zh": "财务与对账",
+      "title_en": "Finance & Reconciliation",
+      "summary": "应付三单匹配、银行对账、电子发票、差旅与工资考勤台账，适合月末结账和费用复核场景。",
+      "summary_en": "AP three-way matching, bank reconciliation, e-invoices, travel and payroll/attendance ledgers for month-end closing and expense review.",
+      "members": [
+        "dsh-ap-three-way",
+        "dsh-bankrec",
+        "dsh-einvoice",
+        "dsh-travel-recon",
+        "dsh-invoice-ledger",
+        "dsh-payroll-audit",
+        "dsh-attendance-check"
+      ],
+      "install": {
+        "sh": "./install-all.sh --pack finance",
+        "ps1": ".\\install-all.ps1 -Pack finance"
+      }
+    },
+    {
+      "id": "tender",
+      "title_zh": "招投标",
+      "title_en": "Tender & Bidding",
+      "summary": "招标条款摘录、评分矩阵、资格与符合性预检、投标健康度和质疑期限，覆盖从读标到投标复盘的全流程。",
+      "summary_en": "Tender clause extraction, scoring matrices, qualification and compliance pre-checks, bid health and protest deadlines — from reading a tender to post-bid review.",
+      "members": [
+        "dsh-tender-extract",
+        "dsh-tender-matrix",
+        "dsh-tender-requirements",
+        "dsh-bid-qual-check",
+        "dsh-bid-ca-precheck",
+        "dsh-bid-health-check",
+        "dsh-protest-deadline",
+        "dsh-rulefile-check"
+      ],
+      "install": {
+        "sh": "./install-all.sh --pack tender",
+        "ps1": ".\\install-all.ps1 -Pack tender"
+      }
+    },
+    {
+      "id": "research",
+      "title_zh": "科研与文献",
+      "title_en": "Research & Literature",
+      "summary": "文献收割、引用核验、统计复算、Zotero 桥与系统综述账本，配合基金申请书形式审查。",
+      "summary_en": "Literature harvesting, citation verification, statistical recomputation, a Zotero bridge and systematic-review ledgers, with grant-application form checks.",
+      "members": [
+        "dsh-library",
+        "dsh-research-report",
+        "dsh-lit-harvest",
+        "dsh-cite-verify",
+        "dsh-statcheck",
+        "dsh-zotero-bridge",
+        "dsh-sr-ledger",
+        "dsh-nsfc-form-check"
+      ],
+      "install": {
+        "sh": "./install-all.sh --pack research",
+        "ps1": ".\\install-all.ps1 -Pack research"
+      }
+    },
+    {
+      "id": "compliance",
+      "title_zh": "合规抽查",
+      "title_en": "Compliance Sampling",
+      "summary": "从 53 个合规核查器中按治理、安全、质量和工程建设四个域各取代表，够用且不必全装。",
+      "summary_en": "A representative slice of the 53 compliance checkers across governance, safety, quality and construction — enough to start without installing the whole suite.",
+      "members": [
+        "dsh-soe-decision-check",
+        "dsh-sop-sync-check",
+        "dsh-hazchem-check",
+        "dsh-hidden-risk-map",
+        "dsh-fmea-table-check",
+        "dsh-ppap-check",
+        "dsh-permit-report-check",
+        "dsh-power-ticket-check"
+      ],
+      "install": {
+        "sh": "./install-all.sh --pack compliance",
+        "ps1": ".\\install-all.ps1 -Pack compliance"
+      }
+    },
+    {
+      "id": "foreign-trade",
+      "title_zh": "外贸与关务",
+      "title_en": "Foreign Trade & Customs",
+      "summary": "报关单证、HS 归类、原产地、信用证、出口管制、滞箱费与运费审计，覆盖出口业务的主要单据风险点。",
+      "summary_en": "Customs documents, HS classification, origin, letters of credit, export control, demurrage and freight audit — the main document risks in export operations.",
+      "members": [
+        "dsh-customs-doc-check",
+        "dsh-hs-classify",
+        "dsh-hs-candidate",
+        "dsh-origin-rvc-check",
+        "dsh-lc-doc-check",
+        "dsh-export-ctl-check",
+        "dsh-demurrage-ledger",
+        "dsh-freight-audit"
+      ],
+      "install": {
+        "sh": "./install-all.sh --pack foreign-trade",
+        "ps1": ".\\install-all.ps1 -Pack foreign-trade"
+      }
+    },
+    {
+      "id": "dev",
+      "title_zh": "插件开发",
+      "title_en": "Plugin Development",
+      "summary": "插件开发指南、LSP 动作、检查点回滚、交付质检、装机试驾与版本迁移，覆盖写插件到发布前的本地验证。",
+      "summary_en": "Plugin guides, LSP actions, checkpoint/rewind, delivery review, a test drive and version migration — from writing a plugin to pre-release verification.",
+      "members": [
+        "dsh-plugin-guide",
+        "dsh-primer",
+        "dsh-codemod",
+        "dsh-lsp-actions",
+        "dsh-checkpoint-rewind",
+        "dsh-doublecheck",
+        "dsh-test-drive",
+        "dsh-mcp-panel"
+      ],
+      "install": {
+        "sh": "./install-all.sh --pack dev",
+        "ps1": ".\\install-all.ps1 -Pack dev"
+      }
+    }
+  ]
+}
