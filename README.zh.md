@@ -29,6 +29,23 @@
 *结构：family.txt + data/repos.json → plugins.txt → install-all → dsh plugin add → 门禁。图中的标注都是真实文件名、脚本名与命令，因此一张图能服务全部五种语言。*
 
 
+## 按任务安装
+
+不必装 39 个起步包；按任务选一个精选包（每包 3-8 个成员）：
+
+| 包 | 成员数 | 安装 |
+|---|---:|---|
+| 办公与文档 | 8 | ./install-all.sh --pack office |
+| 法务与合同 | 7 | ./install-all.sh --pack legal |
+| 财务与对账 | 7 | ./install-all.sh --pack finance |
+| 招投标 | 8 | ./install-all.sh --pack tender |
+| 科研与文献 | 8 | ./install-all.sh --pack research |
+| 合规抽查 | 8 | ./install-all.sh --pack compliance |
+| 外贸与关务 | 8 | ./install-all.sh --pack foreign-trade |
+| 插件开发 | 8 | ./install-all.sh --pack dev |
+
+`./install-all.sh --list-packs` 可列出 id；默认与 `--include-checkers` 行为不变。
+
 ## 快速开始
 
 ![dsh-kit 真实终端运行 node scripts/check-parity.mjs --json：install 96、active 88、frozen 8、roster 99、familyRows 99，default 作用域 35/46/8/3、full 作用域 88/99/8/3（active/roster/frozen/retired）](docs/assets/dsh-kit-demo.gif)

@@ -29,6 +29,23 @@
 *Structure: family.txt + data/repos.json → plugins.txt → install-all → dsh plugin add → gate. Labels inside the diagram are real file names, script names and commands, so one picture serves all five languages.*
 
 
+## Install by task
+
+Pick one pack instead of the 39-package starter (3-8 members each):
+
+| Pack | Members | Install |
+|---|---:|---|
+| Office & Documents | 8 | ./install-all.sh --pack office |
+| Legal & Contracts | 7 | ./install-all.sh --pack legal |
+| Finance & Reconciliation | 7 | ./install-all.sh --pack finance |
+| Tender & Bidding | 8 | ./install-all.sh --pack tender |
+| Research & Literature | 8 | ./install-all.sh --pack research |
+| Compliance Sampling | 8 | ./install-all.sh --pack compliance |
+| Foreign Trade & Customs | 8 | ./install-all.sh --pack foreign-trade |
+| Plugin Development | 8 | ./install-all.sh --pack dev |
+
+Use `./install-all.sh --list-packs` to list ids. The default and `--include-checkers` behavior is unchanged.
+
 ## Quick start
 
 ![dsh-kit: a real terminal run of node scripts/check-parity.mjs --json — install 96, active 88, frozen 8, roster 99, familyRows 99, default scope 35/46/8/3 and full scope 88/99/8/3 (active/roster/frozen/retired)](docs/assets/dsh-kit-demo.gif)
