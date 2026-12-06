@@ -1,0 +1,5214 @@
+{
+  "schema": "dsh-catalog/1",
+  "generatedAt": "2026-12-06T06:58:20.672Z",
+  "count": 172,
+  "plugins": [
+    {
+      "id": "dsh-install-audit",
+      "repo": "PerryLink/dsh-install-audit",
+      "npmName": "dsh-install-audit",
+      "displayName": {
+        "zh": "Install Audit",
+        "en": "Install Audit"
+      },
+      "summary_en": "Audit a DeepSeek Harness plugin before install: permissions, install scripts, patch rows and host overrides.",
+      "summary_zh": "",
+      "tags": [
+        "compliance",
+        "dsh",
+        "audit",
+        "security",
+        "install"
+      ],
+      "group": "compliance",
+      "groupLabel": "",
+      "aliases": [],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-install-audit",
+      "tools": 0,
+      "readmeLines": 92,
+      "updatedAt": "2026-12-06T00:23:18+08:00"
+    },
+    {
+      "id": "dsh-install-ledger",
+      "repo": "PerryLink/dsh-install-ledger",
+      "npmName": "dsh-install-ledger",
+      "displayName": {
+        "zh": "Install Ledger",
+        "en": "Install Ledger"
+      },
+      "summary_en": "Install and upgrade provenance ledger for DeepSeek Harness profiles: snapshots, diffs, hash chain and CSV/JSON export.",
+      "summary_zh": "",
+      "tags": [
+        "compliance",
+        "dsh",
+        "audit",
+        "provenance",
+        "ledger"
+      ],
+      "group": "compliance",
+      "groupLabel": "",
+      "aliases": [],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-install-ledger",
+      "tools": 0,
+      "readmeLines": 74,
+      "updatedAt": "2026-12-06T00:23:23+08:00"
+    },
+    {
+      "id": "dsh-construction-doc-check",
+      "repo": "PerryLink/dsh-construction-doc-check",
+      "npmName": "dsh-construction-doc-check",
+      "displayName": {
+        "zh": "施工资料目录核对",
+        "en": "Construction Document Check"
+      },
+      "summary_en": "扫描施工项目资料目录，报告缺哪些规定资料、哪些像是过期版本、哪些文件是空的。",
+      "summary_zh": "扫描施工项目资料目录，报告缺哪些规定资料、哪些像是过期版本、哪些文件是空的。",
+      "tags": [
+        "construction",
+        "dsh",
+        "cordis",
+        "archive",
+        "documents",
+        "completion"
+      ],
+      "group": "construction",
+      "groupLabel": "construction",
+      "aliases": [
+        "施工资料目录核对",
+        "Construction Document Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-construction-doc-check",
+      "tools": 2,
+      "readmeLines": 427,
+      "updatedAt": "2026-12-06T00:41:00+08:00"
+    },
+    {
+      "id": "dsh-eia-guide-check",
+      "repo": "PerryLink/dsh-eia-guide-check",
+      "npmName": "dsh-eia-guide-check",
+      "displayName": {
+        "zh": "环评导则适用性核对",
+        "en": "EIA Guideline Check"
+      },
+      "summary_en": "环评导则适用性核对（按要素、导则名称与执行标准核对台账自洽，仅提示差异，不作出定性结论）",
+      "summary_zh": "环评导则适用性核对（按要素、导则名称与执行标准核对台账自洽，仅提示差异，不作出定性结论）",
+      "tags": [
+        "construction",
+        "工程建设",
+        "dsh",
+        "cordis",
+        "eia",
+        "guide"
+      ],
+      "group": "construction",
+      "groupLabel": "工程建设",
+      "aliases": [
+        "环评导则适用性核对",
+        "EIA Guideline Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-eia-guide-check",
+      "tools": 2,
+      "readmeLines": 455,
+      "updatedAt": "2026-12-06T00:41:09+08:00"
+    },
+    {
+      "id": "dsh-guard-plan-qc",
+      "repo": "PerryLink/dsh-guard-plan-qc",
+      "npmName": "dsh-guard-plan-qc",
+      "displayName": {
+        "zh": "劳保用品配置表核对",
+        "en": "Guard Plan QC"
+      },
+      "summary_en": "劳动保护与安全防护用品配置表核对（按公开的配备标准核对品名规格与配置数量，仅提示差异，不作出定性结论）",
+      "summary_zh": "劳动保护与安全防护用品配置表核对（按公开的配备标准核对品名规格与配置数量，仅提示差异，不作出定性结论）",
+      "tags": [
+        "construction",
+        "工程建设",
+        "dsh",
+        "cordis",
+        "guard",
+        "plan"
+      ],
+      "group": "construction",
+      "groupLabel": "工程建设",
+      "aliases": [
+        "劳保用品配置表核对",
+        "Guard Plan QC"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-guard-plan-qc",
+      "tools": 2,
+      "readmeLines": 455,
+      "updatedAt": "2026-12-06T00:41:21+08:00"
+    },
+    {
+      "id": "dsh-hazplan-check",
+      "repo": "PerryLink/dsh-hazplan-check",
+      "npmName": "dsh-hazplan-check",
+      "displayName": {
+        "zh": "HAZOP 分析表核对",
+        "en": "HAZOP Worksheet Check"
+      },
+      "summary_en": "HAZOP 分析表要素齐备性与偏差推导一致性核对（依据公开的危险与可操作性分析标准，仅提示差异，不作出定性结论）",
+      "summary_zh": "HAZOP 分析表要素齐备性与偏差推导一致性核对（依据公开的危险与可操作性分析标准，仅提示差异，不作出定性结论）",
+      "tags": [
+        "construction",
+        "工程建设",
+        "dsh",
+        "cordis",
+        "hazplan"
+      ],
+      "group": "construction",
+      "groupLabel": "工程建设",
+      "aliases": [
+        "HAZOP 分析表核对",
+        "HAZOP Worksheet Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-hazplan-check",
+      "tools": 2,
+      "readmeLines": 486,
+      "updatedAt": "2026-12-06T00:41:22+08:00"
+    },
+    {
+      "id": "dsh-ifc-qto",
+      "repo": "PerryLink/dsh-ifc-qto",
+      "npmName": "dsh-ifc-qto",
+      "displayName": {
+        "zh": "IFC 工程量清单",
+        "en": "IFC quantity takeoff"
+      },
+      "summary_en": "IFC element/quantity inventory and CSV takeoff.",
+      "summary_zh": "IFC 工程量清单（construction）",
+      "tags": [
+        "construction",
+        "dsh",
+        "ifc",
+        "qto",
+        "bim",
+        "perrylink"
+      ],
+      "group": "construction",
+      "groupLabel": "construction",
+      "aliases": [
+        "IFC 工程量清单",
+        "IFC quantity takeoff"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-ifc-qto",
+      "tools": 5,
+      "readmeLines": 508,
+      "updatedAt": "2026-12-06T00:41:25+08:00"
+    },
+    {
+      "id": "dsh-permit-report-check",
+      "repo": "PerryLink/dsh-permit-report-check",
+      "npmName": "dsh-permit-report-check",
+      "displayName": {
+        "zh": "行政许可办理核对",
+        "en": "Permit Report Check"
+      },
+      "summary_en": "行政许可办理核对（按申请材料、法定时限与决定记录核对台账闭环，仅提示差异，不作出定性结论）",
+      "summary_zh": "行政许可办理核对（按申请材料、法定时限与决定记录核对台账闭环，仅提示差异，不作出定性结论）",
+      "tags": [
+        "construction",
+        "工程建设",
+        "dsh",
+        "cordis",
+        "permit",
+        "report"
+      ],
+      "group": "construction",
+      "groupLabel": "工程建设",
+      "aliases": [
+        "行政许可办理核对",
+        "Permit Report Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-permit-report-check",
+      "tools": 2,
+      "readmeLines": 482,
+      "updatedAt": "2026-12-06T00:41:34+08:00"
+    },
+    {
+      "id": "dsh-progress-payment",
+      "repo": "PerryLink/dsh-progress-payment",
+      "npmName": "dsh-progress-payment",
+      "displayName": {
+        "zh": "进度款审核",
+        "en": "Progress Payment"
+      },
+      "summary_en": "Audit construction progress-payment declarations against the contract baseline and export a review worksheet; amounts in integer cents.",
+      "summary_zh": "进度款审核（construction）",
+      "tags": [
+        "construction",
+        "dsh",
+        "progress-payment",
+        "quantity-surveying",
+        "csv",
+        "perrylink"
+      ],
+      "group": "construction",
+      "groupLabel": "construction",
+      "aliases": [
+        "进度款审核",
+        "Progress Payment"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-progress-payment",
+      "tools": 4,
+      "readmeLines": 284,
+      "updatedAt": "2026-12-06T00:43:55+08:00"
+    },
+    {
+      "id": "dsh-safety-brief-check",
+      "repo": "PerryLink/dsh-safety-brief-check",
+      "npmName": "dsh-safety-brief-check",
+      "displayName": {
+        "zh": "安全技术交底核对",
+        "en": "Safety Briefing Check"
+      },
+      "summary_en": "安全技术交底记录要素齐备性与签字闭环核对（依据公开的安全生产法规与检查标准，仅提示差异，不作出定性结论）",
+      "summary_zh": "安全技术交底记录要素齐备性与签字闭环核对（依据公开的安全生产法规与检查标准，仅提示差异，不作出定性结论）",
+      "tags": [
+        "construction",
+        "工程建设",
+        "dsh",
+        "cordis",
+        "safety",
+        "brief"
+      ],
+      "group": "construction",
+      "groupLabel": "工程建设",
+      "aliases": [
+        "安全技术交底核对",
+        "Safety Briefing Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-safety-brief-check",
+      "tools": 2,
+      "readmeLines": 525,
+      "updatedAt": "2026-12-06T00:48:49+08:00"
+    },
+    {
+      "id": "dsh-safety-ledger-check",
+      "repo": "PerryLink/dsh-safety-ledger-check",
+      "npmName": "dsh-safety-ledger-check",
+      "displayName": {
+        "zh": "施工安全资格台账核对",
+        "en": "Safety Ledger Check"
+      },
+      "summary_en": "核对施工安全资格台账：三级教育与学时、培训档案四要素、特种作业证书、有效期、工种匹配、六个月实习期。",
+      "summary_zh": "核对施工安全资格台账：三级教育与学时、培训档案四要素、特种作业证书、有效期、工种匹配、六个月实习期。",
+      "tags": [
+        "construction",
+        "dsh",
+        "cordis",
+        "safety",
+        "ledger",
+        "training",
+        "certificate"
+      ],
+      "group": "construction",
+      "groupLabel": "construction",
+      "aliases": [
+        "施工安全资格台账核对",
+        "Safety Ledger Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-safety-ledger-check",
+      "tools": 2,
+      "readmeLines": 447,
+      "updatedAt": "2026-12-06T00:46:03+08:00"
+    },
+    {
+      "id": "dsh-settlement-docs",
+      "repo": "PerryLink/dsh-settlement-docs",
+      "npmName": "dsh-settlement-docs",
+      "displayName": {
+        "zh": "竣工结算资料核对",
+        "en": "Settlement Docs"
+      },
+      "summary_en": "Check a construction final-settlement document checklist against what was actually submitted: missing documents, short copies, missing signatures/stamps and the completeness rate; export a review work",
+      "summary_zh": "竣工结算资料核对（construction）",
+      "tags": [
+        "construction",
+        "dsh",
+        "settlement",
+        "completion-documents",
+        "document-checklist",
+        "csv"
+      ],
+      "group": "construction",
+      "groupLabel": "construction",
+      "aliases": [
+        "竣工结算资料核对",
+        "Settlement Docs"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-settlement-docs",
+      "tools": 4,
+      "readmeLines": 291,
+      "updatedAt": "2026-12-06T02:05:49+08:00"
+    },
+    {
+      "id": "dsh-site-log-check",
+      "repo": "PerryLink/dsh-site-log-check",
+      "npmName": "dsh-site-log-check",
+      "displayName": {
+        "zh": "监理日志连续性核对",
+        "en": "Supervision Log Check"
+      },
+      "summary_en": "监理日志跨日连续性与旁站覆盖提示（依据 GB/T 50319-2013 等公开文件，仅提示差异，不作出定性结论）",
+      "summary_zh": "监理日志跨日连续性与旁站覆盖提示（依据 GB/T 50319-2013 等公开文件，仅提示差异，不作出定性结论）",
+      "tags": [
+        "construction",
+        "工程建设",
+        "dsh",
+        "cordis",
+        "site",
+        "log"
+      ],
+      "group": "construction",
+      "groupLabel": "工程建设",
+      "aliases": [
+        "监理日志连续性核对",
+        "Supervision Log Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-site-log-check",
+      "tools": 2,
+      "readmeLines": 519,
+      "updatedAt": "2026-12-06T00:48:55+08:00"
+    },
+    {
+      "id": "dsh-soilwater-check",
+      "repo": "PerryLink/dsh-soilwater-check",
+      "npmName": "dsh-soilwater-check",
+      "displayName": {
+        "zh": "土壤地下水监测核对",
+        "en": "Soil & Groundwater Check"
+      },
+      "summary_en": "土壤与地下水监测台账核对（按点位、监测项目、限值与超标判定核对台账自洽，仅提示差异，不作出定性结论）",
+      "summary_zh": "土壤与地下水监测台账核对（按点位、监测项目、限值与超标判定核对台账自洽，仅提示差异，不作出定性结论）",
+      "tags": [
+        "construction",
+        "工程建设",
+        "dsh",
+        "cordis",
+        "soilwater"
+      ],
+      "group": "construction",
+      "groupLabel": "工程建设",
+      "aliases": [
+        "土壤地下水监测核对",
+        "Soil & Groundwater Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-soilwater-check",
+      "tools": 2,
+      "readmeLines": 484,
+      "updatedAt": "2026-12-06T00:49:05+08:00"
+    },
+    {
+      "id": "dsh-customs-doc-check",
+      "repo": "PerryLink/dsh-customs-doc-check",
+      "npmName": "dsh-customs-doc-check",
+      "displayName": {
+        "zh": "报关单证一致性核对",
+        "en": "Customs Document Check"
+      },
+      "summary_en": "报关单证一致性核对（按公开的报关单填制规范核对单证间字段一致性，仅提示差异，不作出定性结论）",
+      "summary_zh": "报关单证一致性核对（按公开的报关单填制规范核对单证间字段一致性，仅提示差异，不作出定性结论）",
+      "tags": [
+        "customs",
+        "外贸",
+        "dsh",
+        "cordis",
+        "doc"
+      ],
+      "group": "customs",
+      "groupLabel": "外贸",
+      "aliases": [
+        "报关单证一致性核对",
+        "Customs Document Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-customs-doc-check",
+      "tools": 2,
+      "readmeLines": 474,
+      "updatedAt": "2026-12-06T00:41:05+08:00"
+    },
+    {
+      "id": "dsh-demurrage-ledger",
+      "repo": "PerryLink/dsh-demurrage-ledger",
+      "npmName": "dsh-demurrage-ledger",
+      "displayName": {
+        "zh": "滞箱费台账核对",
+        "en": "Demurrage Ledger Check"
+      },
+      "summary_en": "滞箱费台账核对（按免箱期与费率核对超期天数与金额的自洽性，仅提示差异，不作出定性结论）",
+      "summary_zh": "滞箱费台账核对（按免箱期与费率核对超期天数与金额的自洽性，仅提示差异，不作出定性结论）",
+      "tags": [
+        "customs",
+        "外贸",
+        "dsh",
+        "cordis",
+        "demurrage",
+        "ledger"
+      ],
+      "group": "customs",
+      "groupLabel": "外贸",
+      "aliases": [
+        "滞箱费台账核对",
+        "Demurrage Ledger Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-demurrage-ledger",
+      "tools": 2,
+      "readmeLines": 448,
+      "updatedAt": "2026-12-06T00:41:06+08:00"
+    },
+    {
+      "id": "dsh-export-ctl-check",
+      "repo": "PerryLink/dsh-export-ctl-check",
+      "npmName": "dsh-export-ctl-check",
+      "displayName": {
+        "zh": "出口管制物项核对",
+        "en": "Export Control Check"
+      },
+      "summary_en": "出口管制物项核对（按管制清单、最终用途与许可证核对台账齐备，仅提示差异，不作出定性结论）",
+      "summary_zh": "出口管制物项核对（按管制清单、最终用途与许可证核对台账齐备，仅提示差异，不作出定性结论）",
+      "tags": [
+        "customs",
+        "外贸",
+        "dsh",
+        "cordis",
+        "export",
+        "ctl"
+      ],
+      "group": "customs",
+      "groupLabel": "外贸",
+      "aliases": [
+        "出口管制物项核对",
+        "Export Control Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-export-ctl-check",
+      "tools": 2,
+      "readmeLines": 460,
+      "updatedAt": "2026-12-06T00:41:12+08:00"
+    },
+    {
+      "id": "dsh-forecast-penalty",
+      "repo": "PerryLink/dsh-forecast-penalty",
+      "npmName": "dsh-forecast-penalty",
+      "displayName": {
+        "zh": "预测准确率考核核对",
+        "en": "Forecast Penalty Check"
+      },
+      "summary_en": "预测准确率考核核对（按准确率、门槛与考核单价核对考核费用的算术自洽，仅提示差异，不作出定性结论）",
+      "summary_zh": "预测准确率考核核对（按准确率、门槛与考核单价核对考核费用的算术自洽，仅提示差异，不作出定性结论）",
+      "tags": [
+        "customs",
+        "外贸",
+        "dsh",
+        "cordis",
+        "forecast",
+        "penalty"
+      ],
+      "group": "customs",
+      "groupLabel": "外贸",
+      "aliases": [
+        "预测准确率考核核对",
+        "Forecast Penalty Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-forecast-penalty",
+      "tools": 2,
+      "readmeLines": 457,
+      "updatedAt": "2026-12-06T00:41:18+08:00"
+    },
+    {
+      "id": "dsh-hs-classify",
+      "repo": "PerryLink/dsh-hs-classify",
+      "npmName": "dsh-hs-classify",
+      "displayName": {
+        "zh": "商品归类层级核对",
+        "en": "HS Classification Check"
+      },
+      "summary_en": "商品归类层级一致性核对（按章、品目、子目与商品编号的层级关系核对自洽，仅提示差异，不作出定性结论）",
+      "summary_zh": "商品归类层级一致性核对（按章、品目、子目与商品编号的层级关系核对自洽，仅提示差异，不作出定性结论）",
+      "tags": [
+        "customs",
+        "外贸",
+        "dsh",
+        "cordis",
+        "classify"
+      ],
+      "group": "customs",
+      "groupLabel": "外贸",
+      "aliases": [
+        "商品归类层级核对",
+        "HS Classification Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-hs-classify",
+      "tools": 2,
+      "readmeLines": 454,
+      "updatedAt": "2026-12-06T00:41:23+08:00"
+    },
+    {
+      "id": "dsh-import-customs-check",
+      "repo": "PerryLink/dsh-import-customs-check",
+      "npmName": "dsh-import-customs-check",
+      "displayName": {
+        "zh": "进口单证核对",
+        "en": "Import Customs Check"
+      },
+      "summary_en": "Cross-check import documents (invoice, packing list, bill of lading, customs declaration) for field consistency and 12 declaration elements; local JSON only.",
+      "summary_zh": "进口单证核对（customs）",
+      "tags": [
+        "customs",
+        "dsh",
+        "import",
+        "trade-compliance",
+        "document-check",
+        "packing-list"
+      ],
+      "group": "customs",
+      "groupLabel": "customs",
+      "aliases": [
+        "进口单证核对",
+        "Import Customs Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-import-customs-check",
+      "tools": 4,
+      "readmeLines": 358,
+      "updatedAt": "2026-12-06T02:04:50+08:00"
+    },
+    {
+      "id": "dsh-lc-doc-check",
+      "repo": "PerryLink/dsh-lc-doc-check",
+      "npmName": "dsh-lc-doc-check",
+      "displayName": {
+        "zh": "信用证单据条款核对",
+        "en": "Letter of Credit Check"
+      },
+      "summary_en": "信用证单据条款核对（按单据种类、份数、期限与不符点核对交单自洽，仅提示差异，不作出定性结论）",
+      "summary_zh": "信用证单据条款核对（按单据种类、份数、期限与不符点核对交单自洽，仅提示差异，不作出定性结论）",
+      "tags": [
+        "customs",
+        "外贸",
+        "dsh",
+        "cordis",
+        "doc"
+      ],
+      "group": "customs",
+      "groupLabel": "外贸",
+      "aliases": [
+        "信用证单据条款核对",
+        "Letter of Credit Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-lc-doc-check",
+      "tools": 2,
+      "readmeLines": 513,
+      "updatedAt": "2026-12-06T00:41:27+08:00"
+    },
+    {
+      "id": "dsh-origin-rvc-check",
+      "repo": "PerryLink/dsh-origin-rvc-check",
+      "npmName": "dsh-origin-rvc-check",
+      "displayName": {
+        "zh": "原产地 RVC 核对",
+        "en": "Rules of Origin RVC Check"
+      },
+      "summary_en": "原产地区域价值成分核对（按 RVC 定义式与门槛核对原产地判定自洽，仅提示差异，不作出定性结论）",
+      "summary_zh": "原产地区域价值成分核对（按 RVC 定义式与门槛核对原产地判定自洽，仅提示差异，不作出定性结论）",
+      "tags": [
+        "customs",
+        "外贸",
+        "dsh",
+        "cordis",
+        "origin",
+        "rvc"
+      ],
+      "group": "customs",
+      "groupLabel": "外贸",
+      "aliases": [
+        "原产地 RVC 核对",
+        "Rules of Origin RVC Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-origin-rvc-check",
+      "tools": 2,
+      "readmeLines": 431,
+      "updatedAt": "2026-12-06T00:41:32+08:00"
+    },
+    {
+      "id": "dsh-railway-window",
+      "repo": "PerryLink/dsh-railway-window",
+      "npmName": "dsh-railway-window",
+      "displayName": {
+        "zh": "铁路天窗台账核对",
+        "en": "Railway Window Check"
+      },
+      "summary_en": "铁路施工天窗台账核对（按时间窗、时长算术与命令号核对台账自洽，仅提示差异，不作出定性结论）",
+      "summary_zh": "铁路施工天窗台账核对（按时间窗、时长算术与命令号核对台账自洽，仅提示差异，不作出定性结论）",
+      "tags": [
+        "customs",
+        "外贸",
+        "dsh",
+        "cordis",
+        "railway",
+        "window"
+      ],
+      "group": "customs",
+      "groupLabel": "外贸",
+      "aliases": [
+        "铁路天窗台账核对",
+        "Railway Window Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-railway-window",
+      "tools": 2,
+      "readmeLines": 505,
+      "updatedAt": "2026-12-06T02:06:22+08:00"
+    },
+    {
+      "id": "dsh-dataset-card",
+      "repo": "PerryLink/dsh-dataset-card",
+      "npmName": "dsh-dataset-card",
+      "displayName": {
+        "zh": "数据集 Datasheet",
+        "en": "Dataset Card"
+      },
+      "summary_en": "Dataset documentation for DeepSeek Harness: bounded CSV/TSV/JSON/JSONL profiling (types, missingness, cardinality), redacted PII detection by column name and value pattern (emails, phones, national ID",
+      "summary_zh": "数据集 Datasheet（data）",
+      "tags": [
+        "data",
+        "dsh",
+        "research",
+        "dataset",
+        "datasheet",
+        "pii",
+        "privacy"
+      ],
+      "group": "data",
+      "groupLabel": "data",
+      "aliases": [
+        "数据集 Datasheet",
+        "Dataset Card"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-dataset-card",
+      "tools": 6,
+      "readmeLines": 133,
+      "updatedAt": "2026-12-06T00:12:04+08:00"
+    },
+    {
+      "id": "dsh-excel-reconcile",
+      "repo": "PerryLink/dsh-excel-reconcile",
+      "npmName": "dsh-excel-reconcile",
+      "displayName": {
+        "zh": "Excel 两表对账",
+        "en": "Excel Reconcile"
+      },
+      "summary_en": "按主键对齐两份 Excel/CSV 表，按容差逐字段比较，输出 Markdown 报告、JSON 结果与差异工作簿。",
+      "summary_zh": "按主键对齐两份 Excel/CSV 表，按容差逐字段比较，输出 Markdown 报告、JSON 结果与差异工作簿。",
+      "tags": [
+        "data",
+        "dsh",
+        "cordis",
+        "reconcile",
+        "excel",
+        "csv",
+        "diff"
+      ],
+      "group": "data",
+      "groupLabel": "data",
+      "aliases": [
+        "Excel 两表对账",
+        "Excel Reconcile"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-excel-reconcile",
+      "tools": 2,
+      "readmeLines": 382,
+      "updatedAt": "2026-12-06T00:41:11+08:00"
+    },
+    {
+      "id": "dsh-notebook-capture",
+      "repo": "PerryLink/dsh-notebook-capture",
+      "npmName": "dsh-notebook-capture",
+      "displayName": {
+        "zh": "Notebook 复现采集",
+        "en": "Notebook Capture"
+      },
+      "summary_en": "Notebook reproducibility capture for DeepSeek Harness: reads .ipynb JSON without executing it, reports kernel/language, code vs markdown cells, execution order (out-of-order and never-run cells), impo",
+      "summary_zh": "Notebook 复现采集（data）",
+      "tags": [
+        "data",
+        "dsh",
+        "research",
+        "jupyter",
+        "notebook",
+        "reproducibility"
+      ],
+      "group": "data",
+      "groupLabel": "data",
+      "aliases": [
+        "Notebook 复现采集",
+        "Notebook Capture"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-notebook-capture",
+      "tools": 6,
+      "readmeLines": 129,
+      "updatedAt": "2026-12-06T00:29:56+08:00"
+    },
+    {
+      "id": "dsh-pim-lint",
+      "repo": "PerryLink/dsh-pim-lint",
+      "npmName": "dsh-pim-lint",
+      "displayName": {
+        "zh": "PIM 目录 lint",
+        "en": "PIM catalog lint"
+      },
+      "summary_en": "PIM catalog lint: required fields, duplicate SKU, GTIN check digit and price.",
+      "summary_zh": "PIM 目录 lint（data）",
+      "tags": [
+        "data",
+        "dsh",
+        "pim",
+        "gtin",
+        "perrylink",
+        "catalog",
+        "lint"
+      ],
+      "group": "data",
+      "groupLabel": "data",
+      "aliases": [
+        "PIM 目录 lint",
+        "PIM catalog lint"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-pim-lint",
+      "tools": 5,
+      "readmeLines": 319,
+      "updatedAt": "2026-12-06T02:05:42+08:00"
+    },
+    {
+      "id": "dsh-store-replenish",
+      "repo": "PerryLink/dsh-store-replenish",
+      "npmName": "dsh-store-replenish",
+      "displayName": {
+        "zh": "门店补货建议",
+        "en": "Store Replenish"
+      },
+      "summary_en": "Store-SKU replenishment suggestions, per-store replenishment plans and replenishment CSV; local files only.",
+      "summary_zh": "门店补货建议（data）",
+      "tags": [
+        "data",
+        "dsh",
+        "retail",
+        "replenishment",
+        "inventory",
+        "stockout",
+        "store-ops"
+      ],
+      "group": "data",
+      "groupLabel": "data",
+      "aliases": [
+        "门店补货建议",
+        "Store Replenish"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-store-replenish",
+      "tools": 4,
+      "readmeLines": 369,
+      "updatedAt": "2026-12-06T02:06:01+08:00"
+    },
+    {
+      "id": "dsh-table-ingest",
+      "repo": "PerryLink/dsh-table-ingest",
+      "npmName": "dsh-table-ingest",
+      "displayName": {
+        "zh": "表格入库",
+        "en": "Table Ingest"
+      },
+      "summary_en": "把 docx/xlsx/csv 转成规则检查器能吃的表格 JSON，带候选表、表头识别、预览与置信度。",
+      "summary_zh": "把 docx/xlsx/csv 转成规则检查器能吃的表格 JSON，带候选表、表头识别、预览与置信度。",
+      "tags": [
+        "data",
+        "dsh",
+        "cordis",
+        "ingest",
+        "docx",
+        "xlsx",
+        "csv"
+      ],
+      "group": "data",
+      "groupLabel": "data",
+      "aliases": [
+        "表格入库",
+        "Table Ingest"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-table-ingest",
+      "tools": 2,
+      "readmeLines": 406,
+      "updatedAt": "2026-12-06T00:53:00+08:00"
+    },
+    {
+      "id": "dsh-click",
+      "repo": "PerryLink/dsh-click",
+      "npmName": "dsh-click",
+      "displayName": {
+        "zh": "桌面控制",
+        "en": "Click"
+      },
+      "summary_en": "Cross-platform native desktop control tools for DeepSeek Harness (Windows first): screen_shot, screen_read (accessibility tree + pixel description for text-only models), click/type/scroll/key, and app",
+      "summary_zh": "桌面控制（桌面）",
+      "tags": [
+        "desktop",
+        "tools",
+        "桌面",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "computer-use",
+        "windows-automation",
+        "uiautomation"
+      ],
+      "group": "desktop",
+      "groupLabel": "桌面",
+      "aliases": [
+        "桌面控制",
+        "Click"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-click",
+      "tools": 10,
+      "readmeLines": 464,
+      "updatedAt": "2026-12-06T02:16:46+08:00"
+    },
+    {
+      "id": "dsh-draw",
+      "repo": "PerryLink/dsh-draw",
+      "npmName": "dsh-draw",
+      "displayName": {
+        "zh": "图像生成路由",
+        "en": "Draw"
+      },
+      "summary_en": "Unified static-image generation router for DeepSeek Harness: one image_generate tool with standard parameters, config-driven OpenAI-compatible engine routing (OpenAI Images, Zhipu CogView, and any com",
+      "summary_zh": "图像生成路由（桌面）",
+      "tags": [
+        "desktop",
+        "tools",
+        "桌面",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "image-generation",
+        "openai-images",
+        "cogview"
+      ],
+      "group": "desktop",
+      "groupLabel": "桌面",
+      "aliases": [
+        "图像生成路由",
+        "Draw"
+      ],
+      "status": "frozen",
+      "install": "dsh plugin --profile web add dsh-draw",
+      "tools": 2,
+      "readmeLines": 403,
+      "updatedAt": "2026-12-06T00:26:34+08:00"
+    },
+    {
+      "id": "dsh-talk",
+      "repo": "PerryLink/dsh-talk",
+      "npmName": "dsh-talk",
+      "displayName": {
+        "zh": "语音对话",
+        "en": "Talk"
+      },
+      "summary_en": "Voice-first session loop for DeepSeek Harness: a composer microphone button with browser/local speech-to-text (Web Speech, FunASR, whisper.cpp), a speak tool for text-to-speech replies (browser, edge-",
+      "summary_zh": "语音对话（桌面）",
+      "tags": [
+        "desktop",
+        "tools",
+        "桌面",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "voice",
+        "speech",
+        "tts"
+      ],
+      "group": "desktop",
+      "groupLabel": "桌面",
+      "aliases": [
+        "语音对话",
+        "Talk"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-talk",
+      "tools": 2,
+      "readmeLines": 498,
+      "updatedAt": "2026-12-06T01:54:09+08:00"
+    },
+    {
+      "id": "dsh-catalog",
+      "repo": "PerryLink/dsh-catalog",
+      "npmName": "dsh-family-catalog",
+      "displayName": {
+        "zh": "Catalog",
+        "en": "Catalog"
+      },
+      "summary_en": "DSH Community Market standard catalog source for the PerryLink dsh-* plugin family.",
+      "summary_zh": "",
+      "tags": [
+        "dev"
+      ],
+      "group": "dev",
+      "groupLabel": "",
+      "aliases": [],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-family-catalog",
+      "tools": 0,
+      "readmeLines": 278,
+      "updatedAt": "2026-12-06T12:24:24+08:00"
+    },
+    {
+      "id": "dsh-defend",
+      "repo": "PerryLink/dsh-defend",
+      "npmName": "dsh-defend",
+      "displayName": {
+        "zh": "注入防御",
+        "en": "Defend"
+      },
+      "summary_en": "Prompt-injection, jailbreak, and secret-leak detection with allow/ask/block interception for DeepSeek Harness: an Aho-Corasick pattern engine and heuristics ported from the Prompt-Injection-Payloads, ",
+      "summary_zh": "注入防御（安全）",
+      "tags": [
+        "dev",
+        "安全",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "security",
+        "prompt-injection",
+        "jailbreak"
+      ],
+      "group": "dev",
+      "groupLabel": "安全",
+      "aliases": [
+        "注入防御",
+        "Defend"
+      ],
+      "status": "frozen",
+      "install": "dsh plugin --profile web add dsh-defend",
+      "tools": 2,
+      "readmeLines": 417,
+      "updatedAt": "2026-12-06T10:34:28+08:00"
+    },
+    {
+      "id": "dsh-eval-pack",
+      "repo": "PerryLink/dsh-eval-pack",
+      "npmName": "dsh-eval-pack",
+      "displayName": {
+        "zh": "Eval pack 校验与评分",
+        "en": "Eval pack lint & grader"
+      },
+      "summary_en": "Public/synthetic eval-pack lint and deterministic JSON grader; not a validated benchmark.",
+      "summary_zh": "Eval pack 校验与评分（developer-tools）",
+      "tags": [
+        "dev",
+        "developer-tools",
+        "dsh",
+        "eval",
+        "harness",
+        "perrylink",
+        "testing"
+      ],
+      "group": "dev",
+      "groupLabel": "developer-tools",
+      "aliases": [
+        "Eval pack 校验与评分",
+        "Eval pack lint & grader"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-eval-pack",
+      "tools": 5,
+      "readmeLines": 325,
+      "updatedAt": "2026-12-06T00:41:10+08:00"
+    },
+    {
+      "id": "dsh-locator",
+      "repo": "PerryLink/dsh-locator",
+      "npmName": "dsh-locator",
+      "displayName": {
+        "zh": "全盘文件搜索",
+        "en": "Locator"
+      },
+      "summary_en": "Whole-disk, millisecond file search for DeepSeek Harness without Everything: a self-built cross-platform index, an Everything-style query language, agent tools and a Web search panel (Ctrl+Shift+F). W",
+      "summary_zh": "全盘文件搜索（tools）",
+      "tags": [
+        "dev",
+        "tools",
+        "interface",
+        "dsh",
+        "search",
+        "file-search",
+        "disk-index",
+        "everything",
+        "locator"
+      ],
+      "group": "dev",
+      "groupLabel": "tools",
+      "aliases": [
+        "全盘文件搜索",
+        "Locator"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-locator",
+      "tools": 33,
+      "readmeLines": 349,
+      "updatedAt": "2026-12-06T02:50:42+08:00"
+    },
+    {
+      "id": "dsh-observe",
+      "repo": "PerryLink/dsh-observe",
+      "npmName": "dsh-observe",
+      "displayName": {
+        "zh": "可观测性",
+        "en": "Observe"
+      },
+      "summary_en": "OpenTelemetry and Langfuse observability exporter for DeepSeek Harness: turn/step/tool/LLM spans, token and cost metrics, and sanitized LLM prompt/completion capture from the session/event stream, wit",
+      "summary_zh": "可观测性（观测）",
+      "tags": [
+        "dev",
+        "观测",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "opentelemetry",
+        "otel",
+        "otlp"
+      ],
+      "group": "dev",
+      "groupLabel": "观测",
+      "aliases": [
+        "可观测性",
+        "Observe"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-observe",
+      "tools": 0,
+      "readmeLines": 459,
+      "updatedAt": "2026-12-06T12:09:03+08:00"
+    },
+    {
+      "id": "dsh-param-repair",
+      "repo": "PerryLink/dsh-param-repair",
+      "npmName": "dsh-param-repair",
+      "displayName": {
+        "zh": "厂商参数映射与报文修复",
+        "en": "Vendor parameter mapping & JSON repair"
+      },
+      "summary_en": "Vendor parameter mapping and deterministic JSON repair for DeepSeek Harness: the /translate command maps temperature/top_p/max_tokens/stop/system across 11 vendors, and the tools/post-execute repair l",
+      "summary_zh": "厂商参数映射与报文修复（developer-tools）",
+      "tags": [
+        "dev",
+        "developer-tools",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "json-repair",
+        "schema-validation",
+        "parameter-mapping"
+      ],
+      "group": "dev",
+      "groupLabel": "developer-tools",
+      "aliases": [
+        "厂商参数映射与报文修复",
+        "Vendor parameter mapping & JSON repair"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-param-repair",
+      "tools": 0,
+      "readmeLines": 448,
+      "updatedAt": "2026-12-06T01:37:24+08:00"
+    },
+    {
+      "id": "dsh-plugin-ci",
+      "repo": "PerryLink/dsh-plugin-ci",
+      "npmName": "dsh-plugin-ci",
+      "displayName": {
+        "zh": "Plugin Ci",
+        "en": "Plugin Ci"
+      },
+      "summary_en": "Cross-version CI matrix and manifest gate for DeepSeek Harness plugins.",
+      "summary_zh": "",
+      "tags": [
+        "dev",
+        "dsh",
+        "ci",
+        "compatibility"
+      ],
+      "group": "dev",
+      "groupLabel": "",
+      "aliases": [],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-plugin-ci",
+      "tools": 0,
+      "readmeLines": 79,
+      "updatedAt": "2026-12-06T02:38:12+08:00"
+    },
+    {
+      "id": "dsh-plugin-dev",
+      "repo": "PerryLink/dsh-plugin-dev",
+      "npmName": "dsh-plugin-dev",
+      "displayName": {
+        "zh": "插件开发",
+        "en": "Plugin Dev"
+      },
+      "summary_en": "One command for the DeepSeek Harness plugin developer workflow.",
+      "summary_zh": "插件开发（developer-tools）",
+      "tags": [
+        "dev",
+        "developer-tools",
+        "dsh",
+        "developer",
+        "cli"
+      ],
+      "group": "dev",
+      "groupLabel": "developer-tools",
+      "aliases": [
+        "插件开发",
+        "Plugin Dev"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-plugin-dev",
+      "tools": 0,
+      "readmeLines": 252,
+      "updatedAt": "2026-12-06T02:38:12+08:00"
+    },
+    {
+      "id": "dsh-plugin-guide",
+      "repo": "PerryLink/dsh-plugin-guide",
+      "npmName": "dsh-plugin-guide",
+      "displayName": {
+        "zh": "DSH 插件指南",
+        "en": "DSH Plugin Guide"
+      },
+      "summary_en": "A practical guide to DSH plugin quality: ENTRY checks, FLOW checks, and BOOST guidance. Community guide; not official, not a certification, not a ranking.",
+      "summary_zh": "DSH 插件指南（developer-tools）",
+      "tags": [
+        "dev",
+        "developer-tools",
+        "dsh",
+        "cordis",
+        "plugin-development",
+        "standards",
+        "checklist",
+        "guide"
+      ],
+      "group": "dev",
+      "groupLabel": "developer-tools",
+      "aliases": [
+        "DSH 插件指南",
+        "DSH Plugin Guide"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-plugin-guide",
+      "tools": 0,
+      "readmeLines": 398,
+      "updatedAt": "2026-12-06T02:22:43+08:00"
+    },
+    {
+      "id": "dsh-plugin-portal",
+      "repo": "PerryLink/dsh-plugin-portal",
+      "npmName": "dsh-plugin-portal",
+      "displayName": {
+        "zh": "Plugin Portal",
+        "en": "Plugin Portal"
+      },
+      "summary_en": "Zero-dependency static portal for the @perrylink DeepSeek Harness plugin ecosystem",
+      "summary_zh": "",
+      "tags": [
+        "dev"
+      ],
+      "group": "dev",
+      "groupLabel": "",
+      "aliases": [],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-plugin-portal",
+      "tools": 0,
+      "readmeLines": 261,
+      "updatedAt": "2026-12-06T02:46:55+08:00"
+    },
+    {
+      "id": "dsh-plugin-tools",
+      "repo": "PerryLink/dsh-plugin-tools",
+      "npmName": "dsh-plugin-tools",
+      "displayName": {
+        "zh": "插件工具",
+        "en": "Plugin Tools"
+      },
+      "summary_en": "List, diagnose, and install the DeepSeek Harness plugin developer tools.",
+      "summary_zh": "插件工具（developer-tools）",
+      "tags": [
+        "dev",
+        "developer-tools",
+        "dsh",
+        "toolchain",
+        "tools"
+      ],
+      "group": "dev",
+      "groupLabel": "developer-tools",
+      "aliases": [
+        "插件工具",
+        "Plugin Tools"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-plugin-tools",
+      "tools": 0,
+      "readmeLines": 246,
+      "updatedAt": "2026-12-06T02:06:49+08:00"
+    },
+    {
+      "id": "dsh-policy-ledger",
+      "repo": "PerryLink/dsh-policy-ledger",
+      "npmName": "dsh-policy-ledger",
+      "displayName": {
+        "zh": "安装诊断",
+        "en": "Install doctor"
+      },
+      "summary_en": "Read-only install doctor: capability snapshot, tarball assert and install diagnosis.",
+      "summary_zh": "安装诊断（developer-tools）",
+      "tags": [
+        "dev",
+        "developer-tools",
+        "dsh",
+        "trust",
+        "install-doctor",
+        "capability-snapshot",
+        "perrylink",
+        "capability"
+      ],
+      "group": "dev",
+      "groupLabel": "developer-tools",
+      "aliases": [
+        "安装诊断",
+        "Install doctor"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-policy-ledger",
+      "tools": 9,
+      "readmeLines": 320,
+      "updatedAt": "2026-12-06T02:05:22+08:00"
+    },
+    {
+      "id": "dsh-provider-params",
+      "repo": "PerryLink/dsh-provider-params",
+      "npmName": "dsh-provider-params",
+      "displayName": {
+        "zh": "厂商参数映射",
+        "en": "Provider Params"
+      },
+      "summary_en": "Vendor parameter mapping and deterministic JSON repair for DeepSeek Harness: params_map/params_compare/params_vendors map temperature, top_p, max_tokens, stop, system and related fields across 11 LLM ",
+      "summary_zh": "厂商参数映射（developer-tools）",
+      "tags": [
+        "dev",
+        "developer-tools",
+        "dsh",
+        "provider",
+        "parameter-mapping",
+        "json-repair",
+        "llm-api",
+        "perrylink"
+      ],
+      "group": "dev",
+      "groupLabel": "developer-tools",
+      "aliases": [
+        "厂商参数映射",
+        "Provider Params"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-provider-params",
+      "tools": 5,
+      "readmeLines": 452,
+      "updatedAt": "2026-12-06T02:06:50+08:00"
+    },
+    {
+      "id": "dsh-score",
+      "repo": "PerryLink/dsh-score",
+      "npmName": "dsh-score",
+      "displayName": {
+        "zh": "插件评分",
+        "en": "Score"
+      },
+      "summary_en": "Multi-dimensional quality scoring for DeepSeek Harness plugins: scores one repo or npm package across install success (consuming dsh-test-drive results), maintenance activity, documentation completene",
+      "summary_zh": "插件评分（质量）",
+      "tags": [
+        "dev",
+        "质量",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "plugin-scoring",
+        "quality-score",
+        "leaderboard"
+      ],
+      "group": "dev",
+      "groupLabel": "质量",
+      "aliases": [
+        "插件评分",
+        "Score"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-score",
+      "tools": 4,
+      "readmeLines": 538,
+      "updatedAt": "2026-12-06T01:29:32+08:00"
+    },
+    {
+      "id": "dsh-test-drive",
+      "repo": "PerryLink/dsh-test-drive",
+      "npmName": "dsh-test-drive",
+      "displayName": {
+        "zh": "装机试驾",
+        "en": "Test Drive"
+      },
+      "summary_en": "Isolated install-and-smoke test drives for DeepSeek Harness plugins: installs a repo or npm package into a throwaway DSH_HOME profile, verifies the bundle patch layer and boot logs, records a structur",
+      "summary_zh": "装机试驾（质量）",
+      "tags": [
+        "dev",
+        "质量",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "plugin-testing",
+        "install-smoke",
+        "compatibility-matrix"
+      ],
+      "group": "dev",
+      "groupLabel": "质量",
+      "aliases": [
+        "装机试驾",
+        "Test Drive"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-test-drive",
+      "tools": 3,
+      "readmeLines": 561,
+      "updatedAt": "2026-12-06T01:28:40+08:00"
+    },
+    {
+      "id": "dsh-test-kit",
+      "repo": "PerryLink/dsh-test-kit",
+      "npmName": "@perrylink/dsh-test-kit",
+      "displayName": {
+        "zh": "插件测试套件",
+        "en": "Test Kit"
+      },
+      "summary_en": "Standalone install-and-smoke test drives for DeepSeek Harness plugins: run a target in a throwaway DSH_HOME, assert the bundle patch and boot, and emit a frozen-schema JSON record plus Markdown/JUnit ",
+      "summary_zh": "插件测试套件（developer-tools）",
+      "tags": [
+        "dev",
+        "developer-tools",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "plugin-testing",
+        "install-smoke",
+        "compatibility-matrix"
+      ],
+      "group": "dev",
+      "groupLabel": "developer-tools",
+      "aliases": [
+        "插件测试套件",
+        "Test Kit"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add @perrylink/dsh-test-kit",
+      "tools": 0,
+      "readmeLines": 348,
+      "updatedAt": "2026-12-06T12:14:31+08:00"
+    },
+    {
+      "id": "jevcore",
+      "repo": "PerryLink/jevcore",
+      "npmName": "jevcore-workspace",
+      "displayName": {
+        "zh": "Jevcore",
+        "en": "Jevcore"
+      },
+      "summary_en": "TypeSafe Jev for DeepSeek Harness: a framework-agnostic decision core and the DSH plugin built on it.",
+      "summary_zh": "",
+      "tags": [
+        "dev"
+      ],
+      "group": "dev",
+      "groupLabel": "",
+      "aliases": [],
+      "status": "active",
+      "install": "dsh plugin --profile web add jevcore-workspace",
+      "tools": 0,
+      "readmeLines": 583,
+      "updatedAt": "2026-12-06T12:21:09+08:00"
+    },
+    {
+      "id": "dsh-primer",
+      "repo": "PerryLink/dsh-primer",
+      "npmName": "dsh-primer",
+      "displayName": {
+        "zh": "插件开发指南",
+        "en": "Primer"
+      },
+      "summary_en": "DSH plugin development as an on-demand agent skill: official docs mirror, version-compatibility matrix, migration seams, measured pitfalls, plus a scaffolder, checker and pack verifier CLI.",
+      "summary_zh": "插件开发指南（生态）",
+      "tags": [
+        "ecosystem",
+        "knowledge",
+        "生态",
+        "dsh",
+        "dsh-plugin-development",
+        "dsh-skill",
+        "deepseek",
+        "cordis",
+        "plugin-development"
+      ],
+      "group": "ecosystem",
+      "groupLabel": "生态",
+      "aliases": [
+        "插件开发指南",
+        "Primer"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-primer",
+      "tools": 0,
+      "readmeLines": 504,
+      "updatedAt": "2026-12-06T00:45:09+08:00"
+    },
+    {
+      "id": "dsh-ghg",
+      "repo": "PerryLink/dsh-ghg",
+      "npmName": "dsh-ghg",
+      "displayName": {
+        "zh": "用电碳排放（范围二）",
+        "en": "Electricity GHG (Scope 2)"
+      },
+      "summary_en": "Electricity activity ingest, location-based GHG calculation, row verification, workpaper and partial ESRS pack.",
+      "summary_zh": "用电碳排放（范围二）（esg）",
+      "tags": [
+        "esg",
+        "dsh",
+        "ghg",
+        "electricity",
+        "perrylink",
+        "esrs"
+      ],
+      "group": "esg",
+      "groupLabel": "esg",
+      "aliases": [
+        "用电碳排放（范围二）",
+        "Electricity GHG (Scope 2)"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-ghg",
+      "tools": 14,
+      "readmeLines": 458,
+      "updatedAt": "2026-12-06T00:41:19+08:00"
+    },
+    {
+      "id": "dsh-ap-three-way",
+      "repo": "PerryLink/dsh-ap-three-way",
+      "npmName": "dsh-ap-three-way",
+      "displayName": {
+        "zh": "AP 三单匹配",
+        "en": "AP three-way match"
+      },
+      "summary_en": "AP invoice/PO/GRN three-way match with tolerance policy and exception workpaper.",
+      "summary_zh": "AP 三单匹配（finance）",
+      "tags": [
+        "finance",
+        "dsh",
+        "ap",
+        "three-way-match",
+        "perrylink",
+        "invoice"
+      ],
+      "group": "finance",
+      "groupLabel": "finance",
+      "aliases": [
+        "AP 三单匹配",
+        "AP three-way match"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-ap-three-way",
+      "tools": 7,
+      "readmeLines": 289,
+      "updatedAt": "2026-12-06T00:01:27+08:00"
+    },
+    {
+      "id": "dsh-ar-aging",
+      "repo": "PerryLink/dsh-ar-aging",
+      "npmName": "dsh-ar-aging",
+      "displayName": {
+        "zh": "应收账龄分析",
+        "en": "AR Aging"
+      },
+      "summary_en": "AR ledger ingest, age-bucket report, customer summary, overdue ratio and top overdue customers; local CSV only.",
+      "summary_zh": "应收账龄分析（finance）",
+      "tags": [
+        "finance",
+        "dsh",
+        "accounts-receivable",
+        "ar-aging",
+        "aging-report",
+        "csv"
+      ],
+      "group": "finance",
+      "groupLabel": "finance",
+      "aliases": [
+        "应收账龄分析",
+        "AR Aging"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-ar-aging",
+      "tools": 4,
+      "readmeLines": 302,
+      "updatedAt": "2026-12-06T02:06:48+08:00"
+    },
+    {
+      "id": "dsh-ar-collection",
+      "repo": "PerryLink/dsh-ar-collection",
+      "npmName": "dsh-ar-collection",
+      "displayName": {
+        "zh": "应收催收计划",
+        "en": "AR Collection"
+      },
+      "summary_en": "Per-customer receivables collection plan, local Chinese collection-letter drafts and collection-list CSV; local files only.",
+      "summary_zh": "应收催收计划（finance）",
+      "tags": [
+        "finance",
+        "dsh",
+        "accounts-receivable",
+        "collections",
+        "dunning",
+        "receivables"
+      ],
+      "group": "finance",
+      "groupLabel": "finance",
+      "aliases": [
+        "应收催收计划",
+        "AR Collection"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-ar-collection",
+      "tools": 4,
+      "readmeLines": 308,
+      "updatedAt": "2026-12-06T02:06:48+08:00"
+    },
+    {
+      "id": "dsh-attendance-check",
+      "repo": "PerryLink/dsh-attendance-check",
+      "npmName": "dsh-attendance-check",
+      "displayName": {
+        "zh": "考勤与加班核对",
+        "en": "Attendance Check"
+      },
+      "summary_en": "Attendance and overtime reconciliation from a local punch CSV: daily hours, overtime, over-limit days, missing punches, short breaks, monthly cap flags and a reconciliation CSV; local files only.",
+      "summary_zh": "考勤与加班核对（finance）",
+      "tags": [
+        "finance",
+        "dsh",
+        "attendance",
+        "overtime",
+        "timesheet",
+        "punch-clock",
+        "payroll"
+      ],
+      "group": "finance",
+      "groupLabel": "finance",
+      "aliases": [
+        "考勤与加班核对",
+        "Attendance Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-attendance-check",
+      "tools": 4,
+      "readmeLines": 301,
+      "updatedAt": "2026-12-06T00:40:56+08:00"
+    },
+    {
+      "id": "dsh-bankrec",
+      "repo": "PerryLink/dsh-bankrec",
+      "npmName": "dsh-bankrec",
+      "displayName": {
+        "zh": "银行流水对账",
+        "en": "Bank statement reconciliation"
+      },
+      "summary_en": "Bank statement ingest, CAMT.053/MT940 reconciliation and 3-sheet workpaper.",
+      "summary_zh": "银行流水对账（finance）",
+      "tags": [
+        "finance",
+        "dsh",
+        "bank-rec",
+        "reconciliation",
+        "perrylink",
+        "camt"
+      ],
+      "group": "finance",
+      "groupLabel": "finance",
+      "aliases": [
+        "银行流水对账",
+        "Bank statement reconciliation"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-bankrec",
+      "tools": 10,
+      "readmeLines": 272,
+      "updatedAt": "2026-12-06T00:40:57+08:00"
+    },
+    {
+      "id": "dsh-einvoice",
+      "repo": "PerryLink/dsh-einvoice",
+      "npmName": "dsh-einvoice",
+      "displayName": {
+        "zh": "中国电子发票（文件级）",
+        "en": "China e-invoice (file-level)"
+      },
+      "summary_en": "File-level Chinese e-invoice (OFD/XML) ingest, parse, dedup and local archive.",
+      "summary_zh": "中国电子发票（文件级）（finance）",
+      "tags": [
+        "finance",
+        "dsh",
+        "einvoice",
+        "invoice",
+        "ofd",
+        "perrylink"
+      ],
+      "group": "finance",
+      "groupLabel": "finance",
+      "aliases": [
+        "中国电子发票（文件级）",
+        "China e-invoice (file-level)"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-einvoice",
+      "tools": 13,
+      "readmeLines": 352,
+      "updatedAt": "2026-12-06T00:41:10+08:00"
+    },
+    {
+      "id": "dsh-finops-suite",
+      "repo": "PerryLink/dsh-finops-suite",
+      "npmName": "dsh-finops-suite",
+      "displayName": {
+        "zh": "财务运营套件",
+        "en": "Finance ops suite"
+      },
+      "summary_en": "One-command install for dsh-einvoice, dsh-bankrec, dsh-ap-three-way and dsh-travel-recon.",
+      "summary_zh": "财务运营套件（finance）",
+      "tags": [
+        "finance",
+        "dsh",
+        "dsh-bundle",
+        "perrylink",
+        "suite"
+      ],
+      "group": "finance",
+      "groupLabel": "finance",
+      "aliases": [
+        "财务运营套件",
+        "Finance ops suite"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-finops-suite",
+      "tools": 0,
+      "readmeLines": 468,
+      "updatedAt": "2026-12-06T00:41:17+08:00"
+    },
+    {
+      "id": "dsh-invoice-ledger",
+      "repo": "PerryLink/dsh-invoice-ledger",
+      "npmName": "dsh-invoice-ledger",
+      "displayName": {
+        "zh": "发票台账核对",
+        "en": "Invoice Ledger"
+      },
+      "summary_en": "核对发票台账：重复报销、价税勾稽、抬头、日期、模板占位符，输出异常清单与规范化台账。",
+      "summary_zh": "核对发票台账：重复报销、价税勾稽、抬头、日期、模板占位符，输出异常清单与规范化台账。",
+      "tags": [
+        "finance",
+        "dsh",
+        "cordis",
+        "invoice",
+        "ledger",
+        "reimbursement",
+        "duplicate"
+      ],
+      "group": "finance",
+      "groupLabel": "finance",
+      "aliases": [
+        "发票台账核对",
+        "Invoice Ledger"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-invoice-ledger",
+      "tools": 2,
+      "readmeLines": 427,
+      "updatedAt": "2026-12-06T00:41:25+08:00"
+    },
+    {
+      "id": "dsh-payroll-audit",
+      "repo": "PerryLink/dsh-payroll-audit",
+      "npmName": "dsh-payroll-audit",
+      "displayName": {
+        "zh": "工资表审计",
+        "en": "Payroll Audit"
+      },
+      "summary_en": "按已核实的社保/公积金/个税参数核对工资表，逐条给出差异与依据，不代申报。",
+      "summary_zh": "按已核实的社保/公积金/个税参数核对工资表，逐条给出差异与依据，不代申报。",
+      "tags": [
+        "finance",
+        "dsh",
+        "cordis",
+        "payroll",
+        "social"
+      ],
+      "group": "finance",
+      "groupLabel": "finance",
+      "aliases": [
+        "工资表审计",
+        "Payroll Audit"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-payroll-audit",
+      "tools": 2,
+      "readmeLines": 412,
+      "updatedAt": "2026-12-06T00:41:34+08:00"
+    },
+    {
+      "id": "dsh-rfq-compare",
+      "repo": "PerryLink/dsh-rfq-compare",
+      "npmName": "dsh-rfq-compare",
+      "displayName": {
+        "zh": "供应商比价",
+        "en": "RFQ Compare"
+      },
+      "summary_en": "Ingest supplier quotes, compare them per material, flag below-cost / over-budget / expired quotes and export a comparison CSV; amounts stay in integer cents.",
+      "summary_zh": "供应商比价（finance）",
+      "tags": [
+        "finance",
+        "dsh",
+        "rfq",
+        "quote",
+        "procurement",
+        "compare",
+        "csv"
+      ],
+      "group": "finance",
+      "groupLabel": "finance",
+      "aliases": [
+        "供应商比价",
+        "RFQ Compare"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-rfq-compare",
+      "tools": 4,
+      "readmeLines": 349,
+      "updatedAt": "2026-12-06T00:44:58+08:00"
+    },
+    {
+      "id": "dsh-travel-recon",
+      "repo": "PerryLink/dsh-travel-recon",
+      "npmName": "dsh-travel-recon",
+      "displayName": {
+        "zh": "差旅对账与政策检查",
+        "en": "Travel reconciliation & policy check"
+      },
+      "summary_en": "Travel order/invoice/card ingest, dedupe, three-way match, read-only policy check and ledger export.",
+      "summary_zh": "差旅对账与政策检查（finance）",
+      "tags": [
+        "finance",
+        "dsh",
+        "travel",
+        "expense",
+        "reconciliation",
+        "perrylink"
+      ],
+      "group": "finance",
+      "groupLabel": "finance",
+      "aliases": [
+        "差旅对账与政策检查",
+        "Travel reconciliation & policy check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-travel-recon",
+      "tools": 8,
+      "readmeLines": 464,
+      "updatedAt": "2026-12-06T00:51:55+08:00"
+    },
+    {
+      "id": "dsh-soe-decision-check",
+      "repo": "PerryLink/dsh-soe-decision-check",
+      "npmName": "dsh-soe-decision-check",
+      "displayName": {
+        "zh": "三重一大决策台账核对",
+        "en": "SOE Decision Check"
+      },
+      "summary_en": "三重一大决策台账核对（按前置研究、会议审议与决议记录核对程序留痕，仅提示差异，不作出定性结论）",
+      "summary_zh": "三重一大决策台账核对（按前置研究、会议审议与决议记录核对程序留痕，仅提示差异，不作出定性结论）",
+      "tags": [
+        "governance",
+        "治理",
+        "dsh",
+        "cordis",
+        "soe",
+        "decision"
+      ],
+      "group": "governance",
+      "groupLabel": "治理",
+      "aliases": [
+        "三重一大决策台账核对",
+        "SOE Decision Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-soe-decision-check",
+      "tools": 2,
+      "readmeLines": 485,
+      "updatedAt": "2026-12-06T00:49:05+08:00"
+    },
+    {
+      "id": "dsh-sop-sync-check",
+      "repo": "PerryLink/dsh-sop-sync-check",
+      "npmName": "dsh-sop-sync-check",
+      "displayName": {
+        "zh": "作业规程同步核对",
+        "en": "SOP Sync Check"
+      },
+      "summary_en": "作业规程与 FMEA／控制计划一致性核对（按编号与版本核对三份文件是否同步，仅提示差异，不作出定性结论）",
+      "summary_zh": "作业规程与 FMEA／控制计划一致性核对（按编号与版本核对三份文件是否同步，仅提示差异，不作出定性结论）",
+      "tags": [
+        "governance",
+        "治理",
+        "dsh",
+        "cordis",
+        "sop",
+        "sync"
+      ],
+      "group": "governance",
+      "groupLabel": "治理",
+      "aliases": [
+        "作业规程同步核对",
+        "SOP Sync Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-sop-sync-check",
+      "tools": 2,
+      "readmeLines": 448,
+      "updatedAt": "2026-12-06T00:49:16+08:00"
+    },
+    {
+      "id": "dsh-autotier",
+      "repo": "PerryLink/dsh-autotier",
+      "npmName": "dsh-autotier",
+      "displayName": {
+        "zh": "模型分层路由",
+        "en": "Autotier"
+      },
+      "summary_en": "Automatic strong/cheap model-tier routing for DeepSeek Harness: intent-gated tier landing on the agent/request waterfall, plan-mode handoff (strong plans, cheap implements), deterministic high-risk gu",
+      "summary_zh": "模型分层路由（集成）",
+      "tags": [
+        "integration",
+        "model",
+        "agent",
+        "集成",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "router",
+        "model-tier",
+        "cost"
+      ],
+      "group": "integration",
+      "groupLabel": "集成",
+      "aliases": [
+        "模型分层路由",
+        "Autotier"
+      ],
+      "status": "frozen",
+      "install": "dsh plugin --profile web add dsh-autotier",
+      "tools": 4,
+      "readmeLines": 489,
+      "updatedAt": "2026-12-06T01:06:23+08:00"
+    },
+    {
+      "id": "dsh-cert-mcp",
+      "repo": "PerryLink/dsh-cert-mcp",
+      "npmName": "dsh-cert-mcp",
+      "displayName": {
+        "zh": "认证 MCP",
+        "en": "Certification MCP"
+      },
+      "summary_en": "Read-only MCP server exposing the dsh-plugin-attestation registry: certification grades, snapshots and five-dimension evidence for DeepSeek Harness plugins.",
+      "summary_zh": "认证 MCP（生态）",
+      "tags": [
+        "integration",
+        "生态",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "dsh",
+        "certification",
+        "supply-chain-security"
+      ],
+      "group": "integration",
+      "groupLabel": "生态",
+      "aliases": [
+        "认证 MCP",
+        "Certification MCP"
+      ],
+      "status": "frozen",
+      "install": "dsh plugin --profile web add dsh-cert-mcp",
+      "tools": 1,
+      "readmeLines": 384,
+      "updatedAt": "2026-12-06T12:23:47+08:00"
+    },
+    {
+      "id": "dsh-claude-move",
+      "repo": "PerryLink/dsh-claude-move",
+      "npmName": "dsh-claude-move",
+      "displayName": {
+        "zh": "配置迁移",
+        "en": "Claude Move"
+      },
+      "summary_en": "Four-source migration wizard: copy Claude Code, Codex, OpenCode and Hermes sessions, memories, skills, instructions and slash commands into DeepSeek Harness as resumable sessions — copy-only, approval",
+      "summary_zh": "配置迁移（集成）",
+      "tags": [
+        "integration",
+        "集成",
+        "dsh",
+        "claude-code",
+        "migration",
+        "session-import",
+        "resume"
+      ],
+      "group": "integration",
+      "groupLabel": "集成",
+      "aliases": [
+        "配置迁移",
+        "Claude Move"
+      ],
+      "status": "frozen",
+      "install": "dsh plugin --profile web add dsh-claude-move",
+      "tools": 0,
+      "readmeLines": 543,
+      "updatedAt": "2026-12-06T12:14:25+08:00"
+    },
+    {
+      "id": "dsh-dida",
+      "repo": "PerryLink/dsh-dida",
+      "npmName": "dsh-dida",
+      "displayName": {
+        "zh": "滴答清单桥",
+        "en": "Dida"
+      },
+      "summary_en": "TickTick (Dida365) task bridge for DeepSeek Harness: a Session-header task panel (list filter, quick add, complete, delete, due dates, drag reorder) over the official TickTick MCP endpoint, a Ticktick",
+      "summary_zh": "滴答清单桥（集成）",
+      "tags": [
+        "integration",
+        "集成",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "ticktick",
+        "dida365",
+        "todo"
+      ],
+      "group": "integration",
+      "groupLabel": "集成",
+      "aliases": [
+        "滴答清单桥",
+        "Dida"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-dida",
+      "tools": 12,
+      "readmeLines": 498,
+      "updatedAt": "2026-12-06T12:08:29+08:00"
+    },
+    {
+      "id": "dsh-github",
+      "repo": "PerryLink/dsh-github",
+      "npmName": "@perrylink/dsh-github",
+      "displayName": {
+        "zh": "GitHub 集成",
+        "en": "GitHub"
+      },
+      "summary_en": "Official-grade GitHub CI for DeepSeek Harness: composite action (review PRs / fix CI / report), polling PR review bot with idempotent inline comments, a status-check gate, and approval-gated PR/issue/",
+      "summary_zh": "GitHub 集成（integration）",
+      "tags": [
+        "integration",
+        "dsh",
+        "github",
+        "github-actions",
+        "pull-request",
+        "code-review",
+        "ci"
+      ],
+      "group": "integration",
+      "groupLabel": "integration",
+      "aliases": [
+        "GitHub 集成",
+        "GitHub"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add @perrylink/dsh-github",
+      "tools": 30,
+      "readmeLines": 508,
+      "updatedAt": "2026-12-06T12:08:37+08:00"
+    },
+    {
+      "id": "dsh-laya",
+      "repo": "PerryLink/dsh-laya",
+      "npmName": "dsh-laya",
+      "displayName": {
+        "zh": "Laya 决策引擎",
+        "en": "Laya"
+      },
+      "summary_en": "Laya typed decisions (noul / choice / score) as a first-class Cordis service and model-visible tools for DeepSeek Harness.",
+      "summary_zh": "Laya 决策引擎（集成）",
+      "tags": [
+        "integration",
+        "model",
+        "tools",
+        "集成",
+        "cordis",
+        "laya",
+        "decision-model",
+        "system-one",
+        "typed-decisions"
+      ],
+      "group": "integration",
+      "groupLabel": "集成",
+      "aliases": [
+        "Laya 决策引擎",
+        "Laya"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-laya",
+      "tools": 0,
+      "readmeLines": 407,
+      "updatedAt": "2026-12-06T00:41:27+08:00"
+    },
+    {
+      "id": "dsh-local-ai",
+      "repo": "PerryLink/dsh-local-ai",
+      "npmName": "dsh-local-ai",
+      "displayName": {
+        "zh": "本地模型",
+        "en": "Local AI"
+      },
+      "summary_en": "Local-model (Ollama) integration for DeepSeek Harness: discover, pull, remove, and inspect local models, route requests to them by task type or keyword with automatic fallback to the cloud, and get a ",
+      "summary_zh": "本地模型（集成）",
+      "tags": [
+        "integration",
+        "model",
+        "集成",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "ollama",
+        "local-llm",
+        "local-models"
+      ],
+      "group": "integration",
+      "groupLabel": "集成",
+      "aliases": [
+        "本地模型",
+        "Local AI"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-local-ai",
+      "tools": 10,
+      "readmeLines": 488,
+      "updatedAt": "2026-12-06T12:08:46+08:00"
+    },
+    {
+      "id": "dsh-lsp-actions",
+      "repo": "PerryLink/dsh-lsp-actions",
+      "npmName": "dsh-lsp-actions",
+      "displayName": {
+        "zh": "LSP 动作",
+        "en": "LSP Actions"
+      },
+      "summary_en": "LSP action surface for DeepSeek Harness: diagnostics, formatting, completion, code actions, symbols, signature help, inlay hints, and rename tools over language servers, plus the editor action protoco",
+      "summary_zh": "LSP 动作（集成）",
+      "tags": [
+        "integration",
+        "tools",
+        "集成",
+        "dsh",
+        "lsp",
+        "language-server",
+        "diagnostics",
+        "formatting",
+        "completion"
+      ],
+      "group": "integration",
+      "groupLabel": "集成",
+      "aliases": [
+        "LSP 动作",
+        "LSP Actions"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-lsp-actions",
+      "tools": 16,
+      "readmeLines": 535,
+      "updatedAt": "2026-12-06T12:30:54+08:00"
+    },
+    {
+      "id": "dsh-mcp-panel",
+      "repo": "PerryLink/dsh-mcp-panel",
+      "npmName": "dsh-mcp-panel",
+      "displayName": {
+        "zh": "MCP 面板",
+        "en": "MCP Panel"
+      },
+      "summary_en": "MCP management console for the official DeepSeek Harness MCP client: /mcp command with health diagnostics and pipeline trial calls, a Settings MCP tab with server CRUD (append-only profile-patch fragm",
+      "summary_zh": "MCP 面板（集成）",
+      "tags": [
+        "integration",
+        "集成",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "mcp",
+        "mcp-client",
+        "mcp-console"
+      ],
+      "group": "integration",
+      "groupLabel": "集成",
+      "aliases": [
+        "MCP 面板",
+        "MCP Panel"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-mcp-panel",
+      "tools": 2,
+      "readmeLines": 463,
+      "updatedAt": "2026-12-06T12:12:09+08:00"
+    },
+    {
+      "id": "dsh-phocinae",
+      "repo": "PerryLink/dsh-phocinae",
+      "npmName": "dsh-phocinae",
+      "displayName": {
+        "zh": "Phocinae 决策层",
+        "en": "Phocinae"
+      },
+      "summary_en": "Local non-generative decision layer for DeepSeek Harness: the phocinae_ask / phocinae_gate tools backed by a Phocinae-Largha-150M-v1 server, plus a fail-closed approval gate on tools/pre-execute with ",
+      "summary_zh": "Phocinae 决策层（研究）",
+      "tags": [
+        "integration",
+        "研究",
+        "dsh",
+        "phocinae",
+        "decision-model",
+        "approval-gate",
+        "pre-tool-use",
+        "escalation"
+      ],
+      "group": "integration",
+      "groupLabel": "研究",
+      "aliases": [
+        "Phocinae 决策层",
+        "Phocinae"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-phocinae",
+      "tools": 0,
+      "readmeLines": 363,
+      "updatedAt": "2026-12-06T02:50:43+08:00"
+    },
+    {
+      "id": "dsh-phone-inbox",
+      "repo": "PerryLink/dsh-phone-inbox",
+      "npmName": "dsh-phone-inbox",
+      "displayName": {
+        "zh": "手机收件箱",
+        "en": "Phone Inbox"
+      },
+      "summary_en": "The session's inbound phone (WeChat bridge) attachment inbox: list the attachments this conversation actually received and adopt one into the workspace on demand.",
+      "summary_zh": "手机收件箱（集成）",
+      "tags": [
+        "integration",
+        "interface",
+        "集成",
+        "dsh",
+        "cordis",
+        "wechat",
+        "inbox",
+        "attachment",
+        "phone"
+      ],
+      "group": "integration",
+      "groupLabel": "集成",
+      "aliases": [
+        "手机收件箱",
+        "Phone Inbox"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-phone-inbox",
+      "tools": 4,
+      "readmeLines": 656,
+      "updatedAt": "2026-12-06T12:26:33+08:00"
+    },
+    {
+      "id": "dsh-reach",
+      "repo": "PerryLink/dsh-reach",
+      "npmName": "dsh-reach",
+      "displayName": {
+        "zh": "多渠道审批桥",
+        "en": "Reach"
+      },
+      "summary_en": "Multi-channel decision & remote-control bridge for DeepSeek Harness: pushes any workspace's approval/question cards to IM channels (WeChat iLink first) and answers them from chat, with a session conso",
+      "summary_zh": "多渠道审批桥（集成）",
+      "tags": [
+        "integration",
+        "集成",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "wechat",
+        "ilink",
+        "clawbot"
+      ],
+      "group": "integration",
+      "groupLabel": "集成",
+      "aliases": [
+        "多渠道审批桥",
+        "Reach"
+      ],
+      "status": "frozen",
+      "install": "dsh plugin --profile web add dsh-reach",
+      "tools": 2,
+      "readmeLines": 352,
+      "updatedAt": "2026-12-06T10:41:19+08:00"
+    },
+    {
+      "id": "dsh-translate",
+      "repo": "PerryLink/dsh-translate",
+      "npmName": "dsh-translate",
+      "displayName": {
+        "zh": "整页翻译",
+        "en": "Full-page translation"
+      },
+      "summary_en": "Full-page translation for DeepSeek Harness: translate the rendered web GUI into your language with your own model route, preserving code, paths, commands, identifiers, numbers and product names. Displ",
+      "summary_zh": "整页翻译（集成）",
+      "tags": [
+        "integration",
+        "interface",
+        "tools",
+        "集成",
+        "dsh",
+        "translation",
+        "i18n",
+        "dom",
+        "client-plugin",
+        "model-route"
+      ],
+      "group": "integration",
+      "groupLabel": "集成",
+      "aliases": [
+        "整页翻译",
+        "Full-page translation"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-translate",
+      "tools": 0,
+      "readmeLines": 131,
+      "updatedAt": "2026-12-06T02:50:43+08:00"
+    },
+    {
+      "id": "dsh-contract-renewal",
+      "repo": "PerryLink/dsh-contract-renewal",
+      "npmName": "dsh-contract-renewal",
+      "displayName": {
+        "zh": "合同续签台账",
+        "en": "Contract Renewal"
+      },
+      "summary_en": "Register contracts, list expired / renewal-window / soon-due exposure by a given date, and export CSV; local files only.",
+      "summary_zh": "合同续签台账（legal）",
+      "tags": [
+        "legal",
+        "dsh",
+        "contract",
+        "renewal",
+        "expiry",
+        "csv"
+      ],
+      "group": "legal",
+      "groupLabel": "legal",
+      "aliases": [
+        "合同续签台账",
+        "Contract Renewal"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-contract-renewal",
+      "tools": 4,
+      "readmeLines": 335,
+      "updatedAt": "2026-12-06T02:04:07+08:00"
+    },
+    {
+      "id": "dsh-contract-suite",
+      "repo": "PerryLink/dsh-contract-suite",
+      "npmName": "dsh-contract-suite",
+      "displayName": {
+        "zh": "合同法务套件",
+        "en": "Contract ops suite"
+      },
+      "summary_en": "One-command install for dsh-legal-intake and dsh-legal-clause.",
+      "summary_zh": "合同法务套件（legal）",
+      "tags": [
+        "legal",
+        "dsh",
+        "dsh-bundle",
+        "perrylink",
+        "suite"
+      ],
+      "group": "legal",
+      "groupLabel": "legal",
+      "aliases": [
+        "合同法务套件",
+        "Contract ops suite"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-contract-suite",
+      "tools": 0,
+      "readmeLines": 449,
+      "updatedAt": "2026-12-06T00:41:04+08:00"
+    },
+    {
+      "id": "dsh-decision-record",
+      "repo": "PerryLink/dsh-decision-record",
+      "npmName": "dsh-decision-record",
+      "displayName": {
+        "zh": "Decision Record",
+        "en": "Decision Record"
+      },
+      "summary_en": "Turn a DeepSeek Harness session into architecture decision records: decisions, context, alternatives, consequences and evidence.",
+      "summary_zh": "",
+      "tags": [
+        "legal",
+        "dsh",
+        "adr",
+        "decision-record",
+        "handoff"
+      ],
+      "group": "legal",
+      "groupLabel": "",
+      "aliases": [],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-decision-record",
+      "tools": 0,
+      "readmeLines": 72,
+      "updatedAt": "2026-12-06T00:11:13+08:00"
+    },
+    {
+      "id": "dsh-evidence-check",
+      "repo": "PerryLink/dsh-evidence-check",
+      "npmName": "dsh-evidence-check",
+      "displayName": {
+        "zh": "证据清单核对",
+        "en": "Evidence List Check"
+      },
+      "summary_en": "证据清单齐备性核对（按待证事实与证据要素核对清单自洽，仅提示差异，不作出定性结论）",
+      "summary_zh": "证据清单齐备性核对（按待证事实与证据要素核对清单自洽，仅提示差异，不作出定性结论）",
+      "tags": [
+        "legal",
+        "法律",
+        "dsh",
+        "cordis",
+        "evidence"
+      ],
+      "group": "legal",
+      "groupLabel": "法律",
+      "aliases": [
+        "证据清单核对",
+        "Evidence List Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-evidence-check",
+      "tools": 2,
+      "readmeLines": 420,
+      "updatedAt": "2026-12-06T00:41:11+08:00"
+    },
+    {
+      "id": "dsh-labor-contract",
+      "repo": "PerryLink/dsh-labor-contract",
+      "npmName": "dsh-labor-contract",
+      "displayName": {
+        "zh": "劳动合同体检",
+        "en": "Labor Contract"
+      },
+      "summary_en": "Review a labor contract's required clauses, probation cap and probation pay ratio; batch-check contract dates and export an issue list. Local only, not legal advice.",
+      "summary_zh": "劳动合同体检（legal）",
+      "tags": [
+        "legal",
+        "dsh",
+        "labor",
+        "contract",
+        "hr",
+        "probation",
+        "compliance"
+      ],
+      "group": "legal",
+      "groupLabel": "legal",
+      "aliases": [
+        "劳动合同体检",
+        "Labor Contract"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-labor-contract",
+      "tools": 4,
+      "readmeLines": 351,
+      "updatedAt": "2026-12-06T02:04:51+08:00"
+    },
+    {
+      "id": "dsh-lawcite-adapter",
+      "repo": "PerryLink/dsh-lawcite-adapter",
+      "npmName": "dsh-lawcite-adapter",
+      "displayName": {
+        "zh": "法条引用核对",
+        "en": "Legal Citation Check"
+      },
+      "summary_en": "法条引用与文书要素核对（按名称、条号、原文与效力状态核对引用可核验性，仅提示差异，不作出定性结论）",
+      "summary_zh": "法条引用与文书要素核对（按名称、条号、原文与效力状态核对引用可核验性，仅提示差异，不作出定性结论）",
+      "tags": [
+        "legal",
+        "法律",
+        "dsh",
+        "cordis",
+        "lawcite"
+      ],
+      "group": "legal",
+      "groupLabel": "法律",
+      "aliases": [
+        "法条引用核对",
+        "Legal Citation Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-lawcite-adapter",
+      "tools": 2,
+      "readmeLines": 461,
+      "updatedAt": "2026-12-06T00:41:26+08:00"
+    },
+    {
+      "id": "dsh-legal-clause",
+      "repo": "PerryLink/dsh-legal-clause",
+      "npmName": "dsh-legal-clause",
+      "displayName": {
+        "zh": "合同条款与 playbook 审查",
+        "en": "Contract clause & playbook review"
+      },
+      "summary_en": "Legal clause tree, 12-key playbook mapping and unresolved report.",
+      "summary_zh": "合同条款与 playbook 审查（legal）",
+      "tags": [
+        "legal",
+        "dsh",
+        "clause",
+        "contract",
+        "perrylink",
+        "playbook"
+      ],
+      "group": "legal",
+      "groupLabel": "legal",
+      "aliases": [
+        "合同条款与 playbook 审查",
+        "Contract clause & playbook review"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-legal-clause",
+      "tools": 8,
+      "readmeLines": 476,
+      "updatedAt": "2026-12-06T02:06:49+08:00"
+    },
+    {
+      "id": "dsh-legal-intake",
+      "repo": "PerryLink/dsh-legal-intake",
+      "npmName": "dsh-legal-intake",
+      "displayName": {
+        "zh": "法务需求收件",
+        "en": "Legal request intake"
+      },
+      "summary_en": "Legal request intake from EML, thread dedupe and ledger export.",
+      "summary_zh": "法务需求收件（legal）",
+      "tags": [
+        "legal",
+        "dsh",
+        "intake",
+        "contract",
+        "perrylink",
+        "eml"
+      ],
+      "group": "legal",
+      "groupLabel": "legal",
+      "aliases": [
+        "法务需求收件",
+        "Legal request intake"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-legal-intake",
+      "tools": 5,
+      "readmeLines": 385,
+      "updatedAt": "2026-12-06T00:41:28+08:00"
+    },
+    {
+      "id": "dsh-pleading-draft",
+      "repo": "PerryLink/dsh-pleading-draft",
+      "npmName": "dsh-pleading-draft",
+      "displayName": {
+        "zh": "起诉状要素核对",
+        "en": "Pleading Draft Check"
+      },
+      "summary_en": "起诉状要素齐备性核对（按诉请、事实、证据、法条四要素核对文书齐备，仅提示差异，不作出定性结论）",
+      "summary_zh": "起诉状要素齐备性核对（按诉请、事实、证据、法条四要素核对文书齐备，仅提示差异，不作出定性结论）",
+      "tags": [
+        "legal",
+        "法律",
+        "dsh",
+        "cordis",
+        "pleading",
+        "draft"
+      ],
+      "group": "legal",
+      "groupLabel": "法律",
+      "aliases": [
+        "起诉状要素核对",
+        "Pleading Draft Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-pleading-draft",
+      "tools": 2,
+      "readmeLines": 461,
+      "updatedAt": "2026-12-06T00:41:35+08:00"
+    },
+    {
+      "id": "dsh-freight-audit",
+      "repo": "PerryLink/dsh-freight-audit",
+      "npmName": "dsh-freight-audit",
+      "displayName": {
+        "zh": "运费账单审计",
+        "en": "Freight bill audit"
+      },
+      "summary_en": "Freight ratecard versioning, carrier bill audit, recovery summary and variance export.",
+      "summary_zh": "运费账单审计（logistics）",
+      "tags": [
+        "logistics",
+        "dsh",
+        "freight",
+        "audit",
+        "perrylink",
+        "ratecard"
+      ],
+      "group": "logistics",
+      "groupLabel": "logistics",
+      "aliases": [
+        "运费账单审计",
+        "Freight bill audit"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-freight-audit",
+      "tools": 9,
+      "readmeLines": 324,
+      "updatedAt": "2026-12-06T02:04:08+08:00"
+    },
+    {
+      "id": "dsh-icd-rule-check",
+      "repo": "PerryLink/dsh-icd-rule-check",
+      "npmName": "dsh-icd-rule-check",
+      "displayName": {
+        "zh": "ICD 编码配对核对",
+        "en": "ICD Coding Check"
+      },
+      "summary_en": "ICD 合并编码与星剑号配对提示（依据 GB/T 14396-2016 与公开的 ICD 使用说明，仅提示差异，不作出定性结论）",
+      "summary_zh": "ICD 合并编码与星剑号配对提示（依据 GB/T 14396-2016 与公开的 ICD 使用说明，仅提示差异，不作出定性结论）",
+      "tags": [
+        "medical",
+        "医疗",
+        "dsh",
+        "cordis",
+        "icd",
+        "rule"
+      ],
+      "group": "medical",
+      "groupLabel": "医疗",
+      "aliases": [
+        "ICD 编码配对核对",
+        "ICD Coding Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-icd-rule-check",
+      "tools": 2,
+      "readmeLines": 442,
+      "updatedAt": "2026-12-06T00:41:24+08:00"
+    },
+    {
+      "id": "dsh-medrec-qc",
+      "repo": "PerryLink/dsh-medrec-qc",
+      "npmName": "dsh-medrec-qc",
+      "displayName": {
+        "zh": "病案首页质控",
+        "en": "Medical Record QC"
+      },
+      "summary_en": "病案首页形式质控与逻辑矛盾提示（依据国卫办医发〔2016〕24号等公开文件，仅提示差异，不作出定性结论）",
+      "summary_zh": "病案首页形式质控与逻辑矛盾提示（依据国卫办医发〔2016〕24号等公开文件，仅提示差异，不作出定性结论）",
+      "tags": [
+        "medical",
+        "医疗",
+        "dsh",
+        "cordis",
+        "medrec"
+      ],
+      "group": "medical",
+      "groupLabel": "医疗",
+      "aliases": [
+        "病案首页质控",
+        "Medical Record QC"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-medrec-qc",
+      "tools": 2,
+      "readmeLines": 537,
+      "updatedAt": "2026-12-06T00:41:29+08:00"
+    },
+    {
+      "id": "dsh-nurse-record-check",
+      "repo": "PerryLink/dsh-nurse-record-check",
+      "npmName": "dsh-nurse-record-check",
+      "displayName": {
+        "zh": "护理记录完整性核对",
+        "en": "Nursing Record Check"
+      },
+      "summary_en": "护理记录时限、签名与评估表完整性校验（依据《病历书写基本规范》等公开文件，仅提示差异，不作出定性结论）",
+      "summary_zh": "护理记录时限、签名与评估表完整性校验（依据《病历书写基本规范》等公开文件，仅提示差异，不作出定性结论）",
+      "tags": [
+        "medical",
+        "医疗",
+        "dsh",
+        "cordis",
+        "nurse",
+        "record"
+      ],
+      "group": "medical",
+      "groupLabel": "医疗",
+      "aliases": [
+        "护理记录完整性核对",
+        "Nursing Record Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-nurse-record-check",
+      "tools": 2,
+      "readmeLines": 498,
+      "updatedAt": "2026-12-06T00:41:31+08:00"
+    },
+    {
+      "id": "dsh-budget",
+      "repo": "PerryLink/dsh-budget",
+      "npmName": "dsh-budget",
+      "displayName": {
+        "zh": "成本治理",
+        "en": "Budget"
+      },
+      "summary_en": "Cost governance for DeepSeek Harness: aggregated token/cost metering per model, session and day, session/daily/monthly budget caps with threshold alerts (desktop notification + webhook) and alert/bloc",
+      "summary_zh": "成本治理（观测）",
+      "tags": [
+        "observability",
+        "tools",
+        "观测",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "budget",
+        "cost-tracking",
+        "carbon-footprint"
+      ],
+      "group": "observability",
+      "groupLabel": "观测",
+      "aliases": [
+        "成本治理",
+        "Budget"
+      ],
+      "status": "frozen",
+      "install": "dsh plugin --profile web add dsh-budget",
+      "tools": 0,
+      "readmeLines": 389,
+      "updatedAt": "2026-12-06T10:40:04+08:00"
+    },
+    {
+      "id": "dsh-fast",
+      "repo": "PerryLink/dsh-fast",
+      "npmName": "dsh-fast",
+      "displayName": {
+        "zh": "性能诊断",
+        "en": "Fast"
+      },
+      "summary_en": "Read-only performance diagnostics for DeepSeek Harness: session load (open/restore) timing, spill-hit counts, compaction count and trigger, context-injection volume (AGENTS.md/skills/tool-schema token",
+      "summary_zh": "性能诊断（观测）",
+      "tags": [
+        "observability",
+        "tools",
+        "观测",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "performance",
+        "diagnostics",
+        "profiling"
+      ],
+      "group": "observability",
+      "groupLabel": "观测",
+      "aliases": [
+        "性能诊断",
+        "Fast"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-fast",
+      "tools": 2,
+      "readmeLines": 446,
+      "updatedAt": "2026-12-06T12:05:29+08:00"
+    },
+    {
+      "id": "dsh-archive-check",
+      "repo": "PerryLink/dsh-archive-check",
+      "npmName": "dsh-archive-check",
+      "displayName": {
+        "zh": "档案归档核对",
+        "en": "Archive Register Check"
+      },
+      "summary_en": "档案归档完整性与保管期限核对（依据《档案法》及配套规定，仅提示差异，不作出定性结论）",
+      "summary_zh": "档案归档完整性与保管期限核对（依据《档案法》及配套规定，仅提示差异，不作出定性结论）",
+      "tags": [
+        "office",
+        "gongwen",
+        "公文",
+        "dsh",
+        "cordis",
+        "archive"
+      ],
+      "group": "office",
+      "groupLabel": "公文",
+      "aliases": [
+        "档案归档核对",
+        "Archive Register Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-archive-check",
+      "tools": 2,
+      "readmeLines": 450,
+      "updatedAt": "2026-12-06T00:08:46+08:00"
+    },
+    {
+      "id": "dsh-doc-anchor",
+      "repo": "PerryLink/dsh-doc-anchor",
+      "npmName": "dsh-doc-anchor",
+      "displayName": {
+        "zh": "文档证据锚点",
+        "en": "Doc Anchor"
+      },
+      "summary_en": "Turn PDF / HTML / LaTeX / Markdown documents into locatable evidence surfaces for DeepSeek Harness: content-addressed snapshots of the original bytes plus the extracted text, page/section/paragraph/ch",
+      "summary_zh": "文档证据锚点（documents）",
+      "tags": [
+        "office",
+        "documents",
+        "dsh",
+        "research",
+        "pdf",
+        "anchors",
+        "provenance",
+        "evidence"
+      ],
+      "group": "office",
+      "groupLabel": "documents",
+      "aliases": [
+        "文档证据锚点",
+        "Doc Anchor"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-doc-anchor",
+      "tools": 6,
+      "readmeLines": 165,
+      "updatedAt": "2026-12-06T00:13:23+08:00"
+    },
+    {
+      "id": "dsh-docx-redline",
+      "repo": "PerryLink/dsh-docx-redline",
+      "npmName": "dsh-docx-redline",
+      "displayName": {
+        "zh": "DOCX 检查与文本差异",
+        "en": "DOCX inspect & text diff"
+      },
+      "summary_en": "DOCX structure inspection, byte-exact roundtrip and limited exact-run text replace.",
+      "summary_zh": "DOCX 检查与文本差异（documents）",
+      "tags": [
+        "office",
+        "documents",
+        "dsh",
+        "docx",
+        "redline",
+        "docx-inspect",
+        "perrylink",
+        "ooxml"
+      ],
+      "group": "office",
+      "groupLabel": "documents",
+      "aliases": [
+        "DOCX 检查与文本差异",
+        "DOCX inspect & text diff"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-docx-redline",
+      "tools": 7,
+      "readmeLines": 351,
+      "updatedAt": "2026-12-06T00:41:08+08:00"
+    },
+    {
+      "id": "dsh-gongwen-flow-check",
+      "repo": "PerryLink/dsh-gongwen-flow-check",
+      "npmName": "dsh-gongwen-flow-check",
+      "displayName": {
+        "zh": "公文流转时限核对",
+        "en": "Document Flow Check"
+      },
+      "summary_en": "公文流转与办理时限核对（按公开的公文处理规范核对环节完整性与时限，仅提示差异，不作出定性结论）",
+      "summary_zh": "公文流转与办理时限核对（按公开的公文处理规范核对环节完整性与时限，仅提示差异，不作出定性结论）",
+      "tags": [
+        "office",
+        "gongwen",
+        "公文",
+        "dsh",
+        "cordis",
+        "flow"
+      ],
+      "group": "office",
+      "groupLabel": "公文",
+      "aliases": [
+        "公文流转时限核对",
+        "Document Flow Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-gongwen-flow-check",
+      "tools": 2,
+      "readmeLines": 434,
+      "updatedAt": "2026-12-06T00:41:19+08:00"
+    },
+    {
+      "id": "dsh-gongwen-word-check",
+      "repo": "PerryLink/dsh-gongwen-word-check",
+      "npmName": "dsh-gongwen-word-check",
+      "displayName": {
+        "zh": "公文格式要素核对",
+        "en": "Document Type & Number Check"
+      },
+      "summary_en": "公文格式要素核对（按公开的党政机关公文格式标准核对版头与主体要素，仅提示差异，不作出定性结论）",
+      "summary_zh": "公文格式要素核对（按公开的党政机关公文格式标准核对版头与主体要素，仅提示差异，不作出定性结论）",
+      "tags": [
+        "office",
+        "gongwen",
+        "公文",
+        "dsh",
+        "cordis",
+        "word"
+      ],
+      "group": "office",
+      "groupLabel": "公文",
+      "aliases": [
+        "公文格式要素核对",
+        "Document Type & Number Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-gongwen-word-check",
+      "tools": 2,
+      "readmeLines": 503,
+      "updatedAt": "2026-12-06T00:41:20+08:00"
+    },
+    {
+      "id": "dsh-manuscript-check",
+      "repo": "PerryLink/dsh-manuscript-check",
+      "npmName": "dsh-manuscript-check",
+      "displayName": {
+        "zh": "投稿前稿件检查",
+        "en": "Manuscript Check"
+      },
+      "summary_en": "Pre-submission checklist for DeepSeek Harness: manuscript structure and declaration statements, keyword-based coverage of starter CONSORT/STROBE/PRISMA items with locators and advice, and a submission",
+      "summary_zh": "投稿前稿件检查（documents）",
+      "tags": [
+        "office",
+        "documents",
+        "dsh",
+        "research",
+        "manuscript",
+        "consort",
+        "strobe",
+        "prisma"
+      ],
+      "group": "office",
+      "groupLabel": "documents",
+      "aliases": [
+        "投稿前稿件检查",
+        "Manuscript Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-manuscript-check",
+      "tools": 6,
+      "readmeLines": 153,
+      "updatedAt": "2026-12-06T00:29:12+08:00"
+    },
+    {
+      "id": "dsh-pdf-table",
+      "repo": "PerryLink/dsh-pdf-table",
+      "npmName": "dsh-pdf-table",
+      "displayName": {
+        "zh": "PDF 表格抽取",
+        "en": "PDF Table"
+      },
+      "summary_en": "Extract text-layer tables from a PDF and export CSV; no OCR, scanned PDFs are not supported.",
+      "summary_zh": "PDF 表格抽取（documents）",
+      "tags": [
+        "office",
+        "documents",
+        "dsh",
+        "pdf",
+        "table",
+        "csv",
+        "pdfjs",
+        "perrylink"
+      ],
+      "group": "office",
+      "groupLabel": "documents",
+      "aliases": [
+        "PDF 表格抽取",
+        "PDF Table"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-pdf-table",
+      "tools": 4,
+      "readmeLines": 366,
+      "updatedAt": "2026-12-06T00:41:34+08:00"
+    },
+    {
+      "id": "dsh-response-letter",
+      "repo": "PerryLink/dsh-response-letter",
+      "npmName": "dsh-response-letter",
+      "displayName": {
+        "zh": "审稿回复信",
+        "en": "Response Letter"
+      },
+      "summary_en": "Reviewer-response workflow for DeepSeek Harness: parse reviewer comments (Reviewer/Referee/审稿人 headers, numbered or paragraph mode) with locators, check point-by-point coverage by response number (mis",
+      "summary_zh": "Reviewer-response workflow for DeepSeek Harness: parse reviewer comments (Review",
+      "tags": [
+        "office",
+        "documents",
+        "dsh",
+        "research",
+        "peer-review",
+        "response-letter",
+        "rebuttal"
+      ],
+      "group": "office",
+      "groupLabel": "documents",
+      "aliases": [
+        "审稿回复信",
+        "Response Letter"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-response-letter",
+      "tools": 6,
+      "readmeLines": 118,
+      "updatedAt": "2026-12-06T00:45:06+08:00"
+    },
+    {
+      "id": "advisers",
+      "repo": "PerryLink/advisers",
+      "npmName": "advisers-workspace",
+      "displayName": {
+        "zh": "Advisers",
+        "en": "Advisers"
+      },
+      "summary_en": "Monorepo for Advisers: a staff of AI advisers built on cordis.",
+      "summary_zh": "",
+      "tags": [
+        "other"
+      ],
+      "group": "other",
+      "groupLabel": "",
+      "aliases": [],
+      "status": "active",
+      "install": "dsh plugin --profile web add advisers-workspace",
+      "tools": 0,
+      "readmeLines": 327,
+      "updatedAt": "2026-12-06T12:25:00+08:00"
+    },
+    {
+      "id": "dsh-review-lenses",
+      "repo": "PerryLink/dsh-review-lenses",
+      "npmName": "dsh-review-lenses",
+      "displayName": {
+        "zh": "Review Lenses",
+        "en": "Review Lenses"
+      },
+      "summary_en": "Review lenses for DeepSeek Harness: SQL migration hazards and leaked secrets, as Host-side ForgeLens filters.",
+      "summary_zh": "",
+      "tags": [
+        "other",
+        "dsh",
+        "code-review",
+        "lens",
+        "sql",
+        "secrets"
+      ],
+      "group": "other",
+      "groupLabel": "",
+      "aliases": [],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-review-lenses",
+      "tools": 0,
+      "readmeLines": 58,
+      "updatedAt": "2026-12-06T00:44:00+08:00"
+    },
+    {
+      "id": "dsh-check-pack",
+      "repo": "PerryLink/dsh-check-pack",
+      "npmName": "dsh-check-pack",
+      "displayName": {
+        "zh": "合规核查套件（53 个）",
+        "en": "Check Pack"
+      },
+      "summary_en": "One-command installer for the 53-checker PerryLink compliance suite: installs every checker and inserts all 53 Cordis rows in one bundle layer.",
+      "summary_zh": "合规核查套件（53 个）（质量）",
+      "tags": [
+        "quality",
+        "tools",
+        "质量",
+        "dsh-bundle"
+      ],
+      "group": "quality",
+      "groupLabel": "质量",
+      "aliases": [
+        "合规核查套件（53 个）",
+        "Check Pack"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-check-pack",
+      "tools": 0,
+      "readmeLines": 288,
+      "updatedAt": "2026-12-06T00:40:59+08:00"
+    },
+    {
+      "id": "dsh-data-quality",
+      "repo": "PerryLink/dsh-data-quality",
+      "npmName": "dsh-data-quality",
+      "displayName": {
+        "zh": "数据质量",
+        "en": "Data Quality"
+      },
+      "summary_en": "Deterministic data profiling, cleaning, and verification for DeepSeek Harness: a ctx.dataQuality capability seam (Service Definition / local Provider / tool Consumers) with data_profile, data_clean, a",
+      "summary_zh": "数据质量（质量）",
+      "tags": [
+        "quality",
+        "tools",
+        "质量",
+        "dsh",
+        "cordis",
+        "data-quality",
+        "data-cleaning",
+        "data-profiling",
+        "data-verification"
+      ],
+      "group": "quality",
+      "groupLabel": "质量",
+      "aliases": [
+        "数据质量",
+        "Data Quality"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-data-quality",
+      "tools": 8,
+      "readmeLines": 500,
+      "updatedAt": "2026-12-06T12:11:31+08:00"
+    },
+    {
+      "id": "dsh-doublecheck",
+      "repo": "PerryLink/dsh-doublecheck",
+      "npmName": "dsh-doublecheck",
+      "displayName": {
+        "zh": "交付质检",
+        "en": "DoubleCheck"
+      },
+      "summary_en": "Delivery quality gate for DeepSeek Harness: grill the requirements, test the implementation, prove the delivery, and gate the handoff with a deliverable/rework decision.",
+      "summary_zh": "交付质检（质量）",
+      "tags": [
+        "quality",
+        "tools",
+        "质量",
+        "dsh",
+        "engineering-discipline",
+        "requirements",
+        "guard",
+        "skill",
+        "quality-gate"
+      ],
+      "group": "quality",
+      "groupLabel": "质量",
+      "aliases": [
+        "交付质检",
+        "DoubleCheck"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-doublecheck",
+      "tools": 6,
+      "readmeLines": 592,
+      "updatedAt": "2026-12-06T12:14:06+08:00"
+    },
+    {
+      "id": "dsh-fmea-table-check",
+      "repo": "PerryLink/dsh-fmea-table-check",
+      "npmName": "dsh-fmea-table-check",
+      "displayName": {
+        "zh": "FMEA 分析表核对",
+        "en": "FMEA Table Check"
+      },
+      "summary_en": "FMEA 分析表要素齐备性与风险顺序数一致性核对（按公开的 FMEA 方法标准核对表内自洽，仅提示差异，不作出定性结论）",
+      "summary_zh": "FMEA 分析表要素齐备性与风险顺序数一致性核对（按公开的 FMEA 方法标准核对表内自洽，仅提示差异，不作出定性结论）",
+      "tags": [
+        "quality",
+        "质量",
+        "dsh",
+        "cordis",
+        "fmea",
+        "table"
+      ],
+      "group": "quality",
+      "groupLabel": "质量",
+      "aliases": [
+        "FMEA 分析表核对",
+        "FMEA Table Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-fmea-table-check",
+      "tools": 2,
+      "readmeLines": 489,
+      "updatedAt": "2026-12-06T00:41:18+08:00"
+    },
+    {
+      "id": "dsh-ota-review-check",
+      "repo": "PerryLink/dsh-ota-review-check",
+      "npmName": "dsh-ota-review-check",
+      "displayName": {
+        "zh": "在线点评回复台账核对",
+        "en": "OTA Review Check"
+      },
+      "summary_en": "在线点评回复台账核对（按回复时限、问题分类与整改状态核对台账闭环，仅提示差异，不作出定性结论）",
+      "summary_zh": "在线点评回复台账核对（按回复时限、问题分类与整改状态核对台账闭环，仅提示差异，不作出定性结论）",
+      "tags": [
+        "quality",
+        "质量",
+        "dsh",
+        "cordis",
+        "ota",
+        "review"
+      ],
+      "group": "quality",
+      "groupLabel": "质量",
+      "aliases": [
+        "在线点评回复台账核对",
+        "OTA Review Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-ota-review-check",
+      "tools": 2,
+      "readmeLines": 469,
+      "updatedAt": "2026-12-06T00:41:33+08:00"
+    },
+    {
+      "id": "dsh-pipeline-check",
+      "repo": "PerryLink/dsh-pipeline-check",
+      "npmName": "dsh-pipeline-check",
+      "displayName": {
+        "zh": "项目文件链条核对",
+        "en": "Pipeline Inspection Check"
+      },
+      "summary_en": "项目全流程文件链条核对（按环节先后与金额口径核对链条自洽，仅提示差异，不作出定性结论）",
+      "summary_zh": "项目全流程文件链条核对（按环节先后与金额口径核对链条自洽，仅提示差异，不作出定性结论）",
+      "tags": [
+        "quality",
+        "质量",
+        "dsh",
+        "cordis",
+        "pipeline"
+      ],
+      "group": "quality",
+      "groupLabel": "质量",
+      "aliases": [
+        "项目文件链条核对",
+        "Pipeline Inspection Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-pipeline-check",
+      "tools": 2,
+      "readmeLines": 467,
+      "updatedAt": "2026-12-06T00:41:35+08:00"
+    },
+    {
+      "id": "dsh-ppap-check",
+      "repo": "PerryLink/dsh-ppap-check",
+      "npmName": "dsh-ppap-check",
+      "displayName": {
+        "zh": "PPAP 提交要素核对",
+        "en": "PPAP Submission Check"
+      },
+      "summary_en": "PPAP 提交要素齐备性核对（按公开的 PPAP 手册与提交等级核对要素齐备与版本填写，仅提示差异，不作出定性结论）",
+      "summary_zh": "PPAP 提交要素齐备性核对（按公开的 PPAP 手册与提交等级核对要素齐备与版本填写，仅提示差异，不作出定性结论）",
+      "tags": [
+        "quality",
+        "质量",
+        "dsh",
+        "cordis",
+        "ppap"
+      ],
+      "group": "quality",
+      "groupLabel": "质量",
+      "aliases": [
+        "PPAP 提交要素核对",
+        "PPAP Submission Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-ppap-check",
+      "tools": 2,
+      "readmeLines": 452,
+      "updatedAt": "2026-12-06T00:42:06+08:00"
+    },
+    {
+      "id": "dsh-qms-capa",
+      "repo": "PerryLink/dsh-qms-capa",
+      "npmName": "dsh-qms-capa",
+      "displayName": {
+        "zh": "QMS NCR、CAPA 与 8D",
+        "en": "QMS NCR, CAPA & 8D"
+      },
+      "summary_en": "QMS NCR ingest, batch alias resolution, impact evaluation, CAPA and 8D state.",
+      "summary_zh": "QMS NCR、CAPA 与 8D（quality）",
+      "tags": [
+        "quality",
+        "dsh",
+        "qms",
+        "ncr",
+        "capa",
+        "perrylink",
+        "8d"
+      ],
+      "group": "quality",
+      "groupLabel": "quality",
+      "aliases": [
+        "QMS NCR、CAPA 与 8D",
+        "QMS NCR, CAPA & 8D"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-qms-capa",
+      "tools": 8,
+      "readmeLines": 472,
+      "updatedAt": "2026-12-06T02:05:44+08:00"
+    },
+    {
+      "id": "dsh-repair-order-qc",
+      "repo": "PerryLink/dsh-repair-order-qc",
+      "npmName": "dsh-repair-order-qc",
+      "displayName": {
+        "zh": "维修工单结算核对",
+        "en": "Repair Order QC"
+      },
+      "summary_en": "维修工单结算核对（按项目金额、配件工时合计与结算总额核对算术自洽，仅提示差异，不作出定性结论）",
+      "summary_zh": "维修工单结算核对（按项目金额、配件工时合计与结算总额核对算术自洽，仅提示差异，不作出定性结论）",
+      "tags": [
+        "quality",
+        "质量",
+        "dsh",
+        "cordis",
+        "repair",
+        "order"
+      ],
+      "group": "quality",
+      "groupLabel": "质量",
+      "aliases": [
+        "维修工单结算核对",
+        "Repair Order QC"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-repair-order-qc",
+      "tools": 2,
+      "readmeLines": 404,
+      "updatedAt": "2026-12-06T00:45:07+08:00"
+    },
+    {
+      "id": "dsh-review-reply-check",
+      "repo": "PerryLink/dsh-review-reply-check",
+      "npmName": "dsh-review-reply-check",
+      "displayName": {
+        "zh": "审稿意见回应核对",
+        "en": "Review Reply Check"
+      },
+      "summary_en": "审稿意见逐条回应覆盖核对（按意见与回应一一对应核对覆盖完整性，仅提示差异，不作出定性结论）",
+      "summary_zh": "审稿意见逐条回应覆盖核对（按意见与回应一一对应核对覆盖完整性，仅提示差异，不作出定性结论）",
+      "tags": [
+        "quality",
+        "质量",
+        "dsh",
+        "cordis",
+        "review",
+        "reply"
+      ],
+      "group": "quality",
+      "groupLabel": "质量",
+      "aliases": [
+        "审稿意见回应核对",
+        "Review Reply Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-review-reply-check",
+      "tools": 2,
+      "readmeLines": 468,
+      "updatedAt": "2026-12-06T00:45:41+08:00"
+    },
+    {
+      "id": "dsh-spc-gbt-adapter",
+      "repo": "PerryLink/dsh-spc-gbt-adapter",
+      "npmName": "dsh-spc-gbt-adapter",
+      "displayName": {
+        "zh": "控制图常数核对",
+        "en": "SPC Control Chart Check"
+      },
+      "summary_en": "控制图常数与过程能力指数核对（按 GB/T 4091 的常规控制图常数表核对控制限与 Cp/Cpk 的自洽性，仅提示差异，不作出定性结论）",
+      "summary_zh": "控制图常数与过程能力指数核对（按 GB/T 4091 的常规控制图常数表核对控制限与 Cp/Cpk 的自洽性，仅提示差异，不作出定性结论）",
+      "tags": [
+        "quality",
+        "质量",
+        "dsh",
+        "cordis",
+        "spc",
+        "gbt"
+      ],
+      "group": "quality",
+      "groupLabel": "质量",
+      "aliases": [
+        "控制图常数核对",
+        "SPC Control Chart Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-spc-gbt-adapter",
+      "tools": 2,
+      "readmeLines": 465,
+      "updatedAt": "2026-12-06T00:49:22+08:00"
+    },
+    {
+      "id": "dsh-warranty-calc",
+      "repo": "PerryLink/dsh-warranty-calc",
+      "npmName": "dsh-warranty-calc",
+      "displayName": {
+        "zh": "质保期与索赔核对",
+        "en": "Warranty Period Check"
+      },
+      "summary_en": "质保期与索赔金额核对（按质保期月数与里程、索赔金额算式核对自洽，仅提示差异，不作出定性结论）",
+      "summary_zh": "质保期与索赔金额核对（按质保期月数与里程、索赔金额算式核对自洽，仅提示差异，不作出定性结论）",
+      "tags": [
+        "quality",
+        "质量",
+        "dsh",
+        "cordis",
+        "warranty",
+        "calc"
+      ],
+      "group": "quality",
+      "groupLabel": "质量",
+      "aliases": [
+        "质保期与索赔核对",
+        "Warranty Period Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-warranty-calc",
+      "tools": 2,
+      "readmeLines": 477,
+      "updatedAt": "2026-12-06T00:53:14+08:00"
+    },
+    {
+      "id": "dsh-cite-verify",
+      "repo": "PerryLink/dsh-cite-verify",
+      "npmName": "dsh-cite-verify",
+      "displayName": {
+        "zh": "引用核验",
+        "en": "Citation Verify"
+      },
+      "summary_en": "Verify that a citation exists and that its metadata is right, for DeepSeek Harness: DOI / PMID / arXiv / BibTeX resolution through Crossref, PubMed and arXiv, field-by-field metadata comparison, versi",
+      "summary_zh": "引用核验（research）",
+      "tags": [
+        "research",
+        "dsh",
+        "citation",
+        "doi",
+        "crossref",
+        "bibtex"
+      ],
+      "group": "research",
+      "groupLabel": "research",
+      "aliases": [
+        "引用核验",
+        "Citation Verify"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-cite-verify",
+      "tools": 10,
+      "readmeLines": 238,
+      "updatedAt": "2026-12-05T23:56:57+08:00"
+    },
+    {
+      "id": "dsh-claim-check",
+      "repo": "PerryLink/dsh-claim-check",
+      "npmName": "@perrylink/dsh-claim-check",
+      "displayName": {
+        "zh": "断言支撑核对",
+        "en": "Claim Check"
+      },
+      "summary_en": "Deterministic claim support checking for DeepSeek Harness: verbatim quote spans, number matching, labelled-value contradiction, negation and hedging polarity against the cited sentence, REP v1 evidenc",
+      "summary_zh": "断言支撑核对（research）",
+      "tags": [
+        "research",
+        "dsh",
+        "claim",
+        "evidence",
+        "quote-span",
+        "verification"
+      ],
+      "group": "research",
+      "groupLabel": "research",
+      "aliases": [
+        "断言支撑核对",
+        "Claim Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add @perrylink/dsh-claim-check",
+      "tools": 6,
+      "readmeLines": 211,
+      "updatedAt": "2026-12-06T00:10:17+08:00"
+    },
+    {
+      "id": "dsh-dmp",
+      "repo": "PerryLink/dsh-dmp",
+      "npmName": "dsh-dmp",
+      "displayName": {
+        "zh": "数据管理计划",
+        "en": "DMP"
+      },
+      "summary_en": "Data-management-plan tooling for DeepSeek Harness: a ten-section scaffold with prompts, completeness/consistency checks (datasets, personal data, open-sharing conflicts, retention minimum, backup, rep",
+      "summary_zh": "数据管理计划（research）",
+      "tags": [
+        "research",
+        "dsh",
+        "dmp",
+        "data-management",
+        "fair",
+        "privacy"
+      ],
+      "group": "research",
+      "groupLabel": "research",
+      "aliases": [
+        "数据管理计划",
+        "DMP"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-dmp",
+      "tools": 6,
+      "readmeLines": 140,
+      "updatedAt": "2026-12-06T00:41:07+08:00"
+    },
+    {
+      "id": "dsh-essay-rubric-check",
+      "repo": "PerryLink/dsh-essay-rubric-check",
+      "npmName": "dsh-essay-rubric-check",
+      "displayName": {
+        "zh": "作文量表评分核对",
+        "en": "Rubric Marking Check"
+      },
+      "summary_en": "作文量表评分核对（按评分项、原文定位与分值算术核对评分自洽，仅提示差异，不作出定性结论）",
+      "summary_zh": "作文量表评分核对（按评分项、原文定位与分值算术核对评分自洽，仅提示差异，不作出定性结论）",
+      "tags": [
+        "research",
+        "研究",
+        "dsh",
+        "cordis",
+        "essay",
+        "rubric"
+      ],
+      "group": "research",
+      "groupLabel": "研究",
+      "aliases": [
+        "作文量表评分核对",
+        "Rubric Marking Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-essay-rubric-check",
+      "tools": 2,
+      "readmeLines": 451,
+      "updatedAt": "2026-12-06T00:41:12+08:00"
+    },
+    {
+      "id": "dsh-fund-research",
+      "repo": "PerryLink/dsh-fund-research",
+      "npmName": "dsh-fund-research",
+      "displayName": {
+        "zh": "基金研究",
+        "en": "Fund Research"
+      },
+      "summary_en": "Research plugin for Chinese public mutual funds on DeepSeek Harness: collects fund data from public sources (Tiantian Fund / Eastmoney), computes deterministic metrics (manager profile, holdings penet",
+      "summary_zh": "基金研究（研究）",
+      "tags": [
+        "research",
+        "knowledge",
+        "研究",
+        "dsh",
+        "cordis",
+        "fund-research",
+        "mutual-fund",
+        "investment-research",
+        "finance"
+      ],
+      "group": "research",
+      "groupLabel": "研究",
+      "aliases": [
+        "基金研究",
+        "Fund Research"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-fund-research",
+      "tools": 4,
+      "readmeLines": 460,
+      "updatedAt": "2026-12-06T12:08:34+08:00"
+    },
+    {
+      "id": "dsh-grant-cn",
+      "repo": "PerryLink/dsh-grant-cn",
+      "npmName": "dsh-grant-cn",
+      "displayName": {
+        "zh": "中文基金申请书检查",
+        "en": "CN Grant Check"
+      },
+      "summary_en": "中文基金申请书检查（DeepSeek Harness）：19 项起步清单（项目名称/摘要/科学问题属性 A-D/立项依据/目标/内容/方案/技术路线/创新/可行性/基础/条件/团队/预算/预算说明/伦理/数据共享/限项/参考文献），预算算术与结构校验（设备费/业务费/劳务费/间接费用，合计一致性），申请材料包扫描（申请书/预算表/伦理/承诺书/简历/附件），输出 JSON/Markdown 与 R",
+      "summary_zh": "中文基金申请书检查（DeepSeek Harness）：19 项起步清单（项目名称/摘要/科学问题属性 A-D/立项依据/目标/内容/方案/技术路线/创新/可行",
+      "tags": [
+        "research",
+        "dsh",
+        "grant",
+        "nsfc",
+        "基金",
+        "预算"
+      ],
+      "group": "research",
+      "groupLabel": "research",
+      "aliases": [
+        "中文基金申请书检查",
+        "CN Grant Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-grant-cn",
+      "tools": 6,
+      "readmeLines": 123,
+      "updatedAt": "2026-12-06T00:20:28+08:00"
+    },
+    {
+      "id": "dsh-image-integrity",
+      "repo": "PerryLink/dsh-image-integrity",
+      "npmName": "dsh-image-integrity",
+      "displayName": {
+        "zh": "图像完整性核对",
+        "en": "Image Integrity"
+      },
+      "summary_en": "Image integrity checks for DeepSeek Harness: zero-dependency 8-bit PNG decoding (grey/RGB/RGBA) with mean-threshold block fingerprints and NCC confirmation to find duplicated or mirrored regions insid",
+      "summary_zh": "图像完整性核对（research）",
+      "tags": [
+        "research",
+        "dsh",
+        "image-integrity",
+        "duplication",
+        "png",
+        "figure"
+      ],
+      "group": "research",
+      "groupLabel": "research",
+      "aliases": [
+        "图像完整性核对",
+        "Image Integrity"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-image-integrity",
+      "tools": 6,
+      "readmeLines": 135,
+      "updatedAt": "2026-12-06T00:24:19+08:00"
+    },
+    {
+      "id": "dsh-industry-research",
+      "repo": "PerryLink/dsh-industry-research",
+      "npmName": "dsh-industry-research",
+      "displayName": {
+        "zh": "行业研究",
+        "en": "Industry Research"
+      },
+      "summary_en": "Industry and company research domain pack for DeepSeek Harness: methodology skills, an industry-chain structure model (industry_map), public-source policy/news tracking over ctx.web (industry_track), ",
+      "summary_zh": "行业研究（研究）",
+      "tags": [
+        "research",
+        "knowledge",
+        "研究",
+        "dsh",
+        "cordis",
+        "industry-research",
+        "company-research",
+        "report"
+      ],
+      "group": "research",
+      "groupLabel": "研究",
+      "aliases": [
+        "行业研究",
+        "Industry Research"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-industry-research",
+      "tools": 8,
+      "readmeLines": 483,
+      "updatedAt": "2026-12-06T12:08:40+08:00"
+    },
+    {
+      "id": "dsh-irb",
+      "repo": "PerryLink/dsh-irb",
+      "npmName": "dsh-irb",
+      "displayName": {
+        "zh": "伦理申请清单",
+        "en": "IRB Checklist"
+      },
+      "summary_en": "Ethics-application checklist for DeepSeek Harness: 18-item keyword checklist (title, PI, purpose, design, participants, recruitment, consent, assent, risks, benefits, confidentiality, vulnerable group",
+      "summary_zh": "伦理申请清单（research）",
+      "tags": [
+        "research",
+        "dsh",
+        "ethics",
+        "irb",
+        "consent",
+        "risk"
+      ],
+      "group": "research",
+      "groupLabel": "research",
+      "aliases": [
+        "伦理申请清单",
+        "IRB Checklist"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-irb",
+      "tools": 6,
+      "readmeLines": 133,
+      "updatedAt": "2026-12-06T00:25:49+08:00"
+    },
+    {
+      "id": "dsh-learning-gap-check",
+      "repo": "PerryLink/dsh-learning-gap-check",
+      "npmName": "dsh-learning-gap-check",
+      "displayName": {
+        "zh": "能力差距台账核对",
+        "en": "Learning Gap Check"
+      },
+      "summary_en": "能力差距与培养计划核对（按能力等级差、培养措施与完成期限核对台账闭环，仅提示差异，不作出定性结论）",
+      "summary_zh": "能力差距与培养计划核对（按能力等级差、培养措施与完成期限核对台账闭环，仅提示差异，不作出定性结论）",
+      "tags": [
+        "research",
+        "研究",
+        "dsh",
+        "cordis",
+        "learning",
+        "gap"
+      ],
+      "group": "research",
+      "groupLabel": "研究",
+      "aliases": [
+        "能力差距台账核对",
+        "Learning Gap Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-learning-gap-check",
+      "tools": 2,
+      "readmeLines": 504,
+      "updatedAt": "2026-12-06T00:41:28+08:00"
+    },
+    {
+      "id": "dsh-library",
+      "repo": "PerryLink/dsh-library",
+      "npmName": "dsh-library",
+      "displayName": {
+        "zh": "本地知识库",
+        "en": "Library"
+      },
+      "summary_en": "Local document knowledge base for DeepSeek Harness: library_add/remove/list, hybrid semantic+keyword library_search with diversity re-ranking, relevance filtering and lost-in-the-middle avoidance, cit",
+      "summary_zh": "本地知识库（研究）",
+      "tags": [
+        "research",
+        "knowledge",
+        "研究",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "rag",
+        "knowledge-base",
+        "retrieval"
+      ],
+      "group": "research",
+      "groupLabel": "研究",
+      "aliases": [
+        "本地知识库",
+        "Library"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-library",
+      "tools": 7,
+      "readmeLines": 433,
+      "updatedAt": "2026-12-06T00:58:24+08:00"
+    },
+    {
+      "id": "dsh-lit-harvest",
+      "repo": "PerryLink/dsh-lit-harvest",
+      "npmName": "dsh-lit-harvest",
+      "displayName": {
+        "zh": "文献收割",
+        "en": "Literature Harvest"
+      },
+      "summary_en": "Literature harvesting for DeepSeek Harness: deterministic multi-source search (OpenAlex, Crossref, arXiv, Europe PMC), open-access link resolution through Unpaywall, quota + subtopic sufficiency check",
+      "summary_zh": "文献收割（research）",
+      "tags": [
+        "research",
+        "dsh",
+        "literature",
+        "openalex",
+        "crossref",
+        "arxiv"
+      ],
+      "group": "research",
+      "groupLabel": "research",
+      "aliases": [
+        "文献收割",
+        "Literature Harvest"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-lit-harvest",
+      "tools": 8,
+      "readmeLines": 143,
+      "updatedAt": "2026-12-06T10:34:31+08:00"
+    },
+    {
+      "id": "dsh-lit-watch",
+      "repo": "PerryLink/dsh-lit-watch",
+      "npmName": "dsh-lit-watch",
+      "displayName": {
+        "zh": "文献监测",
+        "en": "Literature Watch"
+      },
+      "summary_en": "Literature watch for DeepSeek Harness: save named Crossref bibliographic queries with time windows, run them against Crossref with a bounded client, keep a seen-DOI store so repeated runs return only ",
+      "summary_zh": "文献监测（research）",
+      "tags": [
+        "research",
+        "dsh",
+        "literature-watch",
+        "crossref",
+        "alerts"
+      ],
+      "group": "research",
+      "groupLabel": "research",
+      "aliases": [
+        "文献监测",
+        "Literature Watch"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-lit-watch",
+      "tools": 6,
+      "readmeLines": 131,
+      "updatedAt": "2026-12-06T00:28:10+08:00"
+    },
+    {
+      "id": "dsh-meta-analysis",
+      "repo": "PerryLink/dsh-meta-analysis",
+      "npmName": "dsh-meta-analysis",
+      "displayName": {
+        "zh": "元分析算术",
+        "en": "Meta-analysis"
+      },
+      "summary_en": "Meta-analysis arithmetic for DeepSeek Harness: effect-size conversions (OR/RR/d/r/SMD, SE from CI) with named formulas, fixed-effect and DerSimonian-Laird random-effects pooling, Q/df/p, I2, tau2, for",
+      "summary_zh": "元分析算术（research）",
+      "tags": [
+        "research",
+        "dsh",
+        "meta-analysis",
+        "forest-plot",
+        "heterogeneity",
+        "effect-size"
+      ],
+      "group": "research",
+      "groupLabel": "research",
+      "aliases": [
+        "元分析算术",
+        "Meta-analysis"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-meta-analysis",
+      "tools": 6,
+      "readmeLines": 151,
+      "updatedAt": "2026-12-06T00:29:39+08:00"
+    },
+    {
+      "id": "dsh-nsfc-form-check",
+      "repo": "PerryLink/dsh-nsfc-form-check",
+      "npmName": "dsh-nsfc-form-check",
+      "displayName": {
+        "zh": "基金申请书形式审查",
+        "en": "Grant Form Check"
+      },
+      "summary_en": "国家自然科学基金申请书形式审查与匿名化提示（依据《国家自然科学基金条例》与申请人导入的当年指南，仅提示差异，不作出定性结论）",
+      "summary_zh": "国家自然科学基金申请书形式审查与匿名化提示（依据《国家自然科学基金条例》与申请人导入的当年指南，仅提示差异，不作出定性结论）",
+      "tags": [
+        "research",
+        "研究",
+        "dsh",
+        "cordis",
+        "nsfc",
+        "form"
+      ],
+      "group": "research",
+      "groupLabel": "研究",
+      "aliases": [
+        "基金申请书形式审查",
+        "Grant Form Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-nsfc-form-check",
+      "tools": 2,
+      "readmeLines": 492,
+      "updatedAt": "2026-12-06T00:41:30+08:00"
+    },
+    {
+      "id": "dsh-paper-doc-adapter",
+      "repo": "PerryLink/dsh-paper-doc-adapter",
+      "npmName": "dsh-paper-doc-adapter",
+      "displayName": {
+        "zh": "试卷结构核对",
+        "en": "Manuscript Format Check"
+      },
+      "summary_en": "试卷解析结构核对（按题型、答案、分值与 yotta 标识核对试卷结构自洽，仅提示差异，不作出定性结论）",
+      "summary_zh": "试卷解析结构核对（按题型、答案、分值与 yotta 标识核对试卷结构自洽，仅提示差异，不作出定性结论）",
+      "tags": [
+        "research",
+        "研究",
+        "dsh",
+        "cordis",
+        "paper",
+        "doc"
+      ],
+      "group": "research",
+      "groupLabel": "研究",
+      "aliases": [
+        "试卷结构核对",
+        "Manuscript Format Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-paper-doc-adapter",
+      "tools": 2,
+      "readmeLines": 474,
+      "updatedAt": "2026-12-06T00:41:33+08:00"
+    },
+    {
+      "id": "dsh-policy-brief-draft",
+      "repo": "PerryLink/dsh-policy-brief-draft",
+      "npmName": "dsh-policy-brief-draft",
+      "displayName": {
+        "zh": "政策专报要素核对",
+        "en": "Policy Brief Check"
+      },
+      "summary_en": "政策专报要素核对（按观点、依据、出处与建议核对专报齐备，仅提示差异，不作出定性结论）",
+      "summary_zh": "政策专报要素核对（按观点、依据、出处与建议核对专报齐备，仅提示差异，不作出定性结论）",
+      "tags": [
+        "research",
+        "研究",
+        "dsh",
+        "cordis",
+        "policy",
+        "brief",
+        "draft"
+      ],
+      "group": "research",
+      "groupLabel": "研究",
+      "aliases": [
+        "政策专报要素核对",
+        "Policy Brief Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-policy-brief-draft",
+      "tools": 2,
+      "readmeLines": 433,
+      "updatedAt": "2026-12-06T00:41:16+08:00"
+    },
+    {
+      "id": "dsh-rep-mcp",
+      "repo": "PerryLink/dsh-rep-mcp",
+      "npmName": "dsh-rep-mcp",
+      "displayName": {
+        "zh": "REP MCP 服务",
+        "en": "REP MCP Server"
+      },
+      "summary_en": "MCP server for REP v1 research records: verify seals and snapshot hashes, inspect claims/evidence, and list sealed records over stdio. Works with any MCP client; no DSH runtime required.",
+      "summary_zh": "REP MCP 服务（research）",
+      "tags": [
+        "research",
+        "dsh",
+        "mcp",
+        "rep",
+        "evidence",
+        "verification"
+      ],
+      "group": "research",
+      "groupLabel": "research",
+      "aliases": [
+        "REP MCP 服务",
+        "REP MCP Server"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-rep-mcp",
+      "tools": 0,
+      "readmeLines": 114,
+      "updatedAt": "2026-12-06T10:34:40+08:00"
+    },
+    {
+      "id": "dsh-repro-audit",
+      "repo": "PerryLink/dsh-repro-audit",
+      "npmName": "dsh-repro-audit",
+      "displayName": {
+        "zh": "复现审计",
+        "en": "Repro Audit"
+      },
+      "summary_en": "Reproducibility evidence for DeepSeek Harness: a bounded read-only scan records the git commit and dirty state, dependency lockfiles, environment pins, input-data hashes, figures, notebooks, explicit ",
+      "summary_zh": "复现审计（research）",
+      "tags": [
+        "research",
+        "dsh",
+        "reproducibility",
+        "audit",
+        "artifact",
+        "seed"
+      ],
+      "group": "research",
+      "groupLabel": "research",
+      "aliases": [
+        "复现审计",
+        "Repro Audit"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-repro-audit",
+      "tools": 6,
+      "readmeLines": 182,
+      "updatedAt": "2026-12-06T00:44:11+08:00"
+    },
+    {
+      "id": "dsh-research-bench",
+      "repo": "PerryLink/dsh-research-bench",
+      "npmName": "dsh-research-bench",
+      "displayName": {
+        "zh": "Research Bench",
+        "en": "Research Bench"
+      },
+      "summary_en": "Open, synthetic, frozen benchmarks for the PerryLink DSH research plugin family: citation verification, claim support, statistical consistency, reproducibility audits, manuscript checks and figure reu",
+      "summary_zh": "",
+      "tags": [
+        "research"
+      ],
+      "group": "research",
+      "groupLabel": "",
+      "aliases": [],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-research-bench",
+      "tools": 0,
+      "readmeLines": 172,
+      "updatedAt": "2026-12-06T00:43:17+08:00"
+    },
+    {
+      "id": "dsh-research-core",
+      "repo": "PerryLink/dsh-research-core",
+      "npmName": "@perrylink/dsh-research-core",
+      "displayName": {
+        "zh": "科研证据协议（REP v1）",
+        "en": "Research Core (REP v1)"
+      },
+      "summary_en": "REP v1 — the shared Research Evidence Protocol for DeepSeek Harness research plugins: JSON Schema + TypeScript types for sources, snapshots, anchors, evidence, claims, checks, artifacts, audit events ",
+      "summary_zh": "科研证据协议（REP v1）（research）",
+      "tags": [
+        "research",
+        "dsh",
+        "cordis",
+        "evidence-ledger",
+        "json-schema",
+        "provenance"
+      ],
+      "group": "research",
+      "groupLabel": "research",
+      "aliases": [
+        "科研证据协议（REP v1）",
+        "Research Core (REP v1)"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add @perrylink/dsh-research-core",
+      "tools": 0,
+      "readmeLines": 271,
+      "updatedAt": "2026-12-06T12:18:32+08:00"
+    },
+    {
+      "id": "dsh-research-report",
+      "repo": "PerryLink/dsh-research-report",
+      "npmName": "dsh-research-report",
+      "displayName": {
+        "zh": "研究报告",
+        "en": "Research Report"
+      },
+      "summary_en": "Verifiable research-report engine for DeepSeek Harness: a content-addressed evidence ledger (claim — snapshot binding, tamper-evident) plus versioned sealed reports where every claim carries a verific",
+      "summary_zh": "研究报告（研究）",
+      "tags": [
+        "research",
+        "knowledge",
+        "研究",
+        "dsh",
+        "cordis",
+        "evidence-ledger",
+        "verifiable-report",
+        "audit"
+      ],
+      "group": "research",
+      "groupLabel": "研究",
+      "aliases": [
+        "研究报告",
+        "Research Report"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-research-report",
+      "tools": 8,
+      "readmeLines": 480,
+      "updatedAt": "2026-12-06T12:14:35+08:00"
+    },
+    {
+      "id": "dsh-research-skills",
+      "repo": "PerryLink/dsh-research-skills",
+      "npmName": "dsh-research-skills",
+      "displayName": {
+        "zh": "科研 SOP 技能",
+        "en": "Research Skills"
+      },
+      "summary_en": "Seven research SOP skills for DeepSeek Harness: literature review, citation audit, claim/evidence audit, manuscript preflight, reviewer response, reproducibility audit and data-management planning. Ea",
+      "summary_zh": "科研 SOP 技能（research）",
+      "tags": [
+        "research",
+        "dsh",
+        "skills",
+        "systematic-review",
+        "reproducibility"
+      ],
+      "group": "research",
+      "groupLabel": "research",
+      "aliases": [
+        "科研 SOP 技能",
+        "Research Skills"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-research-skills",
+      "tools": 0,
+      "readmeLines": 86,
+      "updatedAt": "2026-12-06T10:34:43+08:00"
+    },
+    {
+      "id": "dsh-research-suite",
+      "repo": "PerryLink/dsh-research-suite",
+      "npmName": "@perrylink/dsh-research-suite",
+      "displayName": {
+        "zh": "科研套件",
+        "en": "Research Suite"
+      },
+      "summary_en": "One-command research suite for DeepSeek Harness: installs the core evidence, verification, systematic-review and report plugins as one bundle layer, and adds a research_doctor health check for the REP",
+      "summary_zh": "科研套件（research）",
+      "tags": [
+        "research",
+        "dsh",
+        "dsh-bundle",
+        "evidence",
+        "reproducibility"
+      ],
+      "group": "research",
+      "groupLabel": "research",
+      "aliases": [
+        "科研套件",
+        "Research Suite"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add @perrylink/dsh-research-suite",
+      "tools": 2,
+      "readmeLines": 111,
+      "updatedAt": "2026-12-06T10:34:46+08:00"
+    },
+    {
+      "id": "dsh-retraction-watch",
+      "repo": "PerryLink/dsh-retraction-watch",
+      "npmName": "dsh-retraction-watch",
+      "displayName": {
+        "zh": "撤稿与更正监测",
+        "en": "Retraction Watch"
+      },
+      "summary_en": "Retraction and correction monitoring for DeepSeek Harness: Crossref work records plus the verified filter=updates query, per-DOI status (retracted/concern/corrected/notice/clear/unknown), an append-on",
+      "summary_zh": "撤稿与更正监测（research）",
+      "tags": [
+        "research",
+        "dsh",
+        "retraction",
+        "correction",
+        "crossref",
+        "monitoring"
+      ],
+      "group": "research",
+      "groupLabel": "research",
+      "aliases": [
+        "撤稿与更正监测",
+        "Retraction Watch"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-retraction-watch",
+      "tools": 6,
+      "readmeLines": 135,
+      "updatedAt": "2026-12-06T00:45:13+08:00"
+    },
+    {
+      "id": "dsh-skill-pack-security",
+      "repo": "PerryLink/dsh-skill-pack-security",
+      "npmName": "dsh-skill-pack-security",
+      "displayName": {
+        "zh": "Skill Pack Security",
+        "en": "Skill Pack Security"
+      },
+      "summary_en": "Automated plugin supply-chain security gate for DeepSeek Harness (dsh): eight agent skills in Chinese and English editions teach the audit methodology, and the plugin_vet tool executes the pre-install",
+      "summary_zh": "",
+      "tags": [
+        "research",
+        "dsh",
+        "skill-pack",
+        "skills",
+        "security",
+        "security-audit",
+        "supply-chain"
+      ],
+      "group": "research",
+      "groupLabel": "",
+      "aliases": [],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-skill-pack-security",
+      "tools": 0,
+      "readmeLines": 521,
+      "updatedAt": "2026-12-06T12:21:39+08:00"
+    },
+    {
+      "id": "dsh-source-cnki",
+      "repo": "PerryLink/dsh-source-cnki",
+      "npmName": "dsh-source-cnki",
+      "displayName": {
+        "zh": "中文文献来源",
+        "en": "CNKI Source"
+      },
+      "summary_en": "Chinese-literature tooling for DeepSeek Harness without scraping: import RIS/EndNote-style or labeled (题名：/作者：/来源：) exports into stable records, format GB/T 7714-2015 (顺序编码制) or APA 7 citations (no in",
+      "summary_zh": "Chinese-literature tooling for DeepSeek Harness without scraping: import RIS/End",
+      "tags": [
+        "research",
+        "dsh",
+        "cnki",
+        "gbt7714",
+        "citation",
+        "bibliography"
+      ],
+      "group": "research",
+      "groupLabel": "research",
+      "aliases": [
+        "中文文献来源",
+        "CNKI Source"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-source-cnki",
+      "tools": 6,
+      "readmeLines": 129,
+      "updatedAt": "2026-12-06T00:48:41+08:00"
+    },
+    {
+      "id": "dsh-sr-ledger",
+      "repo": "PerryLink/dsh-sr-ledger",
+      "npmName": "dsh-sr-ledger",
+      "displayName": {
+        "zh": "系统综述账本",
+        "en": "SR Ledger"
+      },
+      "summary_en": "Systematic-review ledger for DeepSeek Harness: PRISMA 2020 protocol revisions, imported records, dual screening with explicit conflict adjudication, RoB 2 / ROBINS-I / GRADE assessments, derived PRISM",
+      "summary_zh": "系统综述账本（research）",
+      "tags": [
+        "research",
+        "dsh",
+        "systematic-review",
+        "prisma",
+        "meta-analysis",
+        "risk-of-bias"
+      ],
+      "group": "research",
+      "groupLabel": "research",
+      "aliases": [
+        "系统综述账本",
+        "SR Ledger"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-sr-ledger",
+      "tools": 8,
+      "readmeLines": 136,
+      "updatedAt": "2026-12-06T02:06:50+08:00"
+    },
+    {
+      "id": "dsh-statcheck",
+      "repo": "PerryLink/dsh-statcheck",
+      "npmName": "dsh-statcheck",
+      "displayName": {
+        "zh": "统计复算",
+        "en": "Stat Check"
+      },
+      "summary_en": "Recompute the statistics reported in a manuscript and flag self-inconsistent p values for DeepSeek Harness: APA-style t/F/chi-square/r/z parsing, two-tailed and upper-tail p values from zero-dependenc",
+      "summary_zh": "统计复算（research）",
+      "tags": [
+        "research",
+        "dsh",
+        "statistics",
+        "statcheck",
+        "p-value",
+        "apa"
+      ],
+      "group": "research",
+      "groupLabel": "research",
+      "aliases": [
+        "统计复算",
+        "Stat Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-statcheck",
+      "tools": 6,
+      "readmeLines": 140,
+      "updatedAt": "2026-12-06T00:51:52+08:00"
+    },
+    {
+      "id": "dsh-zotero-bridge",
+      "repo": "PerryLink/dsh-zotero-bridge",
+      "npmName": "dsh-zotero-bridge",
+      "displayName": {
+        "zh": "Zotero 桥",
+        "en": "Zotero Bridge"
+      },
+      "summary_en": "Read-only Zotero bridge for DeepSeek Harness: search and read a local Zotero library through the Local API or a copied zotero.sqlite, and register an item as REP evidence. No writes, no sync, no cloud",
+      "summary_zh": "Zotero 桥（research）",
+      "tags": [
+        "research",
+        "dsh",
+        "zotero",
+        "literature",
+        "read-only"
+      ],
+      "group": "research",
+      "groupLabel": "research",
+      "aliases": [
+        "Zotero 桥",
+        "Zotero Bridge"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-zotero-bridge",
+      "tools": 8,
+      "readmeLines": 132,
+      "updatedAt": "2026-12-06T00:49:51+08:00"
+    },
+    {
+      "id": "dsh-aqua-input-check",
+      "repo": "PerryLink/dsh-aqua-input-check",
+      "npmName": "dsh-aqua-input-check",
+      "displayName": {
+        "zh": "水产投入品记录核对",
+        "en": "Aquaculture Input Check"
+      },
+      "summary_en": "水产养殖投入品记录核对（按投入品用量、休药期与起捕间隔核对记录自洽，仅提示差异，不作出定性结论）",
+      "summary_zh": "水产养殖投入品记录核对（按投入品用量、休药期与起捕间隔核对记录自洽，仅提示差异，不作出定性结论）",
+      "tags": [
+        "security",
+        "safety",
+        "安全",
+        "dsh",
+        "cordis",
+        "aqua",
+        "input"
+      ],
+      "group": "security",
+      "groupLabel": "安全",
+      "aliases": [
+        "水产投入品记录核对",
+        "Aquaculture Input Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-aqua-input-check",
+      "tools": 2,
+      "readmeLines": 443,
+      "updatedAt": "2026-12-06T00:08:03+08:00"
+    },
+    {
+      "id": "dsh-canteen-retention-check",
+      "repo": "PerryLink/dsh-canteen-retention-check",
+      "npmName": "dsh-canteen-retention-check",
+      "displayName": {
+        "zh": "食堂留样台账核对",
+        "en": "Canteen Retention Check"
+      },
+      "summary_en": "核对食堂留样台账：四要素是否齐全、留样量是否达 125 克、是否冷藏满 48 小时、是否残留模板占位符。",
+      "summary_zh": "核对食堂留样台账：四要素是否齐全、留样量是否达 125 克、是否冷藏满 48 小时、是否残留模板占位符。",
+      "tags": [
+        "security",
+        "safety",
+        "dsh",
+        "cordis",
+        "canteen",
+        "retention",
+        "food"
+      ],
+      "group": "security",
+      "groupLabel": "safety",
+      "aliases": [
+        "食堂留样台账核对",
+        "Canteen Retention Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-canteen-retention-check",
+      "tools": 2,
+      "readmeLines": 502,
+      "updatedAt": "2026-12-06T00:40:58+08:00"
+    },
+    {
+      "id": "dsh-drill-script-check",
+      "repo": "PerryLink/dsh-drill-script-check",
+      "npmName": "dsh-drill-script-check",
+      "displayName": {
+        "zh": "应急演练脚本核对",
+        "en": "Drill Script Check"
+      },
+      "summary_en": "应急演练脚本核对（按阶段、响应分级、指挥与资源要素核对脚本齐备，仅提示差异，不作出定性结论）",
+      "summary_zh": "应急演练脚本核对（按阶段、响应分级、指挥与资源要素核对脚本齐备，仅提示差异，不作出定性结论）",
+      "tags": [
+        "security",
+        "safety",
+        "安全",
+        "dsh",
+        "cordis",
+        "drill",
+        "script"
+      ],
+      "group": "security",
+      "groupLabel": "安全",
+      "aliases": [
+        "应急演练脚本核对",
+        "Drill Script Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-drill-script-check",
+      "tools": 2,
+      "readmeLines": 469,
+      "updatedAt": "2026-12-06T00:41:08+08:00"
+    },
+    {
+      "id": "dsh-emergency-plan",
+      "repo": "PerryLink/dsh-emergency-plan",
+      "npmName": "dsh-emergency-plan",
+      "displayName": {
+        "zh": "应急预案要素核对",
+        "en": "Emergency Plan Check"
+      },
+      "summary_en": "应急预案要素齐备性与条款级页码定位（依据 GB/T 29639-2020 等公开文件，仅提示差异，不作出定性结论）",
+      "summary_zh": "应急预案要素齐备性与条款级页码定位（依据 GB/T 29639-2020 等公开文件，仅提示差异，不作出定性结论）",
+      "tags": [
+        "security",
+        "safety",
+        "安全",
+        "dsh",
+        "cordis",
+        "emergency",
+        "plan"
+      ],
+      "group": "security",
+      "groupLabel": "安全",
+      "aliases": [
+        "应急预案要素核对",
+        "Emergency Plan Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-emergency-plan",
+      "tools": 2,
+      "readmeLines": 490,
+      "updatedAt": "2026-12-06T00:41:11+08:00"
+    },
+    {
+      "id": "dsh-hazchem-check",
+      "repo": "PerryLink/dsh-hazchem-check",
+      "npmName": "dsh-hazchem-check",
+      "displayName": {
+        "zh": "危化品临界量核对",
+        "en": "Hazardous Chemical Register Check"
+      },
+      "summary_en": "危险化学品临界量与重大危险源辨识核对（按储存量与临界量核对台账自洽，仅提示差异，不作出定性结论）",
+      "summary_zh": "危险化学品临界量与重大危险源辨识核对（按储存量与临界量核对台账自洽，仅提示差异，不作出定性结论）",
+      "tags": [
+        "security",
+        "safety",
+        "安全",
+        "dsh",
+        "cordis",
+        "hazchem"
+      ],
+      "group": "security",
+      "groupLabel": "安全",
+      "aliases": [
+        "危化品临界量核对",
+        "Hazardous Chemical Register Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-hazchem-check",
+      "tools": 2,
+      "readmeLines": 452,
+      "updatedAt": "2026-12-06T00:41:21+08:00"
+    },
+    {
+      "id": "dsh-hidden-risk-map",
+      "repo": "PerryLink/dsh-hidden-risk-map",
+      "npmName": "dsh-hidden-risk-map",
+      "displayName": {
+        "zh": "重大事故隐患映射",
+        "en": "Hidden Risk Map Check"
+      },
+      "summary_en": "安全隐患台账→《工贸企业重大事故隐患判定标准》（应急管理部令第10号）条款映射提示（仅提示差异，不作出定性结论）",
+      "summary_zh": "安全隐患台账→《工贸企业重大事故隐患判定标准》（应急管理部令第10号）条款映射提示（仅提示差异，不作出定性结论）",
+      "tags": [
+        "security",
+        "safety",
+        "安全",
+        "dsh",
+        "cordis",
+        "hidden",
+        "risk",
+        "map"
+      ],
+      "group": "security",
+      "groupLabel": "安全",
+      "aliases": [
+        "重大事故隐患映射",
+        "Hidden Risk Map Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-hidden-risk-map",
+      "tools": 2,
+      "readmeLines": 466,
+      "updatedAt": "2026-12-06T00:41:23+08:00"
+    },
+    {
+      "id": "dsh-mask",
+      "repo": "PerryLink/dsh-mask",
+      "npmName": "dsh-mask",
+      "displayName": {
+        "zh": "隐私脱敏",
+        "en": "Mask"
+      },
+      "summary_en": "PII masking middleware for DeepSeek Harness: regex-detect and replace phones, emails, ID cards, bank cards, keys, and (opt-in) IPs with placeholders before they reach the model, keep the restore table",
+      "summary_zh": "隐私脱敏（安全）",
+      "tags": [
+        "security",
+        "tools",
+        "安全",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "pii",
+        "mask",
+        "privacy"
+      ],
+      "group": "security",
+      "groupLabel": "安全",
+      "aliases": [
+        "隐私脱敏",
+        "Mask"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-mask",
+      "tools": 0,
+      "readmeLines": 446,
+      "updatedAt": "2026-12-06T00:59:38+08:00"
+    },
+    {
+      "id": "dsh-power-loss-split",
+      "repo": "PerryLink/dsh-power-loss-split",
+      "npmName": "dsh-power-loss-split",
+      "displayName": {
+        "zh": "线损电量拆分核对",
+        "en": "Power Loss Split Check"
+      },
+      "summary_en": "线损电量拆分与考核表核对（依据公开的线损计算口径，仅提示差异，不作出定性结论）",
+      "summary_zh": "线损电量拆分与考核表核对（依据公开的线损计算口径，仅提示差异，不作出定性结论）",
+      "tags": [
+        "security",
+        "safety",
+        "安全",
+        "dsh",
+        "cordis",
+        "power",
+        "loss",
+        "split"
+      ],
+      "group": "security",
+      "groupLabel": "安全",
+      "aliases": [
+        "线损电量拆分核对",
+        "Power Loss Split Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-power-loss-split",
+      "tools": 2,
+      "readmeLines": 483,
+      "updatedAt": "2026-12-06T00:41:18+08:00"
+    },
+    {
+      "id": "dsh-power-ticket-check",
+      "repo": "PerryLink/dsh-power-ticket-check",
+      "npmName": "dsh-power-ticket-check",
+      "displayName": {
+        "zh": "电力工作票核对",
+        "en": "Power Work Ticket Check"
+      },
+      "summary_en": "电力工作票要素齐备性与签发许可顺序核对（依据现行电力安全工作规程，仅提示差异，不作出定性结论）",
+      "summary_zh": "电力工作票要素齐备性与签发许可顺序核对（依据现行电力安全工作规程，仅提示差异，不作出定性结论）",
+      "tags": [
+        "security",
+        "safety",
+        "安全",
+        "dsh",
+        "cordis",
+        "power",
+        "ticket"
+      ],
+      "group": "security",
+      "groupLabel": "安全",
+      "aliases": [
+        "电力工作票核对",
+        "Power Work Ticket Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-power-ticket-check",
+      "tools": 2,
+      "readmeLines": 487,
+      "updatedAt": "2026-12-06T00:40:58+08:00"
+    },
+    {
+      "id": "dsh-sherlock",
+      "repo": "PerryLink/dsh-sherlock",
+      "npmName": "dsh-sherlock",
+      "displayName": {
+        "zh": "公开用户名检查",
+        "en": "Sherlock username check"
+      },
+      "summary_en": "Temporal evidence workbench for DeepSeek Harness; legacy username checks included.",
+      "summary_zh": "公开用户名检查（security）",
+      "tags": [
+        "security",
+        "sherlock",
+        "osint",
+        "username",
+        "social-media",
+        "reconnaissance",
+        "temporal-evidence"
+      ],
+      "group": "security",
+      "groupLabel": "security",
+      "aliases": [
+        "公开用户名检查",
+        "Sherlock username check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-sherlock",
+      "tools": 0,
+      "readmeLines": 255,
+      "updatedAt": "2026-12-06T02:23:16+08:00"
+    },
+    {
+      "id": "dsh-checkpoint-rewind",
+      "repo": "PerryLink/dsh-checkpoint-rewind",
+      "npmName": "dsh-checkpoint-rewind",
+      "displayName": {
+        "zh": "检查点回滚",
+        "en": "Checkpoint Rewind"
+      },
+      "summary_en": "Unified DSH checkpoints: session + workspace + config three-state snapshots with one-shot rollback — /checkpoint and /rewind commands, a checkpoint tool, automatic interval snapshots, a Settings page ",
+      "summary_zh": "检查点回滚（会话）",
+      "tags": [
+        "session",
+        "会话",
+        "dsh",
+        "rewind",
+        "checkpoint",
+        "snapshot",
+        "session-replay",
+        "session-fork"
+      ],
+      "group": "session",
+      "groupLabel": "会话",
+      "aliases": [
+        "检查点回滚",
+        "Checkpoint Rewind"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-checkpoint-rewind",
+      "tools": 0,
+      "readmeLines": 576,
+      "updatedAt": "2026-12-06T12:26:45+08:00"
+    },
+    {
+      "id": "dsh-composer-history",
+      "repo": "PerryLink/dsh-composer-history",
+      "npmName": "dsh-composer-history",
+      "displayName": {
+        "zh": "输入历史",
+        "en": "Composer History"
+      },
+      "summary_en": "Terminal-style input history for the DeepSeek Harness web composer: edge-first arrows with exact draft/caret restore, browser-local persisted history, Ctrl+R reverse search, workspace-scoped recall, a",
+      "summary_zh": "输入历史（会话）",
+      "tags": [
+        "session",
+        "会话",
+        "dsh",
+        "web-gui",
+        "composer",
+        "input-history",
+        "keyboard-shortcuts",
+        "terminal"
+      ],
+      "group": "session",
+      "groupLabel": "会话",
+      "aliases": [
+        "输入历史",
+        "Composer History"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-composer-history",
+      "tools": 0,
+      "readmeLines": 577,
+      "updatedAt": "2026-12-06T12:08:22+08:00"
+    },
+    {
+      "id": "dsh-memento",
+      "repo": "PerryLink/dsh-memento",
+      "npmName": "dsh-memento",
+      "displayName": {
+        "zh": "跨会话记忆",
+        "en": "Memento"
+      },
+      "summary_en": "Bounded, layered, approval-gated, auditable cross-session memory for DeepSeek Harness — a capability seam (ctx.memory service + local SQLite provider + memory tool + frozen snapshot injection), not an",
+      "summary_zh": "跨会话记忆（会话）",
+      "tags": [
+        "session",
+        "memory",
+        "会话",
+        "dsh",
+        "agent-memory",
+        "approval",
+        "audit",
+        "sqlite"
+      ],
+      "group": "session",
+      "groupLabel": "会话",
+      "aliases": [
+        "跨会话记忆",
+        "Memento"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-memento",
+      "tools": 0,
+      "readmeLines": 582,
+      "updatedAt": "2026-12-06T02:46:07+08:00"
+    },
+    {
+      "id": "dsh-session-sync",
+      "repo": "PerryLink/dsh-session-sync",
+      "npmName": "dsh-session-sync",
+      "displayName": {
+        "zh": "会话同步",
+        "en": "Session Sync"
+      },
+      "summary_en": "Cross-device sync for DeepSeek Harness sessions: a dedicated git mirror of the session store, append-only three-way merge with keep-both + fork conflict resolution, /sync command, sync_pull/sync_push/",
+      "summary_zh": "会话同步（会话）",
+      "tags": [
+        "session",
+        "会话",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "session-sync",
+        "git"
+      ],
+      "group": "session",
+      "groupLabel": "会话",
+      "aliases": [
+        "会话同步",
+        "Session Sync"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-session-sync",
+      "tools": 0,
+      "readmeLines": 472,
+      "updatedAt": "2026-12-06T12:09:21+08:00"
+    },
+    {
+      "id": "dsh-bid-ca-precheck",
+      "repo": "PerryLink/dsh-bid-ca-precheck",
+      "npmName": "dsh-bid-ca-precheck",
+      "displayName": {
+        "zh": "投标符合性预检",
+        "en": "Bid Responsiveness Precheck"
+      },
+      "summary_en": "投标文件符合性预检（按招标文件逐条核对响应情况，仅提示差异，不作出定性结论）",
+      "summary_zh": "投标文件符合性预检（按招标文件逐条核对响应情况，仅提示差异，不作出定性结论）",
+      "tags": [
+        "tender",
+        "招投标",
+        "dsh",
+        "cordis",
+        "bid",
+        "precheck"
+      ],
+      "group": "tender",
+      "groupLabel": "招投标",
+      "aliases": [
+        "投标符合性预检",
+        "Bid Responsiveness Precheck"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-bid-ca-precheck",
+      "tools": 2,
+      "readmeLines": 490,
+      "updatedAt": "2026-12-06T12:19:34+08:00"
+    },
+    {
+      "id": "dsh-bid-health-check",
+      "repo": "PerryLink/dsh-bid-health-check",
+      "npmName": "dsh-bid-health-check",
+      "displayName": {
+        "zh": "投标健康度检查",
+        "en": "Bid Health Check"
+      },
+      "summary_en": "读 RequirementsPack 与投标文件，报告哪些要求看起来有响应、哪些没有、哪些根本定位不到。",
+      "summary_zh": "读 RequirementsPack 与投标文件，报告哪些要求看起来有响应、哪些没有、哪些根本定位不到。",
+      "tags": [
+        "tender",
+        "dsh",
+        "cordis",
+        "bid",
+        "health",
+        "response"
+      ],
+      "group": "tender",
+      "groupLabel": "tender",
+      "aliases": [
+        "投标健康度检查",
+        "Bid Health Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-bid-health-check",
+      "tools": 2,
+      "readmeLines": 398,
+      "updatedAt": "2026-12-06T12:19:37+08:00"
+    },
+    {
+      "id": "dsh-bid-qual-check",
+      "repo": "PerryLink/dsh-bid-qual-check",
+      "npmName": "dsh-bid-qual-check",
+      "displayName": {
+        "zh": "投标人资格核对",
+        "en": "Bidder Qualification Check"
+      },
+      "summary_en": "投标人资格条件核对（按资格条件与证明材料核对逐条响应，仅提示差异，不作出定性结论）",
+      "summary_zh": "投标人资格条件核对（按资格条件与证明材料核对逐条响应，仅提示差异，不作出定性结论）",
+      "tags": [
+        "tender",
+        "招投标",
+        "dsh",
+        "cordis",
+        "bid",
+        "qual"
+      ],
+      "group": "tender",
+      "groupLabel": "招投标",
+      "aliases": [
+        "投标人资格核对",
+        "Bidder Qualification Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-bid-qual-check",
+      "tools": 2,
+      "readmeLines": 452,
+      "updatedAt": "2026-12-06T00:40:57+08:00"
+    },
+    {
+      "id": "dsh-contract-stance",
+      "repo": "PerryLink/dsh-contract-stance",
+      "npmName": "dsh-contract-stance",
+      "displayName": {
+        "zh": "合同立场台账核对",
+        "en": "Contract Stance Reader"
+      },
+      "summary_en": "合同条款立场台账核对（按立场、风险等级与退让底线核对台账自洽，仅提示差异，不作出定性结论）",
+      "summary_zh": "合同条款立场台账核对（按立场、风险等级与退让底线核对台账自洽，仅提示差异，不作出定性结论）",
+      "tags": [
+        "tender",
+        "招投标",
+        "dsh",
+        "cordis",
+        "contract",
+        "stance"
+      ],
+      "group": "tender",
+      "groupLabel": "招投标",
+      "aliases": [
+        "合同立场台账核对",
+        "Contract Stance Reader"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-contract-stance",
+      "tools": 2,
+      "readmeLines": 447,
+      "updatedAt": "2026-12-06T00:41:01+08:00"
+    },
+    {
+      "id": "dsh-protest-deadline",
+      "repo": "PerryLink/dsh-protest-deadline",
+      "npmName": "dsh-protest-deadline",
+      "displayName": {
+        "zh": "质疑投诉期限核对",
+        "en": "Protest Deadline Check"
+      },
+      "summary_en": "质疑与投诉期限核对（按公开的政府采购质疑投诉规定核对期限与台账自洽，仅提示差异，不作出定性结论）",
+      "summary_zh": "质疑与投诉期限核对（按公开的政府采购质疑投诉规定核对期限与台账自洽，仅提示差异，不作出定性结论）",
+      "tags": [
+        "tender",
+        "招投标",
+        "dsh",
+        "cordis",
+        "protest",
+        "deadline"
+      ],
+      "group": "tender",
+      "groupLabel": "招投标",
+      "aliases": [
+        "质疑投诉期限核对",
+        "Protest Deadline Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-protest-deadline",
+      "tools": 2,
+      "readmeLines": 479,
+      "updatedAt": "2026-12-06T00:42:37+08:00"
+    },
+    {
+      "id": "dsh-rulefile-check",
+      "repo": "PerryLink/dsh-rulefile-check",
+      "npmName": "dsh-rulefile-check",
+      "displayName": {
+        "zh": "规则库文件自检",
+        "en": "Rule File Check"
+      },
+      "summary_en": "规则库文件自检核对（按条款引用纪律与效力上限核对规则库自身合规，仅提示差异，不作出定性结论）",
+      "summary_zh": "规则库文件自检核对（按条款引用纪律与效力上限核对规则库自身合规，仅提示差异，不作出定性结论）",
+      "tags": [
+        "tender",
+        "招投标",
+        "dsh",
+        "cordis",
+        "rulefile"
+      ],
+      "group": "tender",
+      "groupLabel": "招投标",
+      "aliases": [
+        "规则库文件自检",
+        "Rule File Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-rulefile-check",
+      "tools": 2,
+      "readmeLines": 445,
+      "updatedAt": "2026-12-06T00:46:00+08:00"
+    },
+    {
+      "id": "dsh-tender-extract",
+      "repo": "PerryLink/dsh-tender-extract",
+      "npmName": "dsh-tender-extract",
+      "displayName": {
+        "zh": "招标条款摘录核对",
+        "en": "Tender Requirement Extract"
+      },
+      "summary_en": "招标文件条款摘录核对（按出处与原文逐字核对摘录完整性，仅提示差异，不作出定性结论）",
+      "summary_zh": "招标文件条款摘录核对（按出处与原文逐字核对摘录完整性，仅提示差异，不作出定性结论）",
+      "tags": [
+        "tender",
+        "招投标",
+        "dsh",
+        "cordis",
+        "extract"
+      ],
+      "group": "tender",
+      "groupLabel": "招投标",
+      "aliases": [
+        "招标条款摘录核对",
+        "Tender Requirement Extract"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-tender-extract",
+      "tools": 2,
+      "readmeLines": 442,
+      "updatedAt": "2026-12-06T00:53:01+08:00"
+    },
+    {
+      "id": "dsh-tender-matrix",
+      "repo": "PerryLink/dsh-tender-matrix",
+      "npmName": "dsh-tender-matrix",
+      "displayName": {
+        "zh": "评标评分矩阵核对",
+        "en": "Tender Scoring Matrix Check"
+      },
+      "summary_en": "评标因素评分矩阵核对（按分值上限与合计核对矩阵自洽，仅提示差异，不作出定性结论）",
+      "summary_zh": "评标因素评分矩阵核对（按分值上限与合计核对矩阵自洽，仅提示差异，不作出定性结论）",
+      "tags": [
+        "tender",
+        "招投标",
+        "dsh",
+        "cordis",
+        "matrix"
+      ],
+      "group": "tender",
+      "groupLabel": "招投标",
+      "aliases": [
+        "评标评分矩阵核对",
+        "Tender Scoring Matrix Check"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-tender-matrix",
+      "tools": 2,
+      "readmeLines": 482,
+      "updatedAt": "2026-12-06T00:53:05+08:00"
+    },
+    {
+      "id": "dsh-tender-requirements",
+      "repo": "PerryLink/dsh-tender-requirements",
+      "npmName": "dsh-tender-requirements",
+      "displayName": {
+        "zh": "招标要求抽取",
+        "en": "Tender Requirements"
+      },
+      "summary_en": "从招标文件抽取关键信息：前附表的时间与保证金、投标文件组成与份数，并逐项报告是否检索到。",
+      "summary_zh": "从招标文件抽取关键信息：前附表的时间与保证金、投标文件组成与份数，并逐项报告是否检索到。",
+      "tags": [
+        "tender",
+        "dsh",
+        "cordis",
+        "extraction",
+        "bid",
+        "requirements"
+      ],
+      "group": "tender",
+      "groupLabel": "tender",
+      "aliases": [
+        "招标要求抽取",
+        "Tender Requirements"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-tender-requirements",
+      "tools": 2,
+      "readmeLines": 453,
+      "updatedAt": "2026-12-06T00:53:09+08:00"
+    },
+    {
+      "id": "dsh-hs-candidate",
+      "repo": "PerryLink/dsh-hs-candidate",
+      "npmName": "dsh-hs-candidate",
+      "displayName": {
+        "zh": "HS 候选预检",
+        "en": "HS candidate precheck"
+      },
+      "summary_en": "HS Top-3 candidates, 12-element completeness, RVC check and tariff version gate.",
+      "summary_zh": "HS 候选预检（trade）",
+      "tags": [
+        "trade",
+        "dsh",
+        "hs",
+        "customs",
+        "tariff",
+        "perrylink"
+      ],
+      "group": "trade",
+      "groupLabel": "trade",
+      "aliases": [
+        "HS 候选预检",
+        "HS candidate precheck"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-hs-candidate",
+      "tools": 8,
+      "readmeLines": 301,
+      "updatedAt": "2026-12-06T02:05:00+08:00"
+    },
+    {
+      "id": "dsh-output-styles",
+      "repo": "PerryLink/dsh-output-styles",
+      "npmName": "dsh-output-styles",
+      "displayName": {
+        "zh": "输出风格",
+        "en": "Output Styles"
+      },
+      "summary_en": "Claude Code outputStyles-equivalent runtime output-style switching for DeepSeek Harness",
+      "summary_zh": "输出风格（UX）",
+      "tags": [
+        "ux",
+        "interface",
+        "UX",
+        "dsh",
+        "output-style",
+        "output-styles",
+        "claude-code"
+      ],
+      "group": "ux",
+      "groupLabel": "UX",
+      "aliases": [
+        "输出风格",
+        "Output Styles"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-output-styles",
+      "tools": 0,
+      "readmeLines": 528,
+      "updatedAt": "2026-12-06T12:09:07+08:00"
+    },
+    {
+      "id": "dsh-auto-review",
+      "repo": "PerryLink/dsh-auto-review",
+      "npmName": "dsh-auto-review",
+      "displayName": {
+        "zh": "自动复核",
+        "en": "Auto Review"
+      },
+      "summary_en": "Second-model AI auto-review for DeepSeek Harness approval requests: a read-only reviewer subagent or the local non-generative Phocinae-Largha-150M-v1 decision model decides allow/deny on the approval ",
+      "summary_zh": "自动复核（安全）",
+      "tags": [
+        "workflow",
+        "安全",
+        "dsh",
+        "cordis",
+        "approval",
+        "auto-review",
+        "second-model",
+        "ai-safety"
+      ],
+      "group": "workflow",
+      "groupLabel": "安全",
+      "aliases": [
+        "自动复核",
+        "Auto Review"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-auto-review",
+      "tools": 0,
+      "readmeLines": 719,
+      "updatedAt": "2026-12-06T12:10:43+08:00"
+    },
+    {
+      "id": "dsh-permission-rules",
+      "repo": "PerryLink/dsh-permission-rules",
+      "npmName": "dsh-permission-rules",
+      "displayName": {
+        "zh": "权限规则",
+        "en": "Permission Rules"
+      },
+      "summary_en": "Declarative Claude Code-style permission rules plus a Codex-style process-level network policy for DeepSeek Harness: ordered allow/deny/ask rules with tool-name, argument (glob/regex), workspace-path,",
+      "summary_zh": "权限规则（安全）",
+      "tags": [
+        "workflow",
+        "安全",
+        "dsh",
+        "permission",
+        "policy",
+        "allow-deny-ask",
+        "approval",
+        "safety"
+      ],
+      "group": "workflow",
+      "groupLabel": "安全",
+      "aliases": [
+        "权限规则",
+        "Permission Rules"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-permission-rules",
+      "tools": 0,
+      "readmeLines": 519,
+      "updatedAt": "2026-12-06T12:12:30+08:00"
+    },
+    {
+      "id": "dsh-personal-directive",
+      "repo": "PerryLink/dsh-personal-directive",
+      "npmName": "dsh-personal-directive",
+      "displayName": {
+        "zh": "个人指令",
+        "en": "Personal Directive"
+      },
+      "summary_en": "Repository prompt plugin with a live top-bar enable/disable switch (framework edition: ships a neutral placeholder directive).",
+      "summary_zh": "个人指令（workflow）",
+      "tags": [
+        "workflow",
+        "dsh",
+        "system-prompt",
+        "directive",
+        "cordis"
+      ],
+      "group": "workflow",
+      "groupLabel": "workflow",
+      "aliases": [
+        "个人指令",
+        "Personal Directive"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-personal-directive",
+      "tools": 0,
+      "readmeLines": 380,
+      "updatedAt": "2026-12-06T12:09:14+08:00"
+    }
+  ]
+}
