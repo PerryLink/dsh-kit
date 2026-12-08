@@ -70,7 +70,7 @@ dsh plugin --profile web add dsh-permission-rules    # allow/deny/ask rules
 dsh plugin --profile web add dsh-output-styles       # outputStyles equivalent
 ```
 
-## What's inside (curated highlights — the installers cover 43 npm specs, plus 53 opt-in (96 total))
+## What's inside (curated highlights — the installers cover 42 npm specs by default, plus 54 opt-in (96 total); the all-in-one 53-checker pack is opt-in)
 
 Two of the highlights below are **retired** and one is **frozen**. They all stay listed, and stay
 installable, because people already run them: 🧊 **FROZEN** means no new features and only a real breakage gets fixed, 🚫 **RETIRED**
@@ -262,8 +262,8 @@ Two surfaces are catalog-only, installed by name and deliberately absent from `p
 
 - **`dsh-translate` 0.3.2** — full-page web-GUI translation on your own model route; code, paths, commands,
   identifiers and product names stay verbatim. `dsh plugin --profile <name> add dsh-translate`.
-- **The 19-package research suite** — citation, claim, dataset, grant, manuscript, meta-analysis and
-  reproducibility tools; see [FAMILY.md §10](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md#10-research-suite-catalog-only-19).
+- **The research suite** — 13 evidence, citation, systematic-review, manuscript and report packages;
+  `dsh plugin --profile <name> add dsh-research-suite-plugin`.
 
 
 ## Compatibility coverage
