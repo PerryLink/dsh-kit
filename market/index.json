@@ -82,6 +82,28 @@
       },
       "versions": [
         {
+          "version": "0.2.17",
+          "publishTimestamp": 1795363135,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.16",
+          "publishTimestamp": 1795339862,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.15",
           "publishTimestamp": 1794286054,
           "source": {
@@ -233,6 +255,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795364053,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.13",
+          "publishTimestamp": 1795339800,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.12",
           "publishTimestamp": 1794277059,
@@ -386,6 +430,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.16",
+          "publishTimestamp": 1795364058,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.15",
+          "publishTimestamp": 1795339771,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.14",
           "publishTimestamp": 1794277409,
@@ -551,6 +617,28 @@
       },
       "versions": [
         {
+          "version": "0.2.15",
+          "publishTimestamp": 1795364775,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795339802,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.13",
           "publishTimestamp": 1794277573,
           "source": {
@@ -715,6 +803,28 @@
       },
       "versions": [
         {
+          "version": "0.2.14",
+          "publishTimestamp": 1795364244,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.13",
+          "publishTimestamp": 1795339782,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.12",
           "publishTimestamp": 1794277706,
           "source": {
@@ -868,6 +978,28 @@
       },
       "versions": [
         {
+          "version": "0.2.13",
+          "publishTimestamp": 1795364279,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.12",
+          "publishTimestamp": 1795339890,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.11",
           "publishTimestamp": 1794277719,
           "source": {
@@ -1009,6 +1141,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795364301,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.13",
+          "publishTimestamp": 1795339910,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.12",
           "publishTimestamp": 1794277751,
@@ -1152,6 +1306,28 @@
       },
       "versions": [
         {
+          "version": "0.2.13",
+          "publishTimestamp": 1795364421,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.12",
+          "publishTimestamp": 1795339961,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.11",
           "publishTimestamp": 1794277778,
           "source": {
@@ -1293,6 +1469,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795364308,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.13",
+          "publishTimestamp": 1795339852,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.12",
           "publishTimestamp": 1794277804,
@@ -1436,6 +1634,28 @@
       },
       "versions": [
         {
+          "version": "0.2.13",
+          "publishTimestamp": 1795364412,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.12",
+          "publishTimestamp": 1795339763,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.11",
           "publishTimestamp": 1794277812,
           "source": {
@@ -1566,6 +1786,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.13",
+          "publishTimestamp": 1795364354,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.12",
+          "publishTimestamp": 1795339831,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.11",
           "publishTimestamp": 1794277911,
@@ -1707,6 +1949,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.16",
+          "publishTimestamp": 1795364358,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.15",
+          "publishTimestamp": 1795339804,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.14",
           "publishTimestamp": 1794277889,
@@ -1872,6 +2136,28 @@
       },
       "versions": [
         {
+          "version": "0.2.16",
+          "publishTimestamp": 1795364399,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.15",
+          "publishTimestamp": 1795339856,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.14",
           "publishTimestamp": 1794277918,
           "source": {
@@ -2036,6 +2322,28 @@
       },
       "versions": [
         {
+          "version": "0.2.13",
+          "publishTimestamp": 1795364459,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.12",
+          "publishTimestamp": 1795339778,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.11",
           "publishTimestamp": 1794277968,
           "source": {
@@ -2177,6 +2485,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.13",
+          "publishTimestamp": 1795364498,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.12",
+          "publishTimestamp": 1795339854,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.11",
           "publishTimestamp": 1794277997,
@@ -2320,6 +2650,28 @@
       },
       "versions": [
         {
+          "version": "0.2.14",
+          "publishTimestamp": 1795364570,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.13",
+          "publishTimestamp": 1795339952,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.12",
           "publishTimestamp": 1794278196,
           "source": {
@@ -2461,6 +2813,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.15",
+          "publishTimestamp": 1795364579,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795339872,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.13",
           "publishTimestamp": 1794278050,
@@ -2615,6 +2989,28 @@
       },
       "versions": [
         {
+          "version": "0.2.13",
+          "publishTimestamp": 1795364683,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.12",
+          "publishTimestamp": 1795339947,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.11",
           "publishTimestamp": 1794278078,
           "source": {
@@ -2755,6 +3151,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.16",
+          "publishTimestamp": 1795364687,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.15",
+          "publishTimestamp": 1795339880,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.14",
           "publishTimestamp": 1794278107,
@@ -2907,6 +3325,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.15",
+          "publishTimestamp": 1795364752,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795339916,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.13",
           "publishTimestamp": 1794278138,
@@ -3062,6 +3502,28 @@
       },
       "versions": [
         {
+          "version": "0.2.13",
+          "publishTimestamp": 1795364576,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.12",
+          "publishTimestamp": 1795339879,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.11",
           "publishTimestamp": 1794278166,
           "source": {
@@ -3202,6 +3664,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.15",
+          "publishTimestamp": 1795364800,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795339907,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.13",
           "publishTimestamp": 1794278193,
@@ -3367,6 +3851,28 @@
       },
       "versions": [
         {
+          "version": "0.2.15",
+          "publishTimestamp": 1795364652,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795339915,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.13",
           "publishTimestamp": 1794278270,
           "source": {
@@ -3519,6 +4025,28 @@
       },
       "versions": [
         {
+          "version": "0.2.15",
+          "publishTimestamp": 1795364706,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795339912,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.13",
           "publishTimestamp": 1794278427,
           "source": {
@@ -3670,6 +4198,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795364964,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.13",
+          "publishTimestamp": 1795339854,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.12",
           "publishTimestamp": 1794278301,
@@ -3824,6 +4374,28 @@
       },
       "versions": [
         {
+          "version": "0.2.13",
+          "publishTimestamp": 1795364747,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.12",
+          "publishTimestamp": 1795339803,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.11",
           "publishTimestamp": 1794278427,
           "source": {
@@ -3964,6 +4536,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.16",
+          "publishTimestamp": 1795364845,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.15",
+          "publishTimestamp": 1795339869,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.14",
           "publishTimestamp": 1794278348,
@@ -4118,6 +4712,28 @@
       },
       "versions": [
         {
+          "version": "0.2.15",
+          "publishTimestamp": 1795365013,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795339520,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.13",
           "publishTimestamp": 1794278732,
           "source": {
@@ -4259,6 +4875,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.16",
+          "publishTimestamp": 1795364961,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.15",
+          "publishTimestamp": 1795339532,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.14",
           "publishTimestamp": 1794278413,
@@ -4424,6 +5062,28 @@
       },
       "versions": [
         {
+          "version": "0.2.14",
+          "publishTimestamp": 1795364859,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.13",
+          "publishTimestamp": 1795339458,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.12",
           "publishTimestamp": 1794278497,
           "source": {
@@ -4576,6 +5236,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.15",
+          "publishTimestamp": 1795364959,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795339840,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.13",
           "publishTimestamp": 1794278714,
@@ -4730,6 +5412,28 @@
       },
       "versions": [
         {
+          "version": "0.2.13",
+          "publishTimestamp": 1795364931,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.12",
+          "publishTimestamp": 1795339545,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.11",
           "publishTimestamp": 1794278569,
           "source": {
@@ -4872,6 +5576,28 @@
       },
       "versions": [
         {
+          "version": "0.2.15",
+          "publishTimestamp": 1795364926,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795339863,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.13",
           "publishTimestamp": 1794278574,
           "source": {
@@ -5013,6 +5739,28 @@
       },
       "versions": [
         {
+          "version": "0.2.12",
+          "publishTimestamp": 1795364869,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.11",
+          "publishTimestamp": 1795339536,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.10",
           "publishTimestamp": 1794278622,
           "source": {
@@ -5143,6 +5891,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795365029,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.13",
+          "publishTimestamp": 1795339488,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.12",
           "publishTimestamp": 1794278671,
@@ -5298,6 +6068,28 @@
       },
       "versions": [
         {
+          "version": "0.2.14",
+          "publishTimestamp": 1795364906,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.13",
+          "publishTimestamp": 1795339538,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.12",
           "publishTimestamp": 1794278759,
           "source": {
@@ -5440,6 +6232,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.2",
+          "publishTimestamp": 1795364894,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.1",
+          "publishTimestamp": 1795339532,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.3.0",
           "publishTimestamp": 1794568743,
@@ -5594,6 +6408,28 @@
       },
       "versions": [
         {
+          "version": "0.2.13",
+          "publishTimestamp": 1795364993,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.12",
+          "publishTimestamp": 1795339482,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.11",
           "publishTimestamp": 1794278820,
           "source": {
@@ -5723,6 +6559,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.13",
+          "publishTimestamp": 1795364978,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.12",
+          "publishTimestamp": 1795339565,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.11",
           "publishTimestamp": 1794283842,
@@ -5866,6 +6724,28 @@
       },
       "versions": [
         {
+          "version": "0.2.14",
+          "publishTimestamp": 1795365017,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.13",
+          "publishTimestamp": 1795339715,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.12",
           "publishTimestamp": 1794278253,
           "source": {
@@ -6008,6 +6888,28 @@
       },
       "versions": [
         {
+          "version": "0.2.12",
+          "publishTimestamp": 1795364930,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.11",
+          "publishTimestamp": 1795339624,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.10",
           "publishTimestamp": 1794278333,
           "source": {
@@ -6138,6 +7040,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795364934,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.13",
+          "publishTimestamp": 1795339593,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.12",
           "publishTimestamp": 1794278393,
@@ -6281,6 +7205,28 @@
       },
       "versions": [
         {
+          "version": "0.2.12",
+          "publishTimestamp": 1795364982,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.11",
+          "publishTimestamp": 1795339445,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.10",
           "publishTimestamp": 1794278345,
           "source": {
@@ -6410,6 +7356,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.12",
+          "publishTimestamp": 1795364978,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.11",
+          "publishTimestamp": 1795339652,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.10",
           "publishTimestamp": 1794278377,
@@ -6542,6 +7510,28 @@
       },
       "versions": [
         {
+          "version": "0.2.13",
+          "publishTimestamp": 1795365015,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.12",
+          "publishTimestamp": 1795339626,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.11",
           "publishTimestamp": 1794278408,
           "source": {
@@ -6672,6 +7662,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.4",
+          "publishTimestamp": 1795364985,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.3",
+          "publishTimestamp": 1795339566,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.3.2",
           "publishTimestamp": 1794284015,
@@ -6847,6 +7859,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.18",
+          "publishTimestamp": 1795365080,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.17",
+          "publishTimestamp": 1795339478,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.16",
           "publishTimestamp": 1794278477,
@@ -7044,6 +8078,28 @@
       },
       "versions": [
         {
+          "version": "0.2.12",
+          "publishTimestamp": 1795364989,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.11",
+          "publishTimestamp": 1795339530,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.10",
           "publishTimestamp": 1794278513,
           "source": {
@@ -7174,6 +8230,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.12",
+          "publishTimestamp": 1795365027,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.11",
+          "publishTimestamp": 1795339641,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.10",
           "publishTimestamp": 1794278543,
@@ -7306,6 +8384,28 @@
       },
       "versions": [
         {
+          "version": "0.2.12",
+          "publishTimestamp": 1795365067,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.11",
+          "publishTimestamp": 1795339516,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.10",
           "publishTimestamp": 1794278572,
           "source": {
@@ -7436,6 +8536,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.15",
+          "publishTimestamp": 1795365009,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795339544,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.13",
           "publishTimestamp": 1794278646,
@@ -7600,6 +8722,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.18",
+          "publishTimestamp": 1795365006,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.17",
+          "publishTimestamp": 1795339574,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.16",
           "publishTimestamp": 1794278676,
@@ -7787,6 +8931,28 @@
       },
       "versions": [
         {
+          "version": "0.2.14",
+          "publishTimestamp": 1795365035,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.13",
+          "publishTimestamp": 1795339723,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.12",
           "publishTimestamp": 1794278730,
           "source": {
@@ -7945,6 +9111,50 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.15.5",
+          "publishTimestamp": 1795411306,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.15.4",
+          "publishTimestamp": 1795334277,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.15.3",
+          "publishTimestamp": 1794749446,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.15.2",
+          "publishTimestamp": 1794660782,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
         {
           "version": "0.15.1",
           "publishTimestamp": 1794545286,
@@ -8234,6 +9444,61 @@
       },
       "versions": [
         {
+          "version": "0.2.26",
+          "publishTimestamp": 1796526607,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.25",
+          "publishTimestamp": 1795517604,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.2.24",
+          "publishTimestamp": 1795366403,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.6-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.23",
+          "publishTimestamp": 1795334015,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.6-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.22",
+          "publishTimestamp": 1795014734,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.6-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
           "version": "0.2.21",
           "publishTimestamp": 1793856364,
           "source": {
@@ -8446,6 +9711,50 @@
       },
       "versions": [
         {
+          "version": "0.4.29",
+          "publishTimestamp": 1795517529,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.4.28",
+          "publishTimestamp": 1795334064,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.4.27",
+          "publishTimestamp": 1795015203,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.4.26",
+          "publishTimestamp": 1794742545,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
           "version": "0.4.25",
           "publishTimestamp": 1794620200,
           "source": {
@@ -8632,6 +9941,7 @@
         "en": "Read-only MCP server exposing the dsh-plugin-attestation registry: certification grades, snapshots and five-dimension evidence for DeepSeek Harness plugins."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDUzIDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Q0U8L3RleHQ+PC9zdmc+",
+      "author": "PerryLink",
       "homepage": "https://github.com/PerryLink/dsh-cert-mcp",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-cert-mcp"
@@ -8654,6 +9964,39 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.17",
+          "publishTimestamp": 1795366811,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.15",
+          "publishTimestamp": 1795334548,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795015189,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
         {
           "version": "0.2.13",
           "publishTimestamp": 1793856973,
@@ -8823,6 +10166,50 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.6.38",
+          "publishTimestamp": 1795410684,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.6.37",
+          "publishTimestamp": 1795333685,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.6.36",
+          "publishTimestamp": 1795008346,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.6.35",
+          "publishTimestamp": 1794742603,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0"
+          }
+        },
         {
           "version": "0.6.34",
           "publishTimestamp": 1792845283,
@@ -9065,6 +10452,50 @@
       },
       "versions": [
         {
+          "version": "0.4.23",
+          "publishTimestamp": 1795517569,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.4.22",
+          "publishTimestamp": 1795334506,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.6-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.4.21",
+          "publishTimestamp": 1795062627,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.6-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.4.20",
+          "publishTimestamp": 1794742525,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.6-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
           "version": "0.4.19",
           "publishTimestamp": 1793858074,
           "source": {
@@ -9220,6 +10651,72 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.35",
+          "publishTimestamp": 1796526615,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.34",
+          "publishTimestamp": 1795410863,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.33",
+          "publishTimestamp": 1795334481,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.32",
+          "publishTimestamp": 1795189996,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.3.31",
+          "publishTimestamp": 1795015273,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.3.30",
+          "publishTimestamp": 1794743222,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
         {
           "version": "0.3.29",
           "publishTimestamp": 1794545438,
@@ -9559,6 +11056,7 @@
         "en": "Terminal-style input history for the DeepSeek Harness web composer: edge-first arrows with exact draft/caret restore, browser-local persisted history, Ctrl+R reverse search, workspace-scoped recall, and fully configurable keys — plus sliding-context aware"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDE3MSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkNPPC90ZXh0Pjwvc3ZnPg==",
+      "author": "PerryLink",
       "homepage": "https://github.com/PerryLink/dsh-composer-history",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-composer-history"
@@ -9585,6 +11083,50 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.8.20",
+          "publishTimestamp": 1796526557,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.8.19",
+          "publishTimestamp": 1795366236,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.8.18",
+          "publishTimestamp": 1795334054,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.8.17",
+          "publishTimestamp": 1795015477,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
         {
           "version": "0.8.16",
           "publishTimestamp": 1793856422,
@@ -9751,6 +11293,50 @@
       },
       "versions": [
         {
+          "version": "0.3.30",
+          "publishTimestamp": 1795410755,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.29",
+          "publishTimestamp": 1795334408,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.28",
+          "publishTimestamp": 1795015461,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.3.27",
+          "publishTimestamp": 1794742573,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
           "version": "0.3.26",
           "publishTimestamp": 1793854427,
           "source": {
@@ -9830,6 +11416,50 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.31",
+          "publishTimestamp": 1795517584,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.3.30",
+          "publishTimestamp": 1795334457,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.29",
+          "publishTimestamp": 1795015547,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.3.28",
+          "publishTimestamp": 1794741854,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
         {
           "version": "0.3.27",
           "publishTimestamp": 1793856623,
@@ -10051,6 +11681,83 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.9.38",
+          "publishTimestamp": 1796526729,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.9.37",
+          "publishTimestamp": 1795601773,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.9.36",
+          "publishTimestamp": 1795517715,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.9.35",
+          "publishTimestamp": 1795411036,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.6-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.9.34",
+          "publishTimestamp": 1795334531,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.6-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.9.33",
+          "publishTimestamp": 1795016112,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.6-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.9.32",
+          "publishTimestamp": 1794739774,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.6-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
         {
           "version": "0.9.31",
           "publishTimestamp": 1794530876,
@@ -10297,6 +12004,61 @@
       },
       "versions": [
         {
+          "version": "0.2.31",
+          "publishTimestamp": 1796526671,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.30",
+          "publishTimestamp": 1795666613,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.2.29",
+          "publishTimestamp": 1795517855,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.2.28",
+          "publishTimestamp": 1795334383,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.27",
+          "publishTimestamp": 1795015785,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
           "version": "0.2.26",
           "publishTimestamp": 1793856667,
           "source": {
@@ -10463,6 +12225,61 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.33",
+          "publishTimestamp": 1795667389,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.2.32",
+          "publishTimestamp": 1795517482,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.2.31",
+          "publishTimestamp": 1795410743,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.30",
+          "publishTimestamp": 1795333825,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.29",
+          "publishTimestamp": 1795007316,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
         {
           "version": "0.2.28",
           "publishTimestamp": 1793805708,
@@ -10652,6 +12469,50 @@
       },
       "versions": [
         {
+          "version": "0.5.7",
+          "publishTimestamp": 1795410807,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.5.6",
+          "publishTimestamp": 1795334459,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.5.5",
+          "publishTimestamp": 1795015899,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.5.4",
+          "publishTimestamp": 1794742647,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
           "version": "0.5.3",
           "publishTimestamp": 1793854479,
           "source": {
@@ -10839,6 +12700,50 @@
       },
       "versions": [
         {
+          "version": "0.3.29",
+          "publishTimestamp": 1795410752,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.28",
+          "publishTimestamp": 1795334479,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.27",
+          "publishTimestamp": 1795063102,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.3.26",
+          "publishTimestamp": 1794742520,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
           "version": "0.3.25",
           "publishTimestamp": 1793855436,
           "source": {
@@ -11003,6 +12908,7 @@
         "en": "Laya typed decisions (noul / choice / score) as a first-class Cordis service and model-visible tools for DeepSeek Harness."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDI1NyA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkxBPC90ZXh0Pjwvc3ZnPg==",
+      "author": "PerryLink",
       "homepage": "https://github.com/PerryLink/dsh-laya",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-laya"
@@ -11023,6 +12929,39 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.1.10",
+          "publishTimestamp": 1795517188,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.1.9",
+          "publishTimestamp": 1795364668,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.7-alpha.1 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.1.8",
+          "publishTimestamp": 1795353553,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.7-alpha.1 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.1.5",
           "publishTimestamp": 1793718554,
@@ -11071,6 +13010,50 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.4",
+          "publishTimestamp": 1796098341,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.3",
+          "publishTimestamp": 1795366557,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.2",
+          "publishTimestamp": 1795334737,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.1",
+          "publishTimestamp": 1795016255,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
         {
           "version": "0.3.0",
           "publishTimestamp": 1794314435,
@@ -11262,6 +13245,83 @@
       },
       "versions": [
         {
+          "version": "0.2.33",
+          "publishTimestamp": 1795666842,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.2.32",
+          "publishTimestamp": 1795517598,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.2.31",
+          "publishTimestamp": 1795410835,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.30",
+          "publishTimestamp": 1795334647,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.29",
+          "publishTimestamp": 1795189866,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.2.28",
+          "publishTimestamp": 1795017517,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.2.27",
+          "publishTimestamp": 1794742685,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
           "version": "0.2.26",
           "publishTimestamp": 1794530201,
           "source": {
@@ -11448,6 +13508,50 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.5.24",
+          "publishTimestamp": 1795411305,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.5.23",
+          "publishTimestamp": 1795335140,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.5.22",
+          "publishTimestamp": 1795016217,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.5.21",
+          "publishTimestamp": 1794739744,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
         {
           "version": "0.5.20",
           "publishTimestamp": 1794544788,
@@ -11660,6 +13764,61 @@
       },
       "versions": [
         {
+          "version": "0.2.29",
+          "publishTimestamp": 1795517681,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.2.28",
+          "publishTimestamp": 1795410829,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.27",
+          "publishTimestamp": 1795334974,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.26",
+          "publishTimestamp": 1795016427,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.2.25",
+          "publishTimestamp": 1794742557,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
           "version": "0.2.24",
           "publishTimestamp": 1793856113,
           "source": {
@@ -11839,6 +13998,61 @@
       },
       "versions": [
         {
+          "version": "0.6.36",
+          "publishTimestamp": 1795519479,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.6.35",
+          "publishTimestamp": 1795410830,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.6.34",
+          "publishTimestamp": 1795334238,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.6.33",
+          "publishTimestamp": 1795063866,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.6.32",
+          "publishTimestamp": 1794906988,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
           "version": "0.6.31",
           "publishTimestamp": 1793858133,
           "source": {
@@ -12014,6 +14228,7 @@
         "en": "Bounded, layered, approval-gated, auditable cross-session memory for DeepSeek Harness — a capability seam (ctx.memory service + local SQLite provider + memory tool + frozen snapshot injection), not another memory warehouse"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDE2NSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk1FPC90ZXh0Pjwvc3ZnPg==",
+      "author": "PerryLink",
       "homepage": "https://github.com/PerryLink/dsh-memento",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-memento"
@@ -12037,6 +14252,61 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.5.35",
+          "publishTimestamp": 1795517715,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.5.34",
+          "publishTimestamp": 1795410959,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.5.33",
+          "publishTimestamp": 1795348811,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.5.32",
+          "publishTimestamp": 1795017388,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.5.31",
+          "publishTimestamp": 1794739762,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
         {
           "version": "0.5.30",
           "publishTimestamp": 1793856239,
@@ -12263,6 +14533,50 @@
       },
       "versions": [
         {
+          "version": "0.2.31",
+          "publishTimestamp": 1795410933,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.30",
+          "publishTimestamp": 1795335062,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.29",
+          "publishTimestamp": 1795016562,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.2.28",
+          "publishTimestamp": 1794742752,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
           "version": "0.2.27",
           "publishTimestamp": 1793856138,
           "source": {
@@ -12448,6 +14762,28 @@
       },
       "versions": [
         {
+          "version": "0.8.5",
+          "publishTimestamp": 1795366471,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.8.4",
+          "publishTimestamp": 1795334138,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.8.3",
           "publishTimestamp": 1793856945,
           "source": {
@@ -12604,6 +14940,83 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.8.8",
+          "publishTimestamp": 1795601815,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.8.7",
+          "publishTimestamp": 1795517735,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.8.6",
+          "publishTimestamp": 1795411980,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.8.5",
+          "publishTimestamp": 1795335657,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.8.3",
+          "publishTimestamp": 1795063227,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.8.2",
+          "publishTimestamp": 1794749221,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.8.1",
+          "publishTimestamp": 1794663002,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
         {
           "version": "0.8.0",
           "publishTimestamp": 1794545741,
@@ -12834,6 +15247,39 @@
       },
       "versions": [
         {
+          "version": "0.1.9",
+          "publishTimestamp": 1795517700,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.1.8",
+          "publishTimestamp": 1795334911,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.1.7",
+          "publishTimestamp": 1795014613,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
           "version": "0.1.6",
           "publishTimestamp": 1793774116,
           "source": {
@@ -12899,6 +15345,7 @@
         "en": "DSH plugin development as an on-demand agent skill: official docs mirror, version-compatibility matrix, migration seams, measured pitfalls, plus a scaffolder, checker and pack verifier CLI."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDMxMSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBSPC90ZXh0Pjwvc3ZnPg==",
+      "author": "PerryLink",
       "homepage": "https://github.com/PerryLink/dsh-primer",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-primer"
@@ -12926,6 +15373,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.4.8",
+          "publishTimestamp": 1795410185,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.4.7",
           "publishTimestamp": 1794638580,
@@ -13049,6 +15507,17 @@
       },
       "versions": [
         {
+          "version": "3.0.4",
+          "publishTimestamp": 1795348861,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "3.0.3",
           "publishTimestamp": 1794136810,
           "source": {
@@ -13131,6 +15600,50 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.1.28",
+          "publishTimestamp": 1795667583,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.1.27",
+          "publishTimestamp": 1795517837,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.1.26",
+          "publishTimestamp": 1795333896,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.1.25",
+          "publishTimestamp": 1795008376,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
         {
           "version": "0.1.24",
           "publishTimestamp": 1793458444,
@@ -13330,6 +15843,61 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.4.6",
+          "publishTimestamp": 1795517730,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.4.5",
+          "publishTimestamp": 1795411229,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.6-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.4.4",
+          "publishTimestamp": 1795335083,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.6-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.4.3",
+          "publishTimestamp": 1795063166,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.6-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.4.2",
+          "publishTimestamp": 1794742511,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.6-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
         {
           "version": "0.4.1",
           "publishTimestamp": 1794530687,
@@ -13618,6 +16186,39 @@
       },
       "versions": [
         {
+          "version": "0.2.31",
+          "publishTimestamp": 1795366543,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.30",
+          "publishTimestamp": 1795334710,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.29",
+          "publishTimestamp": 1795016921,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
           "version": "0.2.28",
           "publishTimestamp": 1793856729,
           "source": {
@@ -13817,6 +16418,72 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.7",
+          "publishTimestamp": 1795517743,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.3.6",
+          "publishTimestamp": 1795411225,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.5",
+          "publishTimestamp": 1795335263,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.4",
+          "publishTimestamp": 1795189580,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.3.3",
+          "publishTimestamp": 1795016801,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.3.2",
+          "publishTimestamp": 1794739942,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
         {
           "version": "0.3.0",
           "publishTimestamp": 1794545786,
@@ -14064,6 +16731,39 @@
       },
       "versions": [
         {
+          "version": "0.3.32",
+          "publishTimestamp": 1795366833,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.31",
+          "publishTimestamp": 1795334302,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.30",
+          "publishTimestamp": 1795016677,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
           "version": "0.3.29",
           "publishTimestamp": 1793855191,
           "source": {
@@ -14274,6 +16974,50 @@
       },
       "versions": [
         {
+          "version": "0.3.29",
+          "publishTimestamp": 1795410986,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.28",
+          "publishTimestamp": 1795335322,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.27",
+          "publishTimestamp": 1795016968,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.3.26",
+          "publishTimestamp": 1794742765,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
           "version": "0.3.25",
           "publishTimestamp": 1793856648,
           "source": {
@@ -14386,6 +17130,39 @@
       },
       "versions": [
         {
+          "version": "1.0.5",
+          "publishTimestamp": 1795366476,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.0.4",
+          "publishTimestamp": 1795335024,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.0.3",
+          "publishTimestamp": 1795016427,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
           "version": "1.0.2",
           "publishTimestamp": 1794223181,
           "source": {
@@ -14429,16 +17206,44 @@
         "en": "One-command installer for the 53-checker PerryLink compliance suite: installs every checker and inserts all 53 Cordis rows in one bundle layer."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDI4MiA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkNIPC90ZXh0Pjwvc3ZnPg==",
+      "author": "PerryLink",
       "homepage": "https://github.com/PerryLink/dsh-check-pack",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-check-pack"
       },
       "metadata": {
-        "keywords": [],
-        "labels": [],
+        "keywords": [
+          "dsh-plugin",
+          "dsh-bundle"
+        ],
+        "labels": [
+          "opt-in"
+        ],
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.4",
+          "publishTimestamp": 1795363555,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.3",
+          "publishTimestamp": 1795353537,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.0",
           "publishTimestamp": 1793623186,
@@ -14481,6 +17286,39 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.9.2",
+          "publishTimestamp": 1795335467,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.9.1",
+          "publishTimestamp": 1795232481,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.9.0",
+          "publishTimestamp": 1795224815,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0"
+          }
+        },
         {
           "version": "0.8.2",
           "publishTimestamp": 1793806426,
@@ -14588,85 +17426,6 @@
       ]
     },
     {
-      "name": "dsh-scaffold",
-      "title": {
-        "en": "Scaffold"
-      },
-      "description": {
-        "en": "Shared zero-runtime-dependency toolkit for PerryLink DSH plugins: a pluggable Provider registry seam, fail-closed approval and adaptive session-event gates, mechanical verify scripts, shared sanitize/pricing/judge modules, and a new-plugin skeleton."
-      },
-      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDMwNiA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNDPC90ZXh0Pjwvc3ZnPg==",
-      "author": "PerryLink",
-      "homepage": "https://github.com/PerryLink/dsh-scaffold",
-      "repository": {
-        "url": "https://github.com/PerryLink/dsh-scaffold"
-      },
-      "metadata": {
-        "keywords": [
-          "dsh",
-          "dsh-plugin",
-          "deepseek-harness",
-          "deepseek",
-          "cordis",
-          "perrylink",
-          "provider",
-          "seam",
-          "approval",
-          "sanitize",
-          "pricing",
-          "judge"
-        ],
-        "labels": [],
-        "sortKeys": {}
-      },
-      "versions": [
-        {
-          "version": "0.2.3",
-          "publishTimestamp": 1793993270,
-          "source": {
-            "type": "npm",
-            "registry": "https://registry.npmjs.org/"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-0 <0.3.0"
-          }
-        },
-        {
-          "version": "0.2.2",
-          "publishTimestamp": 1793988116,
-          "source": {
-            "type": "npm",
-            "registry": "https://registry.npmjs.org/"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-0 <0.3.0"
-          }
-        },
-        {
-          "version": "0.2.1",
-          "publishTimestamp": 1793706211,
-          "source": {
-            "type": "npm",
-            "registry": "https://registry.npmjs.org/"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-0 <0.3.0"
-          }
-        },
-        {
-          "version": "0.2.0",
-          "publishTimestamp": 1793524696,
-          "source": {
-            "type": "npm",
-            "registry": "https://registry.npmjs.org/"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-0 <0.3.0"
-          }
-        }
-      ]
-    },
-    {
       "name": "dsh-security-pack",
       "title": {
         "en": "Security Pack"
@@ -14694,6 +17453,39 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "3.0.5",
+          "publishTimestamp": 1795667174,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "3.0.4",
+          "publishTimestamp": 1795517642,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "3.0.3",
+          "publishTimestamp": 1795353619,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0-0 || >=0.2.1-0 <0.3.0-0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "3.0.1",
           "publishTimestamp": 1793630594,
@@ -14724,7 +17516,7 @@
         "en": "Dida"
       },
       "description": {
-        "en": "TickTick / Dida365 (滴答清单) task bridge for DeepSeek Harness: a Session-header task panel, curated agent tools, a typed Remote service and a settings card over the official TickTick MCP endpoint."
+        "en": "TickTick (Dida365) task bridge for DeepSeek Harness: a Session-header task panel (list filter, quick add, complete, delete, due dates, drag reorder) over the official TickTick MCP endpoint, a Ticktick Remote service, curated agent tools, and a plugin sett"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDg2IDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+REk8L3RleHQ+PC9zdmc+",
       "author": "PerryLink",
@@ -14751,6 +17543,17 @@
       },
       "versions": [
         {
+          "version": "0.2.1",
+          "publishTimestamp": 1795353631,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.0",
           "publishTimestamp": 1793622760,
           "source": {
@@ -14764,6 +17567,62 @@
       ]
     },
     {
+      "name": "@perrylink/dsh-github",
+      "title": {
+        "en": "Github"
+      },
+      "description": {
+        "en": "Official-grade GitHub CI for DeepSeek Harness: composite action (review PRs / fix CI / report), polling PR review bot with idempotent inline comments, a status-check gate, and approval-gated PR/issue/repo/file tools"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDE5MiA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkdJPC90ZXh0Pjwvc3ZnPg==",
+      "author": "PerryLink",
+      "homepage": "https://github.com/PerryLink/dsh-github",
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-github"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "github",
+          "github-actions",
+          "pull-request",
+          "code-review",
+          "ci",
+          "issue-tracker"
+        ],
+        "labels": [
+          "mainline-default"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.7.37",
+          "publishTimestamp": 1795363876,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.7.36",
+          "publishTimestamp": 1795344692,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-plugin-guide",
       "title": {
         "en": "Plugin Guide"
@@ -14772,6 +17631,7 @@
         "en": "A practical guide to DSH plugin quality: ENTRY checks, FLOW checks, and BOOST guidance. Community guide; not official, not a certification, not a ranking."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDMxMCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBMPC90ZXh0Pjwvc3ZnPg==",
+      "author": "PerryLink",
       "homepage": "https://github.com/PerryLink/dsh-plugin-guide",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-plugin-guide"
@@ -14794,6 +17654,50 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.5.12",
+          "publishTimestamp": 1795410816,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.5.11",
+          "publishTimestamp": 1795334765,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.5.10",
+          "publishTimestamp": 1795016215,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-0 <0.3.0"
+          }
+        },
+        {
+          "version": "0.5.9",
+          "publishTimestamp": 1794663042,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-0 <0.3.0"
+          }
+        },
         {
           "version": "0.5.8",
           "publishTimestamp": 1794638411,
@@ -15004,6 +17908,28 @@
       },
       "versions": [
         {
+          "version": "0.1.6",
+          "publishTimestamp": 1795364095,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.1.5",
+          "publishTimestamp": 1795339404,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.1.4",
           "publishTimestamp": 1794277564,
           "source": {
@@ -15101,6 +18027,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.5",
+          "publishTimestamp": 1795364668,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.4",
+          "publishTimestamp": 1795339492,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.3",
           "publishTimestamp": 1794277630,
@@ -15201,6 +18149,28 @@
       },
       "versions": [
         {
+          "version": "0.1.6",
+          "publishTimestamp": 1795364283,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.1.5",
+          "publishTimestamp": 1795339465,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.1.4",
           "publishTimestamp": 1794277825,
           "source": {
@@ -15300,6 +18270,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.1.7",
+          "publishTimestamp": 1795364414,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.1.6",
+          "publishTimestamp": 1795339652,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.1.5",
           "publishTimestamp": 1794277912,
@@ -15411,6 +18403,28 @@
       },
       "versions": [
         {
+          "version": "0.1.8",
+          "publishTimestamp": 1795364745,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.1.7",
+          "publishTimestamp": 1795339603,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.1.6",
           "publishTimestamp": 1794238512,
           "source": {
@@ -15519,6 +18533,28 @@
       },
       "versions": [
         {
+          "version": "0.1.6",
+          "publishTimestamp": 1795364860,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.1.5",
+          "publishTimestamp": 1795339486,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.1.4",
           "publishTimestamp": 1794278546,
           "source": {
@@ -15618,6 +18654,28 @@
       },
       "versions": [
         {
+          "version": "0.1.5",
+          "publishTimestamp": 1795365147,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.1.4",
+          "publishTimestamp": 1795339652,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.1.3",
           "publishTimestamp": 1794278462,
           "source": {
@@ -15706,6 +18764,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.6",
+          "publishTimestamp": 1795365046,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.5",
+          "publishTimestamp": 1795339535,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.4",
           "publishTimestamp": 1794278698,
@@ -15828,6 +18908,28 @@
       },
       "versions": [
         {
+          "version": "0.2.7",
+          "publishTimestamp": 1795365019,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.6",
+          "publishTimestamp": 1795339618,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.2.5",
           "publishTimestamp": 1794283832,
           "source": {
@@ -15926,6 +19028,7 @@
         "en": "AP invoice/PO/GRN three-way match with tolerance policy and exception workpaper."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDMyNiA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkFQPC90ZXh0Pjwvc3ZnPg==",
+      "author": "PerryLink",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-ap-three-way.html",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-ap-three-way"
@@ -15947,6 +19050,39 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.3",
+          "publishTimestamp": 1795363856,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1795363701,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1795339476,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.0",
           "publishTimestamp": 1794571108,
@@ -16101,6 +19237,7 @@
         "en": "Bank statement ingest, CAMT.053/MT940 reconciliation and 3-sheet workpaper."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDEzNiA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJBPC90ZXh0Pjwvc3ZnPg==",
+      "author": "PerryLink",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-bankrec.html",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-bankrec"
@@ -16123,6 +19260,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1795363288,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1795339482,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.0",
           "publishTimestamp": 1794568723,
@@ -16310,6 +19469,7 @@
         "en": "DOCX structure inspection, byte-exact roundtrip and limited exact-run text replace."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDEwOCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkRPPC90ZXh0Pjwvc3ZnPg==",
+      "author": "PerryLink",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-docx-redline.html",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-docx-redline"
@@ -16332,6 +19492,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1795364270,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1795339514,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.0",
           "publishTimestamp": 1794569966,
@@ -16486,6 +19668,7 @@
         "en": "File-level Chinese e-invoice (OFD/XML) ingest, parse, dedup and local archive."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDIwIDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RUk8L3RleHQ+PC9zdmc+",
+      "author": "PerryLink",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-einvoice.html",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-einvoice"
@@ -16507,6 +19690,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.2",
+          "publishTimestamp": 1795364306,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.1",
+          "publishTimestamp": 1795339669,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.3.0",
           "publishTimestamp": 1794570439,
@@ -16661,6 +19866,7 @@
         "en": "Public/synthetic eval-pack lint and deterministic JSON grader; not a validated benchmark."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDEzNCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkVWPC90ZXh0Pjwvc3ZnPg==",
+      "author": "PerryLink",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-eval-pack.html",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-eval-pack"
@@ -16681,6 +19887,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1795364347,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1795339411,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.0",
           "publishTimestamp": 1794569958,
@@ -16846,6 +20074,7 @@
         "en": "Freight ratecard versioning, carrier bill audit, recovery summary and variance export."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDUgNjUlIDQyJSkiLz48dGV4dCB4PSIzMiIgeT0iNDEiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5GUjwvdGV4dD48L3N2Zz4=",
+      "author": "PerryLink",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-freight-audit.html",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-freight-audit"
@@ -16867,6 +20096,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1795364430,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1795339599,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.0",
           "publishTimestamp": 1794571532,
@@ -17021,6 +20272,7 @@
         "en": "Electricity activity ingest, location-based GHG calculation, row verification, workpaper and partial ESRS pack."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDIxOCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkdIPC90ZXh0Pjwvc3ZnPg==",
+      "author": "PerryLink",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-ghg.html",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-ghg"
@@ -17042,6 +20294,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1795364430,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1795339558,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.0",
           "publishTimestamp": 1794572056,
@@ -17207,6 +20481,7 @@
         "en": "HS Top-3 candidates, 12-element completeness, RVC check and tariff version gate."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDIyMSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkhTPC90ZXh0Pjwvc3ZnPg==",
+      "author": "PerryLink",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-hs-candidate.html",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-hs-candidate"
@@ -17228,6 +20503,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1795364603,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1795339551,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.0",
           "publishTimestamp": 1794571889,
@@ -17382,6 +20679,7 @@
         "en": "IFC element/quantity inventory and CSV takeoff."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDI1IDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+SUY8L3RleHQ+PC9zdmc+",
+      "author": "PerryLink",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-ifc-qto.html",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-ifc-qto"
@@ -17403,6 +20701,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1795364634,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1795339504,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.0",
           "publishTimestamp": 1794571577,
@@ -17568,6 +20888,7 @@
         "en": "Legal clause tree, 12-key playbook mapping and unresolved report."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDEyNyA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkxFPC90ZXh0Pjwvc3ZnPg==",
+      "author": "PerryLink",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-legal-clause.html",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-legal-clause"
@@ -17589,6 +20910,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.3",
+          "publishTimestamp": 1795364739,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1795339546,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.1",
           "publishTimestamp": 1794544956,
@@ -17754,6 +21097,7 @@
         "en": "Legal request intake from EML, thread dedupe and ledger export."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDI3NiA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkxFPC90ZXh0Pjwvc3ZnPg==",
+      "author": "PerryLink",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-legal-intake.html",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-legal-intake"
@@ -17775,6 +21119,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1795364726,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1795339518,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.0",
           "publishTimestamp": 1794571525,
@@ -17929,6 +21295,7 @@
         "en": "PIM catalog lint: required fields, duplicate SKU, GTIN check digit and price."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDEwNCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBJPC90ZXh0Pjwvc3ZnPg==",
+      "author": "PerryLink",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-pim-lint.html",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-pim-lint"
@@ -17950,6 +21317,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1795364953,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1795339482,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.0",
           "publishTimestamp": 1794572621,
@@ -18115,6 +21504,7 @@
         "en": "Read-only install doctor: capability snapshot, tarball assert and install diagnosis."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDE1MiA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBPPC90ZXh0Pjwvc3ZnPg==",
+      "author": "PerryLink",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-policy-ledger.html",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-policy-ledger"
@@ -18137,6 +21527,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.2",
+          "publishTimestamp": 1795364902,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.3.1",
+          "publishTimestamp": 1795339463,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.3.0",
           "publishTimestamp": 1794572601,
@@ -18313,6 +21725,7 @@
         "en": "QMS NCR ingest, batch alias resolution, impact evaluation, CAPA and 8D state."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDMyOSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlFNPC90ZXh0Pjwvc3ZnPg==",
+      "author": "PerryLink",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-qms-capa.html",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-qms-capa"
@@ -18335,6 +21748,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1795364956,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1795339552,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.0",
           "publishTimestamp": 1794572587,
@@ -18489,6 +21924,7 @@
         "en": "Travel order/invoice/card ingest, dedupe, three-way match, read-only policy check and ledger export."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDI2NCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRSPC90ZXh0Pjwvc3ZnPg==",
+      "author": "PerryLink",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-travel-recon.html",
       "repository": {
         "url": "https://github.com/PerryLink/dsh-travel-recon"
@@ -18510,6 +21946,28 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1795365012,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1795339511,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.0",
           "publishTimestamp": 1794573848,

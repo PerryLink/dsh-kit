@@ -1,10 +1,6 @@
 {
   "dropped": [
     {
-      "name": "@perrylink/dsh-github",
-      "reason": "all-deprecated"
-    },
-    {
       "name": "@perrylink/dsh-plugin-doctor",
       "reason": "all-deprecated"
     },

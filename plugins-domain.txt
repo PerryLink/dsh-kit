@@ -1,13 +1,13 @@
 # Domain roster — opt-in, NOT part of the default install
 #
-# The mainline roster lives in plugins.txt (96 specs). These 24 domain packages
+# The mainline roster lives in plugins.txt (95 specs). These 25 domain packages
 # are published, catalog-listed and not retired, but they are deliberately
 # opt-in: install-all.sh/ps1 only read plugins.txt, so a default install stays
-# at 96. Add them explicitly by spec (`dsh plugin add <name>`); the installers
-# intentionally have no --domain flag yet.
+# at 41 specs (95 roster minus 54 opt-in). Add them explicitly by spec
+# (`dsh plugin add <name>`); the installers intentionally have no --domain flag yet.
 #
 # Source: 00-live/study-2026-11-02/ROSTER-RECONCILE.md §B (2026-11-03).
-# Status comes from the same table: 17 active, 7 frozen.
+# Status comes from the same table: 18 active, 7 frozen.
 # Regenerate the counts with scripts/check-parity.mjs (it only reads plugins.txt,
 # so this file must not change the mainline numbers).
 
@@ -34,4 +34,5 @@ dsh-qms-capa  # FROZEN — see the repo README
 dsh-safety-ledger-check
 dsh-table-ingest
 dsh-tender-requirements
+dsh-research-suite-plugin  # research suite bundle (13 members)
 dsh-travel-recon
