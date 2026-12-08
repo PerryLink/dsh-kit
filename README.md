@@ -70,7 +70,7 @@ dsh plugin --profile web add dsh-permission-rules    # allow/deny/ask rules
 dsh plugin --profile web add dsh-output-styles       # outputStyles equivalent
 ```
 
-## What's inside (curated highlights — the installers cover 42 npm specs by default, plus 54 opt-in (96 total); the all-in-one 53-checker pack is opt-in)
+## What's inside (curated highlights — the installers cover 41 npm specs by default, plus 54 opt-in (95 total); the all-in-one 53-checker pack is opt-in)
 
 Two of the highlights below are **retired** and one is **frozen**. They all stay listed, and stay
 installable, because people already run them: 🧊 **FROZEN** means no new features and only a real breakage gets fixed, 🚫 **RETIRED**

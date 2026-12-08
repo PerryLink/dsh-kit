@@ -1,9 +1,9 @@
 # Domain roster — opt-in, NOT part of the default install
 #
-# The mainline roster lives in plugins.txt (96 specs). These 25 domain packages
+# The mainline roster lives in plugins.txt (95 specs). These 25 domain packages
 # are published, catalog-listed and not retired, but they are deliberately
 # opt-in: install-all.sh/ps1 only read plugins.txt, so a default install stays
-# at 42 specs (96 roster minus 54 opt-in). Add them explicitly by spec
+# at 41 specs (95 roster minus 54 opt-in). Add them explicitly by spec
 # (`dsh plugin add <name>`); the installers intentionally have no --domain flag yet.
 #
 # Source: 00-live/study-2026-11-02/ROSTER-RECONCILE.md §B (2026-11-03).
