@@ -72,10 +72,11 @@ dsh-warranty-calc  # opt-in
 # actively developed work.
 #
 # ── 🚫 Retired (6): must NEVER be listed below ─────────────────────────────
-# npm-deprecated, no further fixes or releases. The gate in
+# Retired: no new features, fixes or releases. The gate in
 # scripts/check-parity.mjs holds the same set in its RETIRED object and fails on
 # any of these appearing below, so a retired package cannot come back through
-# this file. The names stay on the registry for anyone already on them:
+# this file. The names stay on npm for existing installs (016 was never
+# published):
 #   dsh-background-agents    the host ships native continuable subagents
 #   dsh-session-pin          the host ships session pinning natively
 #   dsh-team-rooms           the host ships the Agent Teams subsystem

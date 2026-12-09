@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-kit-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-kit-hero-zh-light.webp" width="100%" alt="dsh-kit：家族的一条命令安装器 —— plugins.txt 记录 96 个 spec（88 active + 8 frozen），名册共 99 个仓库、6 个退役包被排除；两种安装器读同一份名单，node scripts/check-parity.mjs 把 README 的 88/8/96/99 与 9 张兄弟家族表钉在名单上">
+  <img src="docs/assets/dsh-kit-hero-zh-light.webp" width="100%" alt="dsh-kit：家族的一条命令安装器 —— plugins.txt 记录 95 个 spec（87 active + 8 frozen），名册共 98 个仓库、6 个退役包被排除；两种安装器读同一份名单，node scripts/check-parity.mjs 把 README 的 87/8/95/98 与 9 张兄弟家族表钉在名单上">
 </picture>
 
 # dsh-kit
@@ -15,7 +15,6 @@
 [![dshfind](https://dshfind.com/api/badge/PerryLink/dsh-kit?metric=downloads)](https://dshfind.com/plugins/PerryLink/dsh-kit?ref=badge)
 
 [![CI](https://img.shields.io/github/actions/workflow/status/PerryLink/dsh-kit/ci.yml?branch=main)](https://github.com/PerryLink/dsh-kit/actions)
-[![npm](https://img.shields.io/npm/v/dsh-kit)](https://www.npmjs.com/package/dsh-kit)
 
 **为积极维护的 PerryLink DeepSeek Harness 插件准备的一条命令安装包，同时把冻结插件保留为可安装。**
 
@@ -23,7 +22,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-kit-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-kit-flow-v5-light.svg" width="100%" alt="dsh-kit 结构图：family.txt（117 个安装 spec）与 data/repos.json（99 个 PerryLink 仓库）汇成 plugins.txt；install-all.sh 与 install-all.ps1 读取名册并调用 dsh plugin add；node scripts/check-parity.mjs 门禁 9 张兄弟家族表、README 的 88/8/96/99 与两种安装器，npm run build:market 写出 DSH plugin-market format 1 的 market/index.json">
+  <img src="docs/assets/dsh-kit-flow-v5-light.svg" width="100%" alt="dsh-kit 结构图：family.txt（117 个安装 spec）与 data/repos.json（98 个 PerryLink 仓库）汇成 plugins.txt；install-all.sh 与 install-all.ps1 读取名册并调用 dsh plugin add；node scripts/check-parity.mjs 门禁 9 张兄弟家族表、README 的 87/8/95/98 与两种安装器，npm run build:market 写出 DSH plugin-market format 1 的 market/index.json">
 </picture>
 
 *结构：family.txt + data/repos.json → plugins.txt → install-all → dsh plugin add → 门禁。图中的标注都是真实文件名、脚本名与命令，因此一张图能服务全部五种语言。*
@@ -31,7 +30,7 @@
 
 ## 按任务安装
 
-不必装 39 个起步包；按任务选一个精选包（每包 3-8 个成员）：
+不必装 41 个起步包；按任务选一个精选包（每包 3-8 个成员）：
 
 | 包 | 成员数 | 安装 |
 |---|---:|---|
@@ -48,9 +47,9 @@
 
 ## 快速开始
 
-![dsh-kit 真实终端运行 node scripts/check-parity.mjs --json：install 96、active 88、frozen 8、roster 99、familyRows 99，default 作用域 35/46/8/3、full 作用域 88/99/8/3（active/roster/frozen/retired）](docs/assets/dsh-kit-demo.gif)
+![dsh-kit：node scripts/check-parity.mjs --json 的历史录像（2026-11-21）——画面中的计数已过期，当前数字以门禁从 plugins.txt 打印的结果为准](docs/assets/dsh-kit-demo.gif)
 
-*动图：node scripts/check-parity.mjs --json 于 2026-11-21 的复跑——门禁从 plugins.txt 派生出的名册计数（真实 stdout；人读摘要行印在这段 JSON 之前）。*
+*动图：node scripts/check-parity.mjs --json 于 2026-11-21 的历史录像。名册此后已变化；当前数字以门禁从 plugins.txt 打印的结果为准（真实 stdout；人读摘要行印在 JSON 之前）。*
 
 选一个 profile（例如 `web`），然后安装全部：
 
@@ -70,9 +69,9 @@ dsh plugin --profile web add dsh-permission-rules    # allow/deny/ask rules
 dsh plugin --profile web add dsh-output-styles       # outputStyles equivalent
 ```
 
-## 内容一览（精选亮点——安装器覆盖 43 个 npm spec，外加 53 个可选（共 96 个））
+## 内容一览（精选亮点——安装器覆盖 41 个 npm spec，外加 54 个可选（共 95 个））
 
-下面亮点中有两个是**退役**、一个是**冻结**。它们仍被列出、仍可安装，因为已经有人在用：🧊 **FROZEN** 意味着不再新增功能、只修真正的故障，🚫 **RETIRED** 意味着宿主现在已原生实现该功能、包已在 npm 上弃用——退役包**不在** `plugins.txt` 中，因此全新安装永远不会把它们拉进来。
+下面亮点中有两个是**退役**、一个是**冻结**。它们仍被列出、仍可安装，因为已经有人在用：🧊 **FROZEN** 意味着不再新增功能、只修真正的故障，🚫 **RETIRED** 意味着宿主现在已原生实现该功能、包已退役（不再发布新版本）——退役包**不在** `plugins.txt` 中，因此全新安装永远不会把它们拉进来。
 
 ### Claude Code 对齐三件套
 
@@ -112,7 +111,7 @@ dsh plugin --profile web add dsh-output-styles       # outputStyles equivalent
 ## 说明
 
 - 被安装的集合是 [`plugins.txt`](plugins.txt)——每行一个 npm spec，也是名册唯一被写下的地方。两个安装器都读它，`node scripts/check-parity.mjs` 把它们与页面上每一个计数都锁到它。
-- **退役包不在 `plugins.txt` 中**，因此全新安装永远不会拉入它们；若有人把它们加回去，门禁会失败。五个退役名称及其原因列在该文件自身的头部注释里。
+- **退役包不在 `plugins.txt` 中**，因此全新安装永远不会拉入它们；若有人把它们加回去，门禁会失败。六个退役名称及其原因列在该文件自身的头部注释里。
 - **冻结包在 `plugins.txt` 中**且会被安装；其行尾的 `# 🧊 FROZEN` 注释用于标记，两个安装器在调用 `dsh plugin add` 前都会剥掉该注释。
 - 安装脚本是**幂等**的——可以安全地重复运行。
 - `dsh-security-pack` 从 npm 安装。

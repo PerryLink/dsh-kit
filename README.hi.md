@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-kit-hero-en-dark.webp">
-  <img src="docs/assets/dsh-kit-hero-en-light.webp" width="100%" alt="dsh-kit: परिवार के लिए एक-कमांड इंस्टॉलर — plugins.txt में 96 specs (88 active + 8 frozen), roster में 99 रिपॉज़िटरी और 6 retired बाहर; दोनों इंस्टॉलर एक ही सूची पढ़ते हैं और node scripts/check-parity.mjs README के 88/8/96/99 तथा 9 सहोदर परिवार तालिकाओं को उसी सूची से बाँधता है">
+  <img src="docs/assets/dsh-kit-hero-en-light.webp" width="100%" alt="dsh-kit: परिवार के लिए एक-कमांड इंस्टॉलर — plugins.txt में 95 specs (87 active + 8 frozen), roster में 98 रिपॉज़िटरी और 6 retired बाहर; दोनों इंस्टॉलर एक ही सूची पढ़ते हैं और node scripts/check-parity.mjs README के 87/8/95/98 तथा 9 सहोदर परिवार तालिकाओं को उसी सूची से बाँधता है">
 </picture>
 
 # dsh-kit
@@ -15,7 +15,6 @@
 [![dshfind](https://dshfind.com/api/badge/PerryLink/dsh-kit?metric=downloads)](https://dshfind.com/plugins/PerryLink/dsh-kit?ref=badge)
 
 [![CI](https://img.shields.io/github/actions/workflow/status/PerryLink/dsh-kit/ci.yml?branch=main)](https://github.com/PerryLink/dsh-kit/actions)
-[![npm](https://img.shields.io/npm/v/dsh-kit)](https://www.npmjs.com/package/dsh-kit)
 
 **सक्रिय रूप से अनुरक्षित PerryLink DeepSeek Harness प्लगइन के लिए एक-कमांड स्टार्टर पैक, साथ में frozen प्लगइन जो इंस्टॉल योग्य बने रहते हैं।**
 
@@ -23,7 +22,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-kit-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-kit-flow-v5-light.svg" width="100%" alt="dsh-kit का संरचना चित्र: family.txt (117 इंस्टॉल specs) और data/repos.json (99 PerryLink रिपॉज़िटरी) से plugins.txt बनता है; install-all.sh और install-all.ps1 वही roster पढ़कर dsh plugin add चलाते हैं; node scripts/check-parity.mjs 9 सहोदर परिवार तालिकाओं, README के 88/8/96/99 और दोनों इंस्टॉलरों को जाँचता है, जबकि npm run build:market market/index.json को DSH plugin-market format 1 में लिखता है">
+  <img src="docs/assets/dsh-kit-flow-v5-light.svg" width="100%" alt="dsh-kit का संरचना चित्र: family.txt (117 इंस्टॉल specs) और data/repos.json (98 PerryLink रिपॉज़िटरी) से plugins.txt बनता है; install-all.sh और install-all.ps1 वही roster पढ़कर dsh plugin add चलाते हैं; node scripts/check-parity.mjs 9 सहोदर परिवार तालिकाओं, README के 87/8/95/98 और दोनों इंस्टॉलरों को जाँचता है, जबकि npm run build:market market/index.json को DSH plugin-market format 1 में लिखता है">
 </picture>
 
 *संरचना: family.txt + data/repos.json → plugins.txt → install-all → dsh plugin add → गेट। चित्र के लेबल असली फ़ाइल नाम, स्क्रिप्ट नाम और कमांड हैं, इसलिए एक ही चित्र पाँचों भाषाओं के लिए है।*
@@ -31,9 +30,9 @@
 
 ## त्वरित शुरुआत
 
-![dsh-kit: node scripts/check-parity.mjs --json का असली टर्मिनल रन — install 96, active 88, frozen 8, roster 99, familyRows 99, default स्कोप 35/46/8/3 और full स्कोप 88/99/8/3 (active/roster/frozen/retired)](docs/assets/dsh-kit-demo.gif)
+![dsh-kit: node scripts/check-parity.mjs --json की ऐतिहासिक रिकॉर्डिंग (2026-11-21) — इसमें दिख रही गिनतियाँ अब पुरानी हैं; मौजूदा गिनतियाँ वही हैं जो गेट plugins.txt से छापता है](docs/assets/dsh-kit-demo.gif)
 
-*एनिमेशन: 2026-11-21 को node scripts/check-parity.mjs --json का दोबारा रन — वे roster गिनतियाँ जो गेट plugins.txt से निकालता है (असली stdout; मनुष्य के लिए सारांश पंक्तियाँ इस JSON से पहले छपती हैं)।*
+*एनिमेशन: 2026-11-21 को node scripts/check-parity.mjs --json की ऐतिहासिक रिकॉर्डिंग। roster तब से बदल चुका है; मौजूदा गिनतियाँ वही हैं जो गेट plugins.txt से छापता है (असली stdout; मनुष्य के लिए सारांश पंक्तियाँ JSON से पहले छपती हैं)।*
 
 कोई profile चुनें (जैसे `web`) और सब कुछ इंस्टॉल करें:
 
@@ -53,11 +52,11 @@ dsh plugin --profile web add dsh-permission-rules    # allow/deny/ask rules
 dsh plugin --profile web add dsh-output-styles       # outputStyles equivalent
 ```
 
-## अंदर क्या है (चुने हुए मुख्य आकर्षण — इंस्टॉलर 43 npm specs और 53 वैकल्पिक, कुल 96 कवर करते हैं)
+## अंदर क्या है (चुने हुए मुख्य आकर्षण — इंस्टॉलर 41 npm specs और 54 वैकल्पिक, कुल 95 कवर करते हैं)
 
 नीचे दिए दो आकर्षण **retired** हैं और एक **frozen** है। सब सूचीबद्ध और इंस्टॉल योग्य बने रहते हैं, क्योंकि लोग
 उन्हें पहले से चला रहे हैं: 🧊 **FROZEN** का मतलब है कोई नया फ़ीचर नहीं और सिर्फ़ असली टूट-फूट ठीक होगी; 🚫 **RETIRED** का
-मतलब है host अब यह काम नेटिव करता है और पैकेज npm पर deprecated है — retired पैकेज `plugins.txt` में **नहीं** हैं,
+मतलब है host अब यह काम नेटिव करता है और पैकेज retired है (कोई नया रिलीज़ नहीं) — retired पैकेज `plugins.txt` में **नहीं** हैं,
 इसलिए नई इंस्टॉल उन्हें कभी नहीं खींचती।
 
 ### Claude Code समकक्ष तिकड़ी

@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-kit-hero-en-dark.webp">
-  <img src="docs/assets/dsh-kit-hero-en-light.webp" width="100%" alt="dsh-kit: instalador de un solo comando para la familia — plugins.txt contiene 96 specs (88 active + 8 frozen), el roster son 99 repositorios con 6 retirados excluidos, ambos instaladores leen la misma lista y node scripts/check-parity.mjs ancla a ella los números del README 88/8/96/99 y las 9 tablas hermanas de la familia">
+  <img src="docs/assets/dsh-kit-hero-en-light.webp" width="100%" alt="dsh-kit: instalador de un solo comando para la familia — plugins.txt contiene 95 specs (87 active + 8 frozen), el roster son 98 repositorios con 6 retirados excluidos, ambos instaladores leen la misma lista y node scripts/check-parity.mjs ancla a ella los números del README 87/8/95/98 y las 9 tablas hermanas de la familia">
 </picture>
 
 # dsh-kit
@@ -15,7 +15,6 @@
 [![dshfind](https://dshfind.com/api/badge/PerryLink/dsh-kit?metric=downloads)](https://dshfind.com/plugins/PerryLink/dsh-kit?ref=badge)
 
 [![CI](https://img.shields.io/github/actions/workflow/status/PerryLink/dsh-kit/ci.yml?branch=main)](https://github.com/PerryLink/dsh-kit/actions)
-[![npm](https://img.shields.io/npm/v/dsh-kit)](https://www.npmjs.com/package/dsh-kit)
 
 **Pack de inicio de un solo comando para los plugins de PerryLink DeepSeek Harness que se mantienen activos, más los congelados que siguen siendo instalables.**
 
@@ -23,7 +22,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-kit-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-kit-flow-v5-light.svg" width="100%" alt="Diagrama de estructura de dsh-kit: family.txt (117 specs de instalación) y data/repos.json (99 repositorios de PerryLink) alimentan plugins.txt; install-all.sh e install-all.ps1 leen ese roster y llaman a dsh plugin add; node scripts/check-parity.mjs comprueba 9 tablas hermanas de la familia, los números del README 88/8/96/99 y ambos instaladores, mientras npm run build:market escribe market/index.json en el formato 1 de DSH plugin-market">
+  <img src="docs/assets/dsh-kit-flow-v5-light.svg" width="100%" alt="Diagrama de estructura de dsh-kit: family.txt (117 specs de instalación) y data/repos.json (98 repositorios de PerryLink) alimentan plugins.txt; install-all.sh e install-all.ps1 leen ese roster y llaman a dsh plugin add; node scripts/check-parity.mjs comprueba 9 tablas hermanas de la familia, los números del README 87/8/95/98 y ambos instaladores, mientras npm run build:market escribe market/index.json en el formato 1 de DSH plugin-market">
 </picture>
 
 *Estructura: family.txt + data/repos.json → plugins.txt → install-all → dsh plugin add → compuerta. Las etiquetas del diagrama son nombres reales de archivo, de script y de comando, por eso una sola imagen sirve para los cinco idiomas.*
@@ -31,9 +30,9 @@
 
 ## Inicio rápido
 
-![dsh-kit: ejecución real en terminal de node scripts/check-parity.mjs --json — install 96, active 88, frozen 8, roster 99, familyRows 99, ámbito default 35/46/8/3 y ámbito full 88/99/8/3 (active/roster/frozen/retired)](docs/assets/dsh-kit-demo.gif)
+![dsh-kit: grabación histórica (2026-11-21) de node scripts/check-parity.mjs --json — las cifras que muestra ya están desactualizadas; las actuales son las que imprime la compuerta desde plugins.txt](docs/assets/dsh-kit-demo.gif)
 
-*Animación: node scripts/check-parity.mjs --json re-ejecutado el 2026-11-21 — los recuentos del roster que la compuerta deriva de plugins.txt (stdout real; las líneas de resumen para humanos se imprimen antes de este JSON).*
+*Animación: grabación histórica de node scripts/check-parity.mjs --json del 2026-11-21. El roster ha cambiado desde entonces; los recuentos actuales son los que imprime la compuerta desde plugins.txt (stdout real; las líneas de resumen para humanos se imprimen antes del JSON).*
 
 Elige un perfil (por ejemplo `web`) e instala todo:
 
@@ -53,11 +52,11 @@ dsh plugin --profile web add dsh-permission-rules    # allow/deny/ask rules
 dsh plugin --profile web add dsh-output-styles       # outputStyles equivalent
 ```
 
-## Qué incluye (destacados seleccionados — los instaladores cubren 43 specs de npm, más 53 opcionales (96 en total))
+## Qué incluye (destacados seleccionados — los instaladores cubren 41 specs de npm, más 54 opcionales (95 en total))
 
 Dos de los destacados siguientes están **retirados** y uno está **congelado**. Todos siguen listados y siguen siendo
 instalables porque ya hay gente que los usa: 🧊 **FROZEN** significa que no hay nuevas funciones y solo se corrige una rotura real; 🚫 **RETIRED**
-significa que el host ya hace esto de forma nativa y el paquete está marcado como obsoleto en npm — los paquetes retirados **no** están en
+significa que el host ya hace esto de forma nativa y el paquete está retirado (sin nuevas versiones) — los paquetes retirados **no** están en
 `plugins.txt`, así que una instalación nueva nunca se los trae.
 
 ### El trío de paridad con Claude Code
@@ -98,7 +97,7 @@ significa que el host ya hace esto de forma nativa y el paquete está marcado co
 ## Notas
 
 - El conjunto instalado es [`plugins.txt`](plugins.txt) — un spec de npm por línea y el único lugar donde queda escrito el roster. Ambos instaladores lo leen, y `node scripts/check-parity.mjs` los obliga a ellos y a cada recuento de esta página a cuadrar con él.
-- **Los paquetes retirados no están en `plugins.txt`**, así que una instalación nueva nunca los trae, y la compuerta falla si alguien vuelve a añadir uno. Los cinco nombres retirados, y el motivo, están en el comentario de cabecera del propio archivo.
+- **Los paquetes retirados no están en `plugins.txt`**, así que una instalación nueva nunca los trae, y la compuerta falla si alguien vuelve a añadir uno. Los seis nombres retirados, y el motivo, están en el comentario de cabecera del propio archivo.
 - **Los paquetes congelados sí están en `plugins.txt`** y se instalan; un comentario final `# 🧊 FROZEN` en su línea los marca, y ambos instaladores quitan ese comentario antes de llamar a `dsh plugin add`.
 - Los scripts de instalación son **idempotentes**: se pueden volver a ejecutar sin riesgo.
 - `dsh-security-pack` se instala desde npm.
