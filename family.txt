@@ -2,6 +2,13 @@
 # Generated from dsh-plugins/family.json installScope; do not hand-edit specs.
 # 39 mainline default + 53 mainline opt-in + 10 catalog-only + 15 domain plugins.
 # Excluded: 2 domain suites (their members are listed), 3 retired, 3 infrastructure.
+#
+# 2026-12-09: five npm-deprecated names replaced by their current packages —
+# dsh-plugin-doctor -> dsh-clinic, dsh-plugin-kit -> dsh-scaffold,
+# dsh-plugin-upgrade -> dsh-codemod, dsh-skill-pack-security-provider ->
+# dsh-security-pack, dsh-ticktick -> dsh-dida. The old names stay on npm for
+# existing installs; installing them again here would double-install the new
+# packages. (dsh-scaffold is not in plugins.txt: the kit roster never listed it.)
 
 # ── mainline-default (39) ──
 dsh-auto-review
@@ -30,18 +37,18 @@ dsh-memento
 dsh-observe
 dsh-output-styles
 dsh-permission-rules
-@perrylink/dsh-plugin-doctor
+dsh-clinic
 dsh-plugin-guide
-@perrylink/dsh-plugin-kit
-dsh-plugin-upgrade
+dsh-scaffold
+dsh-codemod
 dsh-reach
 dsh-research-report
 dsh-score
 dsh-session-sync
-@perrylink/dsh-skill-pack-security-provider
+dsh-security-pack
 dsh-talk
 dsh-test-drive
-@perrylink/dsh-ticktick
+dsh-dida
 dsh-param-repair
 
 # ── mainline-opt-in (53) ──
