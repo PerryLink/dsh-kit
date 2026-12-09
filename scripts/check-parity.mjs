@@ -9,10 +9,10 @@
 // lists and asserted `=== 37`. When a commit removed one plugin from both lists
 // and left the constant alone, the gate went red on main and the README kept
 // saying 40 for a week. Deriving is the fix: this script reads the roster, then
-// holds both installers and every count in README.md to it.
+// holds both installers and the counts stated in the five READMEs to it.
 //
 // It also guards the two failures this file was extended for (2026-10-07):
-//   * a retired, npm-deprecated package coming back into a fresh install, and
+//   * a retired package coming back into a fresh install, and
 //   * a family-table row losing its Status cell, which makes GitHub drop the
 //     retirement annotation from the rendered table without any visible error.
 //
@@ -32,7 +32,7 @@ const RESOURCES = ['dsh-catalog', 'dsh-plugin-certification', 'dsh-plugin-portal
 const SPEC = /^(?:@[a-z0-9-]+\/)?[a-z0-9][a-z0-9._-]*$/
 
 /**
- * 🚫 Retired: npm-deprecated, no further fixes or releases.
+ * 🚫 Retired: no new features, fixes or releases.
  * `roster` are the ones the family roster counts; `corridor` are the three
  * version-locked corridor legs, which were never roster members. None of them
  * may appear in plugins.txt, and all of them stay on npm for existing installs.
@@ -132,9 +132,36 @@ for (const file of ['install-all.sh', 'install-all.ps1']) {
 }
 
 // --- README numbers -------------------------------------------------------
-// The 2026-10-19 roster intentionally ships no family counts in prose; only the
-// roster rows themselves are authoritative. Keep the derived counts available
-// for --write and diagnostics, but do not require a number in README.md.
+// The five language READMEs repeat the counts the first screen renders, and
+// they had drifted to 96/88/99 while plugins.txt held 95/87/98. Derive the
+// expected values here and require every README to state them: the install line
+// ("95 specs (87 active + 8 frozen)"), the pins tuple ("README 87/8/95/98",
+// active/frozen/install/roster) and the default/opt-in breakdown
+// ("41 ... 54 ... 95"). A README that keeps an old number after plugins.txt
+// moves is exactly the drift this file exists to catch.
+const README_FILES = ['README.md', 'README.zh.md', 'README.es.md', 'README.pt.md', 'README.hi.md']
+const claimPatterns = [
+  {
+    name: `the install line "${installCount} specs (${activeCount} active + ${frozenCount} frozen)"`,
+    // zh renders it as "95 个 spec（87 active + 8 frozen）", so accept both spellings
+    // and both parenthesis widths.
+    re: new RegExp(`\\b${installCount}\\s*(?:specs|个 spec)\\s*[（(]${activeCount} active \\+ ${frozenCount} frozen[）)]`),
+  },
+  {
+    name: `the pins tuple "README ${activeCount}/${frozenCount}/${installCount}/${rosterCount}"`,
+    re: new RegExp(`README[^\\n]*?\\b${activeCount}/${frozenCount}/${installCount}/${rosterCount}\\b`),
+  },
+  {
+    name: `the default breakdown "${defaultInstallCount} / ${optInCount} / ${installCount}"`,
+    re: new RegExp(`\\b${defaultInstallCount}\\b[^\\n]{0,40}\\b${optInCount}\\b[^\\n]{0,40}\\b${installCount}\\b`),
+  },
+]
+for (const file of README_FILES) {
+  const text = read(file)
+  for (const claim of claimPatterns) {
+    if (!claim.re.test(text)) failures.push(`${file} does not state ${claim.name} derived from plugins.txt`)
+  }
+}
 
 let readme = read('README.md')
 
@@ -543,7 +570,9 @@ for (const note of skips) console.log(`check-parity: SKIP ${note}`)
 console.log(
   `check-parity: ok — plugins.txt has ${installCount} specs ` +
     `(${activeCount} active + ${frozenCount} frozen, roster ${rosterCount}, ${RETIRED_SPECS.length} retired excluded), ` +
-    `both installers read it and strip the status comment, README.md states ${activeCount}/${frozenCount}/${installCount}/${rosterCount} in 5 places, ` +
+    `both installers read it and strip the status comment, the five READMEs state ` +
+    `${installCount} specs (${activeCount} active + ${frozenCount} frozen, roster ${rosterCount}) and ` +
+    `${defaultInstallCount} by default + ${optInCount} opt-in, ` +
     `and the family table carries ${tableRows.length} PerryLink repositories, every row ${headerCells} cells wide with the right status`,
 )
 if (process.argv.includes('--json')) {

@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-kit-hero-en-dark.webp">
-  <img src="docs/assets/dsh-kit-hero-en-light.webp" width="100%" alt="dsh-kit: one-command installer for the family — plugins.txt holds 96 specs (88 active + 8 frozen), the roster is 99 repos with 6 retired excluded, both installers read the same list, and node scripts/check-parity.mjs pins README 88/8/96/99 and 9 sibling family tables to it">
+  <img src="docs/assets/dsh-kit-hero-en-light.webp" width="100%" alt="dsh-kit: one-command installer for the family — plugins.txt holds 95 specs (87 active + 8 frozen), the roster is 98 repos with 6 retired excluded, both installers read the same list, and node scripts/check-parity.mjs pins README 87/8/95/98 and 9 sibling family tables to it">
 </picture>
 
 # dsh-kit
@@ -15,7 +15,6 @@
 [![dshfind](https://dshfind.com/api/badge/PerryLink/dsh-kit?metric=downloads)](https://dshfind.com/plugins/PerryLink/dsh-kit?ref=badge)
 
 [![CI](https://img.shields.io/github/actions/workflow/status/PerryLink/dsh-kit/ci.yml?branch=main)](https://github.com/PerryLink/dsh-kit/actions)
-[![npm](https://img.shields.io/npm/v/dsh-kit)](https://www.npmjs.com/package/dsh-kit)
 
 **One-command starter pack for the actively maintained PerryLink DeepSeek Harness plugins, plus frozen ones kept installable.**
 
@@ -23,7 +22,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-kit-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-kit-flow-v5-light.svg" width="100%" alt="Structure diagram for dsh-kit: family.txt (117 install specs) and data/repos.json (99 PerryLink repos) feed plugins.txt; install-all.sh and install-all.ps1 read that roster and call dsh plugin add; node scripts/check-parity.mjs gates 9 sibling family tables, the README numbers 88/8/96/99 and both installers, while npm run build:market writes market/index.json in DSH plugin-market format 1">
+  <img src="docs/assets/dsh-kit-flow-v5-light.svg" width="100%" alt="Structure diagram for dsh-kit: family.txt (117 install specs) and data/repos.json (98 PerryLink repos) feed plugins.txt; install-all.sh and install-all.ps1 read that roster and call dsh plugin add; node scripts/check-parity.mjs gates 9 sibling family tables, the README numbers 87/8/95/98 and both installers, while npm run build:market writes market/index.json in DSH plugin-market format 1">
 </picture>
 
 *Structure: family.txt + data/repos.json → plugins.txt → install-all → dsh plugin add → gate. Labels inside the diagram are real file names, script names and commands, so one picture serves all five languages.*
@@ -31,7 +30,7 @@
 
 ## Install by task
 
-Pick one pack instead of the 39-package starter (3-8 members each):
+Pick one pack instead of the 41-package starter (3-8 members each):
 
 | Pack | Members | Install |
 |---|---:|---|
@@ -48,9 +47,9 @@ Use `./install-all.sh --list-packs` to list ids. The default and `--include-chec
 
 ## Quick start
 
-![dsh-kit: a real terminal run of node scripts/check-parity.mjs --json — install 96, active 88, frozen 8, roster 99, familyRows 99, default scope 35/46/8/3 and full scope 88/99/8/3 (active/roster/frozen/retired)](docs/assets/dsh-kit-demo.gif)
+![dsh-kit: a historical terminal recording (2026-11-21) of node scripts/check-parity.mjs --json — the counts it shows have moved on; the current numbers are the ones the gate prints from plugins.txt](docs/assets/dsh-kit-demo.gif)
 
-*Animated: node scripts/check-parity.mjs --json re-run on 2026-11-21 — the roster counts the gate derives from plugins.txt (real stdout; the human summary lines are printed before this JSON).*
+*Animated: a historical recording of node scripts/check-parity.mjs --json from 2026-11-21. The roster has changed since; the current counts are whatever the gate prints from plugins.txt (real stdout; the human summary lines are printed before the JSON).*
 
 Pick a profile (e.g. `web`), then install everything:
 
@@ -74,7 +73,7 @@ dsh plugin --profile web add dsh-output-styles       # outputStyles equivalent
 
 Two of the highlights below are **retired** and one is **frozen**. They all stay listed, and stay
 installable, because people already run them: 🧊 **FROZEN** means no new features and only a real breakage gets fixed, 🚫 **RETIRED**
-means the host now does this natively and the package is npm-deprecated — retired packages are **not** in
+means the host now does this natively and the package is retired (no new releases) — retired packages are **not** in
 `plugins.txt`, so a fresh install never pulls them in.
 
 ### The Claude Code parity trio
@@ -115,7 +114,7 @@ means the host now does this natively and the package is npm-deprecated — reti
 ## Notes
 
 - The installed set is [`plugins.txt`](plugins.txt) — one npm spec per line, and the only place the roster is written down. Both installers read it, and `node scripts/check-parity.mjs` holds them and every count on this page to it.
-- **Retired packages are not in `plugins.txt`**, so a fresh install never pulls one in, and the gate fails if one is added back. The five retired names, and why, are listed in the file's own header comment.
+- **Retired packages are not in `plugins.txt`**, so a fresh install never pulls one in, and the gate fails if one is added back. The six retired names, and why, are listed in the file's own header comment.
 - **Frozen packages are in `plugins.txt`** and are installed; a trailing `# 🧊 FROZEN` comment on their line marks them, and both installers strip that comment before calling `dsh plugin add`.
 - Install scripts are **idempotent** — safe to re-run.
 - `dsh-security-pack` installs from npm.
