@@ -52,6 +52,17 @@ const catalogByNpm = new Map(catalog.map((p) => [p.npm, p]));
 
 // install scopes
 const pluginsTxt = new Set(lines(join(ROOT, 'plugins.txt')).map(repoOf));
+// A roster spec marked with a trailing "# opt-in" is an opt-in plugin even when
+// it is absent from family.txt (for example an install-only pack). Without this,
+// the fallback below promoted every plugins.txt spec to mainline-default.
+const pluginLines = read(join(ROOT, 'plugins.txt'))
+  .split(/\r?\n/)
+  .filter((line) => line.trim() && !line.trim().startsWith('#'));
+const optInTxt = new Set(
+  pluginLines
+    .filter((line) => /#\s*opt-in/.test(line))
+    .map((line) => repoOf(line.replace(/\s+#.*$/, '').trim())),
+);
 const domainTxt = new Set(lines(join(ROOT, 'plugins-domain.txt')).map(repoOf));
 const familySections = {};
 for (const line of read(join(ROOT, 'family.txt')).split(/\r?\n/)) {
@@ -67,7 +78,9 @@ for (const line of read(join(ROOT, 'family.txt')).split(/\r?\n/)) {
 const scope = new Map();
 for (const [s, list] of Object.entries(familySections)) for (const n of list) scope.set(n, s);
 for (const n of domainTxt) if (!scope.has(n)) scope.set(n, 'domain-opt-in');
-for (const n of pluginsTxt) if (!scope.has(n)) scope.set(n, 'mainline-default');
+for (const n of pluginsTxt) {
+  if (!scope.has(n)) scope.set(n, optInTxt.has(n) ? 'mainline-opt-in' : 'mainline-default');
+}
 
 // npm snapshot
 async function fetchNpm(names) {
