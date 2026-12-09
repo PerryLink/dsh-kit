@@ -7,10 +7,10 @@
 #
 # The roster is plugins.txt next to this script. Do not inline a package list
 # here: scripts/check-parity.mjs fails when either installer hard-codes one, and
-# holds README.md's counts to the same file.
+# holds the five READMEs' counts to the same file.
 #
 # --pack <id> installs only that pack's members, for people who need one task
-# done instead of all 92 roster specs. The member lists live in packs/packs.json
+# done instead of all 95 roster specs. The member lists live in packs/packs.json
 # and are read through scripts/pack-members.mjs, so this script stays list-free.
 # Packs may include opt-in checkers: choosing a pack is an explicit request for
 # them, so --include-checkers is not needed. scripts/check-packs.mjs validates
@@ -22,7 +22,7 @@
 #
 # Lines marked `# opt-in` are skipped unless --include-checkers is passed. The 53
 # compliance checkers are marked that way: they are roster plugins and the counts
-# include them, but a starter pack that silently installs 92 packages is not a
+# include them, but a starter pack that silently installs 95 packages is not a
 # starter pack.
 set -u
 
@@ -73,6 +73,7 @@ if [ -n "$PACK" ]; then
     echo "All $count plugins from pack '$PACK' installed into profile '$PROFILE'."
   else
     echo "These failed, install them manually:$failed"
+    exit 1
   fi
   exit 0
 fi
@@ -111,4 +112,5 @@ if [ -z "$failed" ]; then
   fi
 else
   echo "These failed, install them manually:$failed"
+  exit 1
 fi
