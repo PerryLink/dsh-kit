@@ -135,6 +135,17 @@ npm run test:market    # offline generator fixtures
 
 See [`market/README.md`](market/README.md) for client support (including dsh-Go/dsh-TUI limits), the denylist, and the display overlay.
 
+## Catalog snapshot
+
+[`data/catalog.json`](data/catalog.json) is the search catalogue rendered by [dsh-plugin-portal](https://github.com/PerryLink/dsh-plugin-portal). It is generated, never hand-edited:
+
+```sh
+node scripts/gen-catalog.mjs          # write dsh-kit/data/catalog.json + the portal copy
+node scripts/gen-catalog.mjs --check  # compare without writing (timestamp-only fields ignored)
+```
+
+The generator reads [`data/family.json`](data/family.json) and includes every `active` repository; `frozen` / `retired` and external entries stay in the family inventory. It derives `tools`, `readmeLines` and `updatedAt` from each checkout, resolves the sibling workspace relative to this repo, and fails with the missing path when the roster, workspace or a checkout is absent. The portal's gate re-runs the self-consistency checks and asserts both copies are identical.
+
 ## Feedback
 
 Issues and feature requests: open them on the individual plugin repo, or discuss the whole family on the [official DeepSeek Harness Discussions](https://github.com/deepseek-ai/deepseek-harness/discussions) (category "Show Your Plugins!").
