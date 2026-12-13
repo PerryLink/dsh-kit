@@ -1,6 +1,6 @@
 {
   "schema": "dsh-catalog/1",
-  "generatedAt": "2026-12-13T13:47:47.293Z",
+  "generatedAt": "2026-12-13T14:10:00.339Z",
   "count": 174,
   "plugins": [
     {
@@ -1234,7 +1234,7 @@
       "install": "dsh plugin --profile web add dsh-plugin-portal",
       "tools": 0,
       "readmeLines": 291,
-      "updatedAt": "2026-12-13T21:13:48+08:00"
+      "updatedAt": "2026-12-13T21:47:58+08:00"
     },
     {
       "id": "dsh-plugin-tools",
@@ -1539,7 +1539,7 @@
       "install": "dsh plugin --profile web add @perrylink/dsh-kit",
       "tools": 0,
       "readmeLines": 282,
-      "updatedAt": "2026-12-13T21:13:48+08:00"
+      "updatedAt": "2026-12-13T21:47:57+08:00"
     },
     {
       "id": "dsh-primer",
@@ -2154,8 +2154,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-lsp-actions",
       "tools": 16,
-      "readmeLines": 541,
-      "updatedAt": "2026-12-13T19:39:04+08:00"
+      "readmeLines": 542,
+      "updatedAt": "2026-12-13T21:58:25+08:00"
     },
     {
       "id": "dsh-mcp-panel",
@@ -2251,8 +2251,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-phone-inbox",
       "tools": 4,
-      "readmeLines": 465,
-      "updatedAt": "2026-12-13T19:35:42+08:00"
+      "readmeLines": 468,
+      "updatedAt": "2026-12-13T21:58:25+08:00"
     },
     {
       "id": "dsh-clinic",
@@ -2695,8 +2695,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-fast",
       "tools": 2,
-      "readmeLines": 446,
-      "updatedAt": "2026-12-13T19:39:05+08:00"
+      "readmeLines": 447,
+      "updatedAt": "2026-12-13T22:07:32+08:00"
     },
     {
       "id": "dsh-archive-check",
@@ -2757,8 +2757,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-doc-anchor",
       "tools": 6,
-      "readmeLines": 276,
-      "updatedAt": "2026-12-13T15:30:24+08:00"
+      "readmeLines": 277,
+      "updatedAt": "2026-12-13T22:02:10+08:00"
     },
     {
       "id": "dsh-docx-redline",
@@ -3125,8 +3125,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-data-quality",
       "tools": 8,
-      "readmeLines": 502,
-      "updatedAt": "2026-12-13T15:00:39+08:00"
+      "readmeLines": 504,
+      "updatedAt": "2026-12-13T22:07:32+08:00"
     },
     {
       "id": "dsh-doublecheck",
@@ -3158,8 +3158,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-doublecheck",
       "tools": 6,
-      "readmeLines": 592,
-      "updatedAt": "2026-12-13T15:00:53+08:00"
+      "readmeLines": 593,
+      "updatedAt": "2026-12-13T22:02:15+08:00"
     },
     {
       "id": "dsh-fmea-table-check",
@@ -3457,8 +3457,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-cite-verify",
       "tools": 10,
-      "readmeLines": 351,
-      "updatedAt": "2026-12-13T18:04:25+08:00"
+      "readmeLines": 352,
+      "updatedAt": "2026-12-13T22:02:06+08:00"
     },
     {
       "id": "dsh-claim-check",
@@ -3517,8 +3517,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-dmp",
       "tools": 6,
-      "readmeLines": 251,
-      "updatedAt": "2026-12-13T19:31:28+08:00"
+      "readmeLines": 252,
+      "updatedAt": "2026-12-13T22:07:32+08:00"
     },
     {
       "id": "dsh-essay-rubric-check",
@@ -3580,8 +3580,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-fund-research",
       "tools": 4,
-      "readmeLines": 460,
-      "updatedAt": "2026-12-13T15:02:20+08:00"
+      "readmeLines": 461,
+      "updatedAt": "2026-12-13T22:05:11+08:00"
     },
     {
       "id": "dsh-grant-cn",
@@ -3610,8 +3610,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-grant-cn",
       "tools": 6,
-      "readmeLines": 234,
-      "updatedAt": "2026-12-13T16:14:22+08:00"
+      "readmeLines": 235,
+      "updatedAt": "2026-12-13T22:05:12+08:00"
     },
     {
       "id": "dsh-image-integrity",
@@ -3640,8 +3640,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-image-integrity",
       "tools": 6,
-      "readmeLines": 246,
-      "updatedAt": "2026-12-13T15:30:50+08:00"
+      "readmeLines": 247,
+      "updatedAt": "2026-12-13T22:05:13+08:00"
     },
     {
       "id": "dsh-industry-research",
@@ -3702,8 +3702,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-irb",
       "tools": 6,
-      "readmeLines": 244,
-      "updatedAt": "2026-12-13T15:30:52+08:00"
+      "readmeLines": 245,
+      "updatedAt": "2026-12-13T22:05:13+08:00"
     },
     {
       "id": "dsh-learning-gap-check",
@@ -3765,8 +3765,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-library",
       "tools": 7,
-      "readmeLines": 437,
-      "updatedAt": "2026-12-13T17:23:54+08:00"
+      "readmeLines": 438,
+      "updatedAt": "2026-12-13T21:58:24+08:00"
     },
     {
       "id": "dsh-lit-harvest",
@@ -3795,8 +3795,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-lit-harvest",
       "tools": 8,
-      "readmeLines": 254,
-      "updatedAt": "2026-12-13T16:14:27+08:00"
+      "readmeLines": 255,
+      "updatedAt": "2026-12-13T22:02:11+08:00"
     },
     {
       "id": "dsh-lit-watch",
@@ -3824,8 +3824,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-lit-watch",
       "tools": 6,
-      "readmeLines": 242,
-      "updatedAt": "2026-12-13T21:35:15+08:00"
+      "readmeLines": 243,
+      "updatedAt": "2026-12-13T22:07:33+08:00"
     },
     {
       "id": "dsh-meta-analysis",
@@ -4352,8 +4352,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-zotero-bridge",
       "tools": 8,
-      "readmeLines": 243,
-      "updatedAt": "2026-12-13T16:15:44+08:00"
+      "readmeLines": 246,
+      "updatedAt": "2026-12-13T21:58:25+08:00"
     },
     {
       "id": "dsh-aqua-input-check",
