@@ -1,6 +1,6 @@
 {
   "schema": "dsh-catalog/1",
-  "generatedAt": "2026-12-13T15:02:20.399Z",
+  "generatedAt": "2026-12-13T15:39:07.036Z",
   "count": 174,
   "plugins": [
     {
@@ -54,8 +54,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-install-audit",
       "tools": 0,
-      "readmeLines": 209,
-      "updatedAt": "2026-12-13T15:30:51+08:00"
+      "readmeLines": 217,
+      "updatedAt": "2026-12-13T23:13:20+08:00"
     },
     {
       "id": "dsh-install-ledger",
@@ -80,8 +80,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-install-ledger",
       "tools": 0,
-      "readmeLines": 191,
-      "updatedAt": "2026-12-13T15:30:51+08:00"
+      "readmeLines": 199,
+      "updatedAt": "2026-12-13T23:13:20+08:00"
     },
     {
       "id": "dsh-plugin-certification",
@@ -1125,8 +1125,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-observe",
       "tools": 0,
-      "readmeLines": 459,
-      "updatedAt": "2026-12-13T21:42:55+08:00"
+      "readmeLines": 465,
+      "updatedAt": "2026-12-13T23:17:02+08:00"
     },
     {
       "id": "dsh-plugin-ci",
@@ -1234,7 +1234,7 @@
       "install": "dsh plugin --profile web add dsh-plugin-portal",
       "tools": 0,
       "readmeLines": 291,
-      "updatedAt": "2026-12-13T22:33:42+08:00"
+      "updatedAt": "2026-12-13T23:02:31+08:00"
     },
     {
       "id": "dsh-plugin-tools",
@@ -1516,7 +1516,7 @@
       "install": "dsh plugin --profile web add jevcore-dsh",
       "tools": 4,
       "readmeLines": 420,
-      "updatedAt": "2026-12-13T19:25:26+08:00"
+      "updatedAt": "2026-12-13T23:22:07+08:00"
     },
     {
       "id": "dsh-kit",
@@ -1539,7 +1539,7 @@
       "install": "dsh plugin --profile web add @perrylink/dsh-kit",
       "tools": 0,
       "readmeLines": 282,
-      "updatedAt": "2026-12-13T22:33:42+08:00"
+      "updatedAt": "2026-12-13T23:02:31+08:00"
     },
     {
       "id": "dsh-primer",
@@ -2088,8 +2088,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-laya",
       "tools": 0,
-      "readmeLines": 410,
-      "updatedAt": "2026-12-13T19:32:07+08:00"
+      "readmeLines": 416,
+      "updatedAt": "2026-12-13T23:17:08+08:00"
     },
     {
       "id": "dsh-local-ai",
@@ -2218,8 +2218,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-phocinae",
       "tools": 0,
-      "readmeLines": 470,
-      "updatedAt": "2026-12-13T21:43:06+08:00"
+      "readmeLines": 476,
+      "updatedAt": "2026-12-13T23:17:07+08:00"
     },
     {
       "id": "dsh-phone-inbox",
@@ -2364,8 +2364,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-decision-record",
       "tools": 0,
-      "readmeLines": 187,
-      "updatedAt": "2026-12-13T15:30:46+08:00"
+      "readmeLines": 195,
+      "updatedAt": "2026-12-13T23:36:08+08:00"
     },
     {
       "id": "dsh-evidence-check",
@@ -2914,8 +2914,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-param-repair",
       "tools": 0,
-      "readmeLines": 448,
-      "updatedAt": "2026-12-13T21:42:55+08:00"
+      "readmeLines": 449,
+      "updatedAt": "2026-12-13T23:22:58+08:00"
     },
     {
       "id": "dsh-pdf-table",
@@ -3010,8 +3010,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-translate",
       "tools": 0,
-      "readmeLines": 257,
-      "updatedAt": "2026-12-13T18:04:26+08:00"
+      "readmeLines": 258,
+      "updatedAt": "2026-12-13T23:22:55+08:00"
     },
     {
       "id": "dsh-review-lenses",
@@ -3037,8 +3037,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-review-lenses",
       "tools": 0,
-      "readmeLines": 173,
-      "updatedAt": "2026-12-13T15:31:26+08:00"
+      "readmeLines": 181,
+      "updatedAt": "2026-12-13T23:13:20+08:00"
     },
     {
       "id": "dsh-wechat",
@@ -3427,8 +3427,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-warranty-calc",
       "tools": 2,
-      "readmeLines": 477,
-      "updatedAt": "2026-12-13T15:10:09+08:00"
+      "readmeLines": 478,
+      "updatedAt": "2026-12-13T23:22:54+08:00"
     },
     {
       "id": "dsh-cite-verify",
@@ -4057,8 +4057,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add @perrylink/dsh-research-core",
       "tools": 0,
-      "readmeLines": 385,
-      "updatedAt": "2026-12-13T16:16:19+08:00"
+      "readmeLines": 391,
+      "updatedAt": "2026-12-13T23:21:57+08:00"
     },
     {
       "id": "dsh-research-report",
@@ -4118,8 +4118,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-research-skills",
       "tools": 0,
-      "readmeLines": 197,
-      "updatedAt": "2026-12-13T21:41:07+08:00"
+      "readmeLines": 203,
+      "updatedAt": "2026-12-13T23:21:53+08:00"
     },
     {
       "id": "dsh-research-suite",
@@ -4571,8 +4571,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-mask",
       "tools": 0,
-      "readmeLines": 446,
-      "updatedAt": "2026-12-13T15:04:30+08:00"
+      "readmeLines": 452,
+      "updatedAt": "2026-12-13T23:13:26+08:00"
     },
     {
       "id": "dsh-power-loss-split",
@@ -4665,8 +4665,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-sherlock",
       "tools": 0,
-      "readmeLines": 372,
-      "updatedAt": "2026-12-13T15:49:25+08:00"
+      "readmeLines": 378,
+      "updatedAt": "2026-12-13T23:22:02+08:00"
     },
     {
       "id": "dsh-checkpoint-rewind",
@@ -4792,8 +4792,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-session-sync",
       "tools": 0,
-      "readmeLines": 485,
-      "updatedAt": "2026-12-13T21:42:54+08:00"
+      "readmeLines": 491,
+      "updatedAt": "2026-12-13T23:17:01+08:00"
     },
     {
       "id": "dsh-bid-ca-precheck",
@@ -5120,8 +5120,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-output-styles",
       "tools": 0,
-      "readmeLines": 528,
-      "updatedAt": "2026-12-13T15:05:23+08:00"
+      "readmeLines": 529,
+      "updatedAt": "2026-12-13T23:22:59+08:00"
     },
     {
       "id": "advisers",
