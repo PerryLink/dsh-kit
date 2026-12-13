@@ -360,11 +360,25 @@ if (requireSibling('dsh-catalog/data/packages.json', 'the catalog row count')) {
         `family: dsh-catalog ships ${page.items.length} items / page.total ${page.page.total} against ${catalogCount} rows in data/packages.json`,
       )
     }
-    const noZh = page.items.filter((item) => !item.displayNameZh || !item.summaryZh)
-    if (noZh.length > 0) {
+    // The shipped /v1/plugins page intentionally follows the frozen 1.0.0 provider
+    // schema, which has no displayNameZh/summaryZh slots. Chinese display metadata is
+    // shipped separately in display.json (keyed by npm name) and must cover every item.
+    const zhOnProviderPage = page.items.filter((item) => item.displayNameZh || item.summaryZh)
+    if (zhOnProviderPage.length > 0) {
       failures.push(
-        `family: dsh-catalog ships ${noZh.length} of ${page.items.length} items without displayNameZh/summaryZh (e.g. ${noZh.slice(0, 3).map((i) => i.id).join(', ')}) — 53 of these are Chinese-audience compliance checkers`,
+        `family: dsh-catalog /v1/plugins items must not carry displayNameZh/summaryZh (1.0.0 provider schema); found ${zhOnProviderPage.length} (e.g. ${zhOnProviderPage.slice(0, 3).map((i) => i.id).join(', ')})`,
       )
+    }
+    if (requireSibling('dsh-catalog/deploy/artifacts/v1/display.json', 'the Chinese display sidecar')) {
+      const display = familyJson('dsh-catalog/deploy/artifacts/v1/display.json')
+      const displayItems = Array.isArray(display.items) ? display.items : []
+      const zhNames = new Set(displayItems.filter((i) => i.displayNameZh && i.summaryZh).map((i) => i.name))
+      const missingZh = page.items.map((i) => i.name || i.id).filter((n) => !zhNames.has(n))
+      if (missingZh.length > 0) {
+        failures.push(
+          `family: dsh-catalog/deploy/artifacts/v1/display.json is missing displayNameZh/summaryZh for ${missingZh.length} of ${page.items.length} shipped items (e.g. ${missingZh.slice(0, 3).join(', ')})`,
+        )
+      }
     }
   }
 }
