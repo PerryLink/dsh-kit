@@ -1,6 +1,6 @@
 {
   "schema": "dsh-catalog/1",
-  "generatedAt": "2026-12-13T12:52:29.236Z",
+  "generatedAt": "2026-12-13T13:13:38.031Z",
   "count": 174,
   "plugins": [
     {
@@ -281,8 +281,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-permit-report-check",
       "tools": 2,
-      "readmeLines": 499,
-      "updatedAt": "2026-12-13T16:15:19+08:00"
+      "readmeLines": 500,
+      "updatedAt": "2026-12-13T21:10:42+08:00"
     },
     {
       "id": "dsh-progress-payment",
@@ -609,8 +609,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-hs-classify",
       "tools": 2,
-      "readmeLines": 454,
-      "updatedAt": "2026-12-13T19:39:04+08:00"
+      "readmeLines": 455,
+      "updatedAt": "2026-12-13T21:08:11+08:00"
     },
     {
       "id": "dsh-import-customs-check",
@@ -698,8 +698,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-origin-rvc-check",
       "tools": 2,
-      "readmeLines": 442,
-      "updatedAt": "2026-12-13T19:29:10+08:00"
+      "readmeLines": 443,
+      "updatedAt": "2026-12-13T21:04:42+08:00"
     },
     {
       "id": "dsh-railway-window",
@@ -851,8 +851,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-pim-lint",
       "tools": 5,
-      "readmeLines": 426,
-      "updatedAt": "2026-12-13T15:31:09+08:00"
+      "readmeLines": 427,
+      "updatedAt": "2026-12-13T21:05:10+08:00"
     },
     {
       "id": "dsh-store-replenish",
@@ -1234,7 +1234,7 @@
       "install": "dsh plugin --profile web add dsh-plugin-portal",
       "tools": 0,
       "readmeLines": 291,
-      "updatedAt": "2026-12-13T20:18:41+08:00"
+      "updatedAt": "2026-12-13T20:52:43+08:00"
     },
     {
       "id": "dsh-plugin-tools",
@@ -1539,7 +1539,7 @@
       "install": "dsh plugin --profile web add @perrylink/dsh-kit",
       "tools": 0,
       "readmeLines": 282,
-      "updatedAt": "2026-12-13T20:18:40+08:00"
+      "updatedAt": "2026-12-13T20:52:39+08:00"
     },
     {
       "id": "dsh-primer",
@@ -1752,8 +1752,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-bankrec",
       "tools": 10,
-      "readmeLines": 379,
-      "updatedAt": "2026-12-13T15:30:42+08:00"
+      "readmeLines": 382,
+      "updatedAt": "2026-12-13T21:08:11+08:00"
     },
     {
       "id": "dsh-einvoice",
@@ -1871,8 +1871,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-payroll-audit",
       "tools": 2,
-      "readmeLines": 412,
-      "updatedAt": "2026-12-13T15:05:40+08:00"
+      "readmeLines": 413,
+      "updatedAt": "2026-12-13T21:10:41+08:00"
     },
     {
       "id": "dsh-rfq-compare",
@@ -2513,8 +2513,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-legal-intake",
       "tools": 5,
-      "readmeLines": 492,
-      "updatedAt": "2026-12-13T18:01:16+08:00"
+      "readmeLines": 493,
+      "updatedAt": "2026-12-13T21:08:11+08:00"
     },
     {
       "id": "dsh-pleading-draft",
@@ -2543,8 +2543,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-pleading-draft",
       "tools": 2,
-      "readmeLines": 461,
-      "updatedAt": "2026-12-13T15:06:24+08:00"
+      "readmeLines": 462,
+      "updatedAt": "2026-12-13T21:05:13+08:00"
     },
     {
       "id": "dsh-freight-audit",
@@ -2632,8 +2632,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-medrec-qc",
       "tools": 2,
-      "readmeLines": 537,
-      "updatedAt": "2026-12-13T19:39:05+08:00"
+      "readmeLines": 538,
+      "updatedAt": "2026-12-13T21:08:12+08:00"
     },
     {
       "id": "dsh-nurse-record-check",
@@ -2662,8 +2662,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-nurse-record-check",
       "tools": 2,
-      "readmeLines": 498,
-      "updatedAt": "2026-12-13T15:05:01+08:00"
+      "readmeLines": 499,
+      "updatedAt": "2026-12-13T21:04:41+08:00"
     },
     {
       "id": "dsh-fast",
@@ -2946,8 +2946,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-pdf-table",
       "tools": 4,
-      "readmeLines": 473,
-      "updatedAt": "2026-12-13T15:30:57+08:00"
+      "readmeLines": 474,
+      "updatedAt": "2026-12-13T21:10:41+08:00"
     },
     {
       "id": "dsh-response-letter",
@@ -3218,8 +3218,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-ota-review-check",
       "tools": 2,
-      "readmeLines": 469,
-      "updatedAt": "2026-12-13T15:05:19+08:00"
+      "readmeLines": 470,
+      "updatedAt": "2026-12-13T21:04:44+08:00"
     },
     {
       "id": "dsh-pipeline-check",
@@ -3247,8 +3247,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-pipeline-check",
       "tools": 2,
-      "readmeLines": 467,
-      "updatedAt": "2026-12-13T15:06:15+08:00"
+      "readmeLines": 468,
+      "updatedAt": "2026-12-13T21:05:12+08:00"
     },
     {
       "id": "dsh-ppap-check",
@@ -3884,8 +3884,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-nsfc-form-check",
       "tools": 2,
-      "readmeLines": 492,
-      "updatedAt": "2026-12-13T15:04:53+08:00"
+      "readmeLines": 493,
+      "updatedAt": "2026-12-13T21:04:38+08:00"
     },
     {
       "id": "dsh-paper-doc-adapter",
@@ -3914,8 +3914,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-paper-doc-adapter",
       "tools": 2,
-      "readmeLines": 474,
-      "updatedAt": "2026-12-13T15:05:31+08:00"
+      "readmeLines": 475,
+      "updatedAt": "2026-12-13T21:10:40+08:00"
     },
     {
       "id": "dsh-policy-brief-draft",
@@ -3945,8 +3945,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-policy-brief-draft",
       "tools": 2,
-      "readmeLines": 442,
-      "updatedAt": "2026-12-13T18:04:28+08:00"
+      "readmeLines": 443,
+      "updatedAt": "2026-12-13T21:05:13+08:00"
     },
     {
       "id": "dsh-rep-mcp",
