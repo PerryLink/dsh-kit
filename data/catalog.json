@@ -1,6 +1,6 @@
 {
   "schema": "dsh-catalog/1",
-  "generatedAt": "2026-12-13T10:26:31.291Z",
+  "generatedAt": "2026-12-13T11:05:41.805Z",
   "count": 174,
   "plugins": [
     {
@@ -1234,7 +1234,7 @@
       "install": "dsh plugin --profile web add dsh-plugin-portal",
       "tools": 0,
       "readmeLines": 291,
-      "updatedAt": "2026-12-13T18:08:07+08:00"
+      "updatedAt": "2026-12-13T18:26:46+08:00"
     },
     {
       "id": "dsh-plugin-tools",
@@ -1539,7 +1539,7 @@
       "install": "dsh plugin --profile web add @perrylink/dsh-kit",
       "tools": 0,
       "readmeLines": 282,
-      "updatedAt": "2026-12-13T18:08:06+08:00"
+      "updatedAt": "2026-12-13T18:26:46+08:00"
     },
     {
       "id": "dsh-primer",
@@ -1572,7 +1572,7 @@
       "install": "dsh plugin --profile web add dsh-primer",
       "tools": 0,
       "readmeLines": 504,
-      "updatedAt": "2026-12-13T15:07:12+08:00"
+      "updatedAt": "2026-12-13T18:44:32+08:00"
     },
     {
       "id": "dsh-ghg",
@@ -2187,7 +2187,7 @@
       "install": "dsh plugin --profile web add dsh-mcp-panel",
       "tools": 2,
       "readmeLines": 465,
-      "updatedAt": "2026-12-13T17:54:12+08:00"
+      "updatedAt": "2026-12-13T18:45:14+08:00"
     },
     {
       "id": "dsh-phocinae",
@@ -4697,8 +4697,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-checkpoint-rewind",
       "tools": 0,
-      "readmeLines": 576,
-      "updatedAt": "2026-12-13T15:00:05+08:00"
+      "readmeLines": 575,
+      "updatedAt": "2026-12-13T18:50:56+08:00"
     },
     {
       "id": "dsh-composer-history",
@@ -4762,7 +4762,7 @@
       "install": "dsh plugin --profile web add dsh-memento",
       "tools": 0,
       "readmeLines": 586,
-      "updatedAt": "2026-12-13T15:04:43+08:00"
+      "updatedAt": "2026-12-13T18:50:59+08:00"
     },
     {
       "id": "dsh-session-sync",
