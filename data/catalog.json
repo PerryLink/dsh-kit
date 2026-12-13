@@ -1,7 +1,7 @@
 {
   "schema": "dsh-catalog/1",
-  "generatedAt": "2026-12-13T08:25:51.363Z",
-  "count": 172,
+  "generatedAt": "2026-12-13T09:32:22.194Z",
+  "count": 174,
   "plugins": [
     {
       "id": "dsh-github-bot",
@@ -1002,7 +1002,7 @@
       "install": "dsh plugin --profile web add dsh-family-catalog",
       "tools": 0,
       "readmeLines": 302,
-      "updatedAt": "2026-12-13T16:14:16+08:00"
+      "updatedAt": "2026-12-13T16:31:48+08:00"
     },
     {
       "id": "dsh-codemod",
@@ -1234,7 +1234,7 @@
       "install": "dsh plugin --profile web add dsh-plugin-portal",
       "tools": 0,
       "readmeLines": 291,
-      "updatedAt": "2026-12-13T16:14:33+08:00"
+      "updatedAt": "2026-12-13T17:25:29+08:00"
     },
     {
       "id": "dsh-plugin-tools",
@@ -1486,6 +1486,39 @@
       "updatedAt": "2026-12-13T16:15:44+08:00"
     },
     {
+      "id": "jevcore",
+      "repo": "PerryLink/jevcore",
+      "npmName": "jevcore-dsh",
+      "displayName": {
+        "zh": "Jev 决策核心",
+        "en": "Jevcore"
+      },
+      "summary_en": "TypeSafe Jev as a first-class Cordis service and three model-visible tools for DeepSeek Harness — offline by default, egress disclosed, never default-on.",
+      "summary_zh": "Jev 决策核心（developer-tools）",
+      "tags": [
+        "dev",
+        "agent",
+        "developer-tools",
+        "jev",
+        "typesafe",
+        "typesafe-ai",
+        "system-one",
+        "decision-model",
+        "cordis"
+      ],
+      "group": "dev",
+      "groupLabel": "developer-tools",
+      "aliases": [
+        "Jev 决策核心",
+        "Jevcore"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add jevcore-dsh",
+      "tools": 4,
+      "readmeLines": 420,
+      "updatedAt": "2026-12-13T17:22:58+08:00"
+    },
+    {
       "id": "dsh-kit",
       "repo": "PerryLink/dsh-kit",
       "npmName": "@perrylink/dsh-kit",
@@ -1506,7 +1539,7 @@
       "install": "dsh plugin --profile web add @perrylink/dsh-kit",
       "tools": 0,
       "readmeLines": 282,
-      "updatedAt": "2026-12-13T14:07:28+08:00"
+      "updatedAt": "2026-12-13T17:25:17+08:00"
     },
     {
       "id": "dsh-primer",
@@ -1991,8 +2024,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-dida",
       "tools": 12,
-      "readmeLines": 500,
-      "updatedAt": "2026-12-13T15:00:49+08:00"
+      "readmeLines": 501,
+      "updatedAt": "2026-12-13T17:26:44+08:00"
     },
     {
       "id": "dsh-github",
@@ -2154,7 +2187,7 @@
       "install": "dsh plugin --profile web add dsh-mcp-panel",
       "tools": 2,
       "readmeLines": 466,
-      "updatedAt": "2026-12-13T15:04:32+08:00"
+      "updatedAt": "2026-12-13T17:28:53+08:00"
     },
     {
       "id": "dsh-phocinae",
@@ -2978,7 +3011,7 @@
       "install": "dsh plugin --profile web add dsh-translate",
       "tools": 0,
       "readmeLines": 257,
-      "updatedAt": "2026-12-13T15:59:17+08:00"
+      "updatedAt": "2026-12-13T17:23:05+08:00"
     },
     {
       "id": "dsh-review-lenses",
@@ -3732,8 +3765,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-library",
       "tools": 7,
-      "readmeLines": 435,
-      "updatedAt": "2026-12-13T15:04:22+08:00"
+      "readmeLines": 437,
+      "updatedAt": "2026-12-13T17:23:54+08:00"
     },
     {
       "id": "dsh-lit-harvest",
@@ -4696,8 +4729,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-composer-history",
       "tools": 0,
-      "readmeLines": 577,
-      "updatedAt": "2026-12-13T15:00:08+08:00"
+      "readmeLines": 578,
+      "updatedAt": "2026-12-13T17:26:45+08:00"
     },
     {
       "id": "dsh-memento",
@@ -4759,8 +4792,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-session-sync",
       "tools": 0,
-      "readmeLines": 472,
-      "updatedAt": "2026-12-13T15:08:33+08:00"
+      "readmeLines": 484,
+      "updatedAt": "2026-12-13T17:30:44+08:00"
     },
     {
       "id": "dsh-bid-ca-precheck",
@@ -5089,6 +5122,37 @@
       "tools": 0,
       "readmeLines": 528,
       "updatedAt": "2026-12-13T15:05:23+08:00"
+    },
+    {
+      "id": "advisers",
+      "repo": "PerryLink/advisers",
+      "npmName": "dsh-advisers",
+      "displayName": {
+        "zh": "幕僚",
+        "en": "Advisers"
+      },
+      "summary_en": "DSH bundle for Advisers: registers the advisers service and the read-only advisers_brief tool.",
+      "summary_zh": "幕僚（workflow）",
+      "tags": [
+        "workflow",
+        "documents",
+        "dsh",
+        "cordis",
+        "advisers",
+        "secretary",
+        "memory"
+      ],
+      "group": "workflow",
+      "groupLabel": "workflow",
+      "aliases": [
+        "幕僚",
+        "Advisers"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-advisers",
+      "tools": 0,
+      "readmeLines": 290,
+      "updatedAt": "2026-12-13T13:58:37+08:00"
     },
     {
       "id": "dsh-auto-review",

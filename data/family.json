@@ -1,40 +1,40 @@
 {
   "schema": "dsh-family/2",
-  "generatedAt": "2026-12-09T11:28:28.053Z",
+  "generatedAt": "2026-12-13T09:20:16.120Z",
   "generatedBy": "dsh-kit/scripts/gen-family.mjs",
-  "note": "Full-family registry. Install rosters remain plugins.txt (mainline) and plugins-domain.txt (opt-in); data/repos.json remains the legacy curated roster view.",
+  "note": "Full-family registry. Install rosters remain plugins.txt (mainline) and plugins-domain.txt (opt-in); data/repos.json remains the legacy curated roster view. advisers/jevcore are monorepos whose repository roots are private pnpm workspaces: their rows were appended by hand on 2026-12-13 in the generator shape, with dir pointing at the published DSH bundle package (dsh-advisers / jevcore-dsh) and npm values verified against the live npm registry.",
   "workspace": "/mnt/d/Projects/dsh/plugins",
   "npmSnapshot": "2026-11-30T13:11:52.038Z",
   "counts": {
-    "entries": 183,
+    "entries": 185,
     "external": 5,
     "byKind": {
-      "plugin": 164,
+      "plugin": 166,
       "infra": 14,
       "workspace": 4,
       "registry": 1
     },
     "byTier": {
-      "U": 81,
+      "U": 83,
       "DOM": 62,
       "UI": 22,
       "INF": 18
     },
     "byStatus": {
-      "active": 172,
+      "active": 174,
       "frozen": 8,
       "retired": 3
     },
     "byInstallScope": {
       "domain": 15,
       "mainline-opt-in": 54,
-      "none": 59,
+      "none": 61,
       "mainline-default": 44,
       "catalog-only": 9,
       "domain-opt-in": 2
     },
-    "npmPublished": 171,
-    "npmProvenance": 150,
+    "npmPublished": 173,
+    "npmProvenance": 151,
     "npmUnpublished": [
       "dsh-catalog",
       "dsh-decision-record",
@@ -49,22 +49,76 @@
       "dsh-security-pack"
     ],
     "drift": {
-      "ahead": 148,
+      "ahead": 149,
       "behind": 8,
       "none": 11,
-      "sync": 15,
+      "sync": 16,
       "no-npm": 1
     },
     "craft": {
       "agents": 170,
       "lint": 64,
       "coverage": 47,
-      "check": 168,
+      "check": 169,
       "socialPreview": 172,
-      "withBigFiles": 20
+      "withBigFiles": 21
     }
   },
   "repos": [
+    {
+      "name": "advisers",
+      "pkg": "dsh-advisers",
+      "kind": "plugin",
+      "role": "plugin",
+      "repo": "https://github.com/PerryLink/advisers",
+      "dir": "plugins/advisers/packages/dsh-advisers",
+      "tier": "U",
+      "status": "active",
+      "group": "workflow",
+      "categories": [
+        "workflow",
+        "documents"
+      ],
+      "installScope": "none",
+      "install": {
+        "pluginsTxt": false,
+        "pluginsDomainTxt": false,
+        "familyScope": null
+      },
+      "stars": null,
+      "displayName": "Advisers",
+      "displayNameZh": "幕僚",
+      "npmName": "dsh-advisers",
+      "localVersion": "0.5.2",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "0f5ccb9",
+        "lastCommit": "2026-12-13T13:58:37+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": false,
+        "typecheck": true,
+        "test": true,
+        "coverage": false,
+        "check": false,
+        "ciWorkflows": 2,
+        "readmeLanguages": 2,
+        "locales": 0,
+        "bigCodeFiles": 18,
+        "socialPreview": false
+      },
+      "npm": {
+        "name": "dsh-advisers",
+        "published": true,
+        "latest": "0.5.2",
+        "deprecated": false,
+        "provenance": true,
+        "license": "PolyForm-Noncommercial-1.0.0",
+        "drift": "sync"
+      }
+    },
     {
       "name": "dsh-ap-three-way",
       "pkg": "dsh-ap-three-way",
@@ -9556,6 +9610,60 @@
         "latest": "0.1.2",
         "deprecated": false,
         "provenance": true,
+        "license": "Apache-2.0",
+        "drift": "ahead"
+      }
+    },
+    {
+      "name": "jevcore",
+      "pkg": "jevcore-dsh",
+      "kind": "plugin",
+      "role": "plugin",
+      "repo": "https://github.com/PerryLink/jevcore",
+      "dir": "plugins/jevcore/packages/dsh",
+      "tier": "U",
+      "status": "active",
+      "group": "developer-tools",
+      "categories": [
+        "agent",
+        "developer-tools"
+      ],
+      "installScope": "none",
+      "install": {
+        "pluginsTxt": false,
+        "pluginsDomainTxt": false,
+        "familyScope": null
+      },
+      "stars": null,
+      "displayName": "Jevcore",
+      "displayNameZh": "Jev 决策核心",
+      "npmName": "jevcore-dsh",
+      "localVersion": "0.4.2",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "bb5b654",
+        "lastCommit": "2026-12-13T17:22:58+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": false,
+        "typecheck": true,
+        "test": true,
+        "coverage": false,
+        "check": true,
+        "ciWorkflows": 5,
+        "readmeLanguages": 5,
+        "locales": 0,
+        "bigCodeFiles": 0,
+        "socialPreview": false
+      },
+      "npm": {
+        "name": "jevcore-dsh",
+        "published": true,
+        "latest": "0.4.1",
+        "deprecated": false,
+        "provenance": false,
         "license": "Apache-2.0",
         "drift": "ahead"
       }
