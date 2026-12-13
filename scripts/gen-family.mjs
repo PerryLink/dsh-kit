@@ -33,6 +33,33 @@ function lines(p) {
 function specToName(spec) { return spec.replace(/^@[^/]+\//, ''); }
 const repoOf = (spec) => ({ '@perrylink/dsh-github': 'dsh-github', '@perrylink/dsh-plugin-doctor': 'dsh-plugin-doctor', '@perrylink/dsh-plugin-kit': 'dsh-plugin-kit', '@perrylink/dsh-skill-pack-security-provider': 'dsh-skill-pack-security', '@perrylink/dsh-ticktick': 'dsh-ticktick' }[spec] || specToName(spec));
 
+
+// Infra/tooling rows are not listed in dsh-catalog/data/packages.json (they are
+// not market plugins), so the catalog snapshot used to show an empty Chinese
+// summary for them. Keep a small curated Chinese display-name fallback here so
+// `summary_zh` is never blank while the market catalog stays plugin-only.
+const INFRA_ZH = new Map([
+  ['dsh-catalog', '家族目录'],
+  ['dsh-clinic', '插件医生'],
+  ['dsh-codemod', '代码迁移'],
+  ['dsh-decision-record', '决策记录'],
+  ['dsh-github-bot', 'GitHub 机器人'],
+  ['dsh-install-audit', '安装审计'],
+  ['dsh-install-ledger', '安装台账'],
+  ['dsh-kit', '插件工具包'],
+  ['dsh-plugin-certification', '插件认证'],
+  ['dsh-plugin-ci', '插件 CI'],
+  ['dsh-plugin-portal', '插件门户'],
+  ['dsh-plugin-upgrade-016', '插件升级 0.16'],
+  ['dsh-research-bench', '研究基准'],
+  ['dsh-review-lenses', '评审透镜'],
+  ['dsh-security-pack', '安全包'],
+  ['dsh-skill-pack-security', '技能安全包'],
+  ['dsh-wechat', '微信桥'],
+  ['dsh-next-suite', '下一代套件'],
+  ['dsh-os-suite', 'OS 运维套件'],
+])
+
 const INFRA = new Set(['dsh-kit', 'dsh-plugin-tools', 'dsh-family-catalog', 'dsh-catalog', 'dsh-plugin-portal', 'dsh-plugin-certification', 'dsh-plugin-guide', 'dsh-primer', 'dsh-clinic', 'dsh-codemod', 'dsh-security-pack', 'dsh-eval-pack', 'dsh-test-kit', 'dsh-community-bench', 'dsh-plugin-upgrade-015', 'dsh-plugin-upgrade-016', 'dsh-policy-ledger', 'dsh-cert-mcp', 'dsh-check-pack', 'dsh-plugin-dev', 'dsh-plugin-doctor', 'dsh-plugin-kit']);
 const WORKSPACE_DIRS = [
   { name: 'dsh-clinic', role: 'infra', note: 'doctor (workspace clone, no git)' },
@@ -144,7 +171,7 @@ for (const entry of readdirSync(WORKSPACE, { withFileTypes: true })) {
     name: dirName, pkg: pkg.name || dirName, kind: INFRA.has(dirName) ? 'infra' : 'plugin', role: INFRA.has(dirName) ? 'infra' : (curatedByName.get(dirName)?.role || 'plugin'),
     repo: repoSlug(remote) ? 'https://github.com/' + repoSlug(remote) : '', dir: 'plugins/' + entry.name, tier, status,
     group: group || cat.categories?.[0] || '', categories: cat.categories || [], installScope: scope.get(dirName) || 'none', install: { pluginsTxt: pluginsTxt.has(dirName), pluginsDomainTxt: domainTxt.has(dirName), familyScope: familySections ? Object.entries(familySections).find(([, list]) => list.includes(dirName))?.[0] ?? null : null },
-    stars: curatedByName.get(dirName)?.star ?? null, displayName: cat.displayName || '', displayNameZh: cat.displayNameZh || '',
+    stars: curatedByName.get(dirName)?.star ?? null, displayName: cat.displayName || '', displayNameZh: cat.displayNameZh || INFRA_ZH.get(dirName) || '',
     npmName: pkg.name || dirName, localVersion: pkg.version || '', git: { branch: sh('git', ['rev-parse', '--abbrev-ref', 'HEAD'], abs), dirty: sh('git', ['status', '--porcelain'], abs).split(/\r?\n/).filter(Boolean).length, head: sh('git', ['rev-parse', '--short', 'HEAD'], abs), lastCommit: sh('git', ['log', '-1', '--format=%cI'], abs) },
     craft: { agents, lint: Boolean(scripts.lint), typecheck: Boolean(scripts.typecheck), test: Boolean(scripts.test), coverage: Boolean(scripts.coverage) || Object.entries(scripts).some(([k, v]) => /coverage/.test(k) || /coverage/.test(String(v))), check: Boolean(scripts.check), ciWorkflows: wf, readmeLanguages: readmes.length, locales, bigCodeFiles: big, socialPreview: exists(join(abs, 'docs', 'social-preview.png')) },
   });
@@ -157,18 +184,18 @@ for (const w of WORKSPACE_DIRS) {
   if (!exists(abs)) continue;
   let pkg = {};
   try { pkg = JSON.parse(read(join(abs, 'package.json'))); } catch {}
-  repos.push({ name: w.name, pkg: pkg.name || w.name, kind: 'workspace', role: w.role, repo: 'https://github.com/PerryLink/' + w.name, dir: 'plugins/' + w.name, tier: INFRA.has(w.name) ? 'INF' : 'U', status: 'active', group: '', categories: [], installScope: scope.get(w.name) || 'none', stars: null, displayName: '', displayNameZh: '', npmName: pkg.name || w.name, localVersion: pkg.version || '', git: null, craft: null, note: w.note });
+  repos.push({ name: w.name, pkg: pkg.name || w.name, kind: 'workspace', role: w.role, repo: 'https://github.com/PerryLink/' + w.name, dir: 'plugins/' + w.name, tier: INFRA.has(w.name) ? 'INF' : 'U', status: 'active', group: '', categories: [], installScope: scope.get(w.name) || 'none', stars: null, displayName: '', displayNameZh: INFRA_ZH.get(w.name) || '', npmName: pkg.name || w.name, localVersion: pkg.version || '', git: null, craft: null, note: w.note });
   seen.add(w.name);
 }
 if (!seen.has('dsh-kit')) {
-  repos.push({ name: 'dsh-kit', pkg: null, kind: 'registry', role: 'infra', repo: 'https://github.com/PerryLink/dsh-kit', dir: 'plugins/dsh-kit', tier: 'INF', status: 'active', group: '生态', categories: [], installScope: 'none', stars: curatedByName.get('dsh-kit')?.star ?? null, displayName: '', displayNameZh: '', npmName: null, localVersion: '', git: null, craft: null });
+  repos.push({ name: 'dsh-kit', pkg: null, kind: 'registry', role: 'infra', repo: 'https://github.com/PerryLink/dsh-kit', dir: 'plugins/dsh-kit', tier: 'INF', status: 'active', group: '生态', categories: [], installScope: 'none', stars: curatedByName.get('dsh-kit')?.star ?? null, displayName: '', displayNameZh: INFRA_ZH.get('dsh-kit') || '', npmName: null, localVersion: '', git: null, craft: null });
 }
 // curated roster entries with no local checkout (e.g. dsh-community-bench)
 for (const r of curated.repos) {
   if (seen.has(r.name)) continue;
   const inTxt = pluginsTxt.has(r.name);
   const inDomain = domainTxt.has(r.name);
-  repos.push({ name: r.name, pkg: r.name, kind: 'plugin', role: r.role || 'plugin', repo: r.github || '', dir: null, tier: 'U', status: r.status || 'active', group: r.group || '', categories: [], installScope: inTxt ? 'mainline-default' : inDomain ? 'domain-opt-in' : 'none', install: { pluginsTxt: inTxt, pluginsDomainTxt: inDomain, familyScope: null }, stars: r.star ?? null, displayName: '', displayNameZh: '', npmName: r.name, localVersion: '', git: null, craft: null, note: 'no local checkout (roster-only entry)' });
+  repos.push({ name: r.name, pkg: r.name, kind: 'plugin', role: r.role || 'plugin', repo: r.github || '', dir: null, tier: 'U', status: r.status || 'active', group: r.group || '', categories: [], installScope: inTxt ? 'mainline-default' : inDomain ? 'domain-opt-in' : 'none', install: { pluginsTxt: inTxt, pluginsDomainTxt: inDomain, familyScope: null }, stars: r.star ?? null, displayName: '', displayNameZh: INFRA_ZH.get(r.name) || '', npmName: r.name, localVersion: '', git: null, craft: null, note: 'no local checkout (roster-only entry)' });
   seen.add(r.name);
 }
 

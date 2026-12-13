@@ -1,6 +1,6 @@
 {
   "schema": "dsh-catalog/1",
-  "generatedAt": "2026-12-13T15:39:07.036Z",
+  "generatedAt": "2026-12-13T15:50:09.669Z",
   "count": 174,
   "plugins": [
     {
@@ -8,11 +8,11 @@
       "repo": "PerryLink/dsh-github-bot",
       "npmName": "dsh-github-bot",
       "displayName": {
-        "zh": "Github Bot",
+        "zh": "GitHub 机器人",
         "en": "Github Bot"
       },
       "summary_en": "GitHub PRs, reviews, issues and CI for DeepSeek Harness: approval-gated write tools, a CI composite action, a polling review bot and a status-check gate.",
-      "summary_zh": "",
+      "summary_zh": "GitHub 机器人（compliance）",
       "tags": [
         "compliance",
         "dsh",
@@ -24,7 +24,9 @@
       ],
       "group": "compliance",
       "groupLabel": "",
-      "aliases": [],
+      "aliases": [
+        "GitHub 机器人"
+      ],
       "status": "active",
       "install": "dsh plugin --profile web add dsh-github-bot",
       "tools": 30,
@@ -36,11 +38,11 @@
       "repo": "PerryLink/dsh-install-audit",
       "npmName": "dsh-install-audit",
       "displayName": {
-        "zh": "Install Audit",
+        "zh": "安装审计",
         "en": "Install Audit"
       },
       "summary_en": "Audit a DeepSeek Harness plugin before install: permissions, install scripts, patch rows and host overrides.",
-      "summary_zh": "",
+      "summary_zh": "安装审计（compliance）",
       "tags": [
         "compliance",
         "dsh",
@@ -50,7 +52,9 @@
       ],
       "group": "compliance",
       "groupLabel": "",
-      "aliases": [],
+      "aliases": [
+        "安装审计"
+      ],
       "status": "active",
       "install": "dsh plugin --profile web add dsh-install-audit",
       "tools": 0,
@@ -62,11 +66,11 @@
       "repo": "PerryLink/dsh-install-ledger",
       "npmName": "dsh-install-ledger",
       "displayName": {
-        "zh": "Install Ledger",
+        "zh": "安装台账",
         "en": "Install Ledger"
       },
       "summary_en": "Install and upgrade provenance ledger for DeepSeek Harness profiles: snapshots, diffs, hash chain and CSV/JSON export.",
-      "summary_zh": "",
+      "summary_zh": "安装台账（compliance）",
       "tags": [
         "compliance",
         "dsh",
@@ -76,7 +80,9 @@
       ],
       "group": "compliance",
       "groupLabel": "",
-      "aliases": [],
+      "aliases": [
+        "安装台账"
+      ],
       "status": "active",
       "install": "dsh plugin --profile web add dsh-install-ledger",
       "tools": 0,
@@ -88,17 +94,19 @@
       "repo": "PerryLink/dsh-plugin-certification",
       "npmName": "@perrylink/dsh-plugin-certification",
       "displayName": {
-        "zh": "Plugin Certification",
+        "zh": "插件认证",
         "en": "Plugin Certification"
       },
       "summary_en": "Community certification registry for DeepSeek Harness plugins: public spec, machine-checkable scoring model, registry data and badges. Data repository - ships no Cordis plugin and is not installable.",
-      "summary_zh": "",
+      "summary_zh": "插件认证（compliance）",
       "tags": [
         "compliance"
       ],
       "group": "compliance",
       "groupLabel": "",
-      "aliases": [],
+      "aliases": [
+        "插件认证"
+      ],
       "status": "active",
       "install": "dsh plugin --profile web add @perrylink/dsh-plugin-certification",
       "tools": 0,
@@ -987,17 +995,19 @@
       "repo": "PerryLink/dsh-family-catalog",
       "npmName": "dsh-family-catalog",
       "displayName": {
-        "zh": "Catalog",
+        "zh": "家族目录",
         "en": "Catalog"
       },
       "summary_en": "DSH Community Market standard catalog source for the PerryLink dsh-* plugin family.",
-      "summary_zh": "",
+      "summary_zh": "家族目录（dev）",
       "tags": [
         "dev"
       ],
       "group": "dev",
       "groupLabel": "",
-      "aliases": [],
+      "aliases": [
+        "家族目录"
+      ],
       "status": "active",
       "install": "dsh plugin --profile web add dsh-family-catalog",
       "tools": 0,
@@ -1009,11 +1019,11 @@
       "repo": "PerryLink/dsh-codemod",
       "npmName": "dsh-codemod",
       "displayName": {
-        "zh": "Codemod",
+        "zh": "代码迁移",
         "en": "Codemod"
       },
       "summary_en": "Plugin-author upgrade skill for DeepSeek Harness: one package, one corridor index - the scanner detects the caller peer band and routes to the matching closed corridor card (0.1.3-alpha.1 -> 0.1.5-rc.",
-      "summary_zh": "",
+      "summary_zh": "代码迁移（dev）",
       "tags": [
         "dev",
         "dsh",
@@ -1025,7 +1035,9 @@
       ],
       "group": "dev",
       "groupLabel": "",
-      "aliases": [],
+      "aliases": [
+        "代码迁移"
+      ],
       "status": "active",
       "install": "dsh plugin --profile web add dsh-codemod",
       "tools": 0,
@@ -1133,11 +1145,11 @@
       "repo": "PerryLink/dsh-plugin-ci",
       "npmName": "dsh-plugin-ci",
       "displayName": {
-        "zh": "Plugin Ci",
+        "zh": "插件 CI",
         "en": "Plugin Ci"
       },
       "summary_en": "Cross-version CI matrix and manifest gate for DeepSeek Harness plugins.",
-      "summary_zh": "",
+      "summary_zh": "插件 CI（dev）",
       "tags": [
         "dev",
         "dsh",
@@ -1146,7 +1158,9 @@
       ],
       "group": "dev",
       "groupLabel": "",
-      "aliases": [],
+      "aliases": [
+        "插件 CI"
+      ],
       "status": "active",
       "install": "dsh plugin --profile web add dsh-plugin-ci",
       "tools": 0,
@@ -1219,22 +1233,24 @@
       "repo": "PerryLink/dsh-plugin-portal",
       "npmName": "dsh-plugin-portal",
       "displayName": {
-        "zh": "Plugin Portal",
+        "zh": "插件门户",
         "en": "Plugin Portal"
       },
       "summary_en": "Zero-dependency static portal for the @perrylink DeepSeek Harness plugin ecosystem",
-      "summary_zh": "",
+      "summary_zh": "插件门户（dev）",
       "tags": [
         "dev"
       ],
       "group": "dev",
       "groupLabel": "",
-      "aliases": [],
+      "aliases": [
+        "插件门户"
+      ],
       "status": "active",
       "install": "dsh plugin --profile web add dsh-plugin-portal",
       "tools": 0,
       "readmeLines": 291,
-      "updatedAt": "2026-12-13T23:02:31+08:00"
+      "updatedAt": "2026-12-13T23:39:17+08:00"
     },
     {
       "id": "dsh-plugin-tools",
@@ -1302,11 +1318,11 @@
       "repo": "PerryLink/dsh-plugin-upgrade-016",
       "npmName": "dsh-plugin-upgrade-016",
       "displayName": {
-        "zh": "Plugin Upgrade 016",
+        "zh": "插件升级 0.16",
         "en": "Plugin Upgrade 016"
       },
       "summary_en": "Plugin-author upgrade skill for DeepSeek Harness: the closed 0.1.5-rc.2 -> 0.1.6-alpha.2 corridor card plus a zero-dependency seam scanner over one five-seam catalog - E1 (agent/created listener throw",
-      "summary_zh": "",
+      "summary_zh": "插件升级 0.16（dev）",
       "tags": [
         "dev",
         "dsh",
@@ -1318,7 +1334,9 @@
       ],
       "group": "dev",
       "groupLabel": "",
-      "aliases": [],
+      "aliases": [
+        "插件升级 0.16"
+      ],
       "status": "active",
       "install": "dsh plugin --profile web add dsh-plugin-upgrade-016",
       "tools": 0,
@@ -1486,60 +1504,29 @@
       "updatedAt": "2026-12-13T22:57:16+08:00"
     },
     {
-      "id": "jevcore",
-      "repo": "PerryLink/jevcore",
-      "npmName": "jevcore-dsh",
-      "displayName": {
-        "zh": "Jev 决策核心",
-        "en": "Jevcore"
-      },
-      "summary_en": "TypeSafe Jev as a first-class Cordis service and three model-visible tools for DeepSeek Harness — offline by default, egress disclosed, never default-on.",
-      "summary_zh": "Jev 决策核心（developer-tools）",
-      "tags": [
-        "dev",
-        "agent",
-        "developer-tools",
-        "jev",
-        "typesafe",
-        "typesafe-ai",
-        "system-one",
-        "decision-model",
-        "cordis"
-      ],
-      "group": "dev",
-      "groupLabel": "developer-tools",
-      "aliases": [
-        "Jev 决策核心",
-        "Jevcore"
-      ],
-      "status": "active",
-      "install": "dsh plugin --profile web add jevcore-dsh",
-      "tools": 4,
-      "readmeLines": 420,
-      "updatedAt": "2026-12-13T23:22:07+08:00"
-    },
-    {
       "id": "dsh-kit",
       "repo": "PerryLink/dsh-kit",
       "npmName": "@perrylink/dsh-kit",
       "displayName": {
-        "zh": "Kit",
+        "zh": "插件工具包",
         "en": "Kit"
       },
       "summary_en": "Market index tooling for the PerryLink DSH plugin roster.",
-      "summary_zh": "",
+      "summary_zh": "插件工具包（生态）",
       "tags": [
         "ecosystem",
         "生态"
       ],
       "group": "ecosystem",
       "groupLabel": "生态",
-      "aliases": [],
+      "aliases": [
+        "插件工具包"
+      ],
       "status": "active",
       "install": "dsh plugin --profile web add @perrylink/dsh-kit",
       "tools": 0,
       "readmeLines": 282,
-      "updatedAt": "2026-12-13T23:02:31+08:00"
+      "updatedAt": "2026-12-13T23:39:16+08:00"
     },
     {
       "id": "dsh-primer",
@@ -2259,11 +2246,11 @@
       "repo": "PerryLink/dsh-clinic",
       "npmName": "dsh-clinic",
       "displayName": {
-        "zh": "Clinic",
+        "zh": "插件医生",
         "en": "Clinic"
       },
       "summary_en": "Zero-dependency static + sandbox smoke detector for DeepSeek Harness (dsh) plugins: package-structure gates (R), cordis contract scans (K), keyless-headless sandbox smoke (D), and ecosystem-listing ch",
-      "summary_zh": "",
+      "summary_zh": "插件医生（legal）",
       "tags": [
         "legal",
         "dsh",
@@ -2275,7 +2262,9 @@
       ],
       "group": "legal",
       "groupLabel": "",
-      "aliases": [],
+      "aliases": [
+        "插件医生"
+      ],
       "status": "active",
       "install": "dsh plugin --profile web add dsh-clinic",
       "tools": 0,
@@ -2346,11 +2335,11 @@
       "repo": "PerryLink/dsh-decision-record",
       "npmName": "dsh-decision-record",
       "displayName": {
-        "zh": "Decision Record",
+        "zh": "决策记录",
         "en": "Decision Record"
       },
       "summary_en": "Turn a DeepSeek Harness session into architecture decision records: decisions, context, alternatives, consequences and evidence.",
-      "summary_zh": "",
+      "summary_zh": "决策记录（legal）",
       "tags": [
         "legal",
         "dsh",
@@ -2360,7 +2349,9 @@
       ],
       "group": "legal",
       "groupLabel": "",
-      "aliases": [],
+      "aliases": [
+        "决策记录"
+      ],
       "status": "active",
       "install": "dsh plugin --profile web add dsh-decision-record",
       "tools": 0,
@@ -3014,15 +3005,63 @@
       "updatedAt": "2026-12-13T23:22:55+08:00"
     },
     {
+      "id": "dsh-next-suite",
+      "repo": "PerryLink/dsh-next-suite",
+      "npmName": "dsh-next-suite",
+      "displayName": {
+        "zh": "下一代套件",
+        "en": "Next Suite"
+      },
+      "summary_en": "",
+      "summary_zh": "下一代套件（other）",
+      "tags": [
+        "other"
+      ],
+      "group": "other",
+      "groupLabel": "",
+      "aliases": [
+        "下一代套件"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-next-suite",
+      "tools": 0,
+      "readmeLines": 108,
+      "updatedAt": "2026-12-13T20:52:07+08:00"
+    },
+    {
+      "id": "dsh-os-suite",
+      "repo": "PerryLink/dsh-os-suite",
+      "npmName": "dsh-os-suite",
+      "displayName": {
+        "zh": "OS 运维套件",
+        "en": "Os Suite"
+      },
+      "summary_en": "",
+      "summary_zh": "OS 运维套件（other）",
+      "tags": [
+        "other"
+      ],
+      "group": "other",
+      "groupLabel": "",
+      "aliases": [
+        "OS 运维套件"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-os-suite",
+      "tools": 0,
+      "readmeLines": 101,
+      "updatedAt": "2026-12-13T20:56:48+08:00"
+    },
+    {
       "id": "dsh-review-lenses",
       "repo": "PerryLink/dsh-review-lenses",
       "npmName": "dsh-review-lenses",
       "displayName": {
-        "zh": "Review Lenses",
+        "zh": "评审透镜",
         "en": "Review Lenses"
       },
       "summary_en": "Review lenses for DeepSeek Harness: SQL migration hazards and leaked secrets, as Host-side ForgeLens filters.",
-      "summary_zh": "",
+      "summary_zh": "评审透镜（other）",
       "tags": [
         "other",
         "dsh",
@@ -3033,7 +3072,9 @@
       ],
       "group": "other",
       "groupLabel": "",
-      "aliases": [],
+      "aliases": [
+        "评审透镜"
+      ],
       "status": "active",
       "install": "dsh plugin --profile web add dsh-review-lenses",
       "tools": 0,
@@ -3045,11 +3086,11 @@
       "repo": "PerryLink/dsh-wechat",
       "npmName": "dsh-wechat",
       "displayName": {
-        "zh": "Wechat",
+        "zh": "微信桥",
         "en": "Wechat"
       },
       "summary_en": "Bridge WeChat (iLink bot) to DeepSeek Harness (DSH)",
-      "summary_zh": "",
+      "summary_zh": "微信桥（other）",
       "tags": [
         "other",
         "wechat",
@@ -3060,7 +3101,9 @@
       ],
       "group": "other",
       "groupLabel": "",
-      "aliases": [],
+      "aliases": [
+        "微信桥"
+      ],
       "status": "active",
       "install": "dsh plugin --profile web add dsh-wechat",
       "tools": 0,
@@ -4013,17 +4056,19 @@
       "repo": "PerryLink/dsh-research-bench",
       "npmName": "dsh-research-bench",
       "displayName": {
-        "zh": "Research Bench",
+        "zh": "研究基准",
         "en": "Research Bench"
       },
       "summary_en": "Open, synthetic, frozen benchmarks for the PerryLink DSH research plugin family: citation verification, claim support, statistical consistency, reproducibility audits, manuscript checks and figure reu",
-      "summary_zh": "",
+      "summary_zh": "研究基准（research）",
       "tags": [
         "research"
       ],
       "group": "research",
       "groupLabel": "",
-      "aliases": [],
+      "aliases": [
+        "研究基准"
+      ],
       "status": "active",
       "install": "dsh plugin --profile web add dsh-research-bench",
       "tools": 0,
@@ -4185,11 +4230,11 @@
       "repo": "PerryLink/dsh-security-pack",
       "npmName": "dsh-security-pack-workspace",
       "displayName": {
-        "zh": "Security Pack",
+        "zh": "安全包",
         "en": "Security Pack"
       },
       "summary_en": "Automated plugin supply-chain security gate for DeepSeek Harness (dsh): eight agent skills in Chinese and English editions teach the audit methodology, and the plugin_vet tool executes the pre-install",
-      "summary_zh": "",
+      "summary_zh": "安全包（research）",
       "tags": [
         "research",
         "dsh",
@@ -4201,7 +4246,9 @@
       ],
       "group": "research",
       "groupLabel": "",
-      "aliases": [],
+      "aliases": [
+        "安全包"
+      ],
       "status": "active",
       "install": "dsh plugin --profile web add dsh-security-pack-workspace",
       "tools": 0,
@@ -4213,11 +4260,11 @@
       "repo": "PerryLink/dsh-skill-pack-security",
       "npmName": "dsh-skill-pack-security",
       "displayName": {
-        "zh": "Skill Pack Security",
+        "zh": "技能安全包",
         "en": "Skill Pack Security"
       },
       "summary_en": "Automated plugin supply-chain security gate for DeepSeek Harness (dsh): eight agent skills in Chinese and English editions teach the audit methodology, and the plugin_vet tool executes the pre-install",
-      "summary_zh": "",
+      "summary_zh": "技能安全包（research）",
       "tags": [
         "research",
         "dsh",
@@ -4229,7 +4276,9 @@
       ],
       "group": "research",
       "groupLabel": "",
-      "aliases": [],
+      "aliases": [
+        "技能安全包"
+      ],
       "status": "active",
       "install": "dsh plugin --profile web add dsh-skill-pack-security",
       "tools": 0,
@@ -5122,37 +5171,6 @@
       "tools": 0,
       "readmeLines": 529,
       "updatedAt": "2026-12-13T23:22:59+08:00"
-    },
-    {
-      "id": "advisers",
-      "repo": "PerryLink/advisers",
-      "npmName": "dsh-advisers",
-      "displayName": {
-        "zh": "幕僚",
-        "en": "Advisers"
-      },
-      "summary_en": "DSH bundle for Advisers: registers the advisers service and the read-only advisers_brief tool.",
-      "summary_zh": "幕僚（workflow）",
-      "tags": [
-        "workflow",
-        "documents",
-        "dsh",
-        "cordis",
-        "advisers",
-        "secretary",
-        "memory"
-      ],
-      "group": "workflow",
-      "groupLabel": "workflow",
-      "aliases": [
-        "幕僚",
-        "Advisers"
-      ],
-      "status": "active",
-      "install": "dsh plugin --profile web add dsh-advisers",
-      "tools": 0,
-      "readmeLines": 290,
-      "updatedAt": "2026-12-13T13:58:37+08:00"
     },
     {
       "id": "dsh-auto-review",

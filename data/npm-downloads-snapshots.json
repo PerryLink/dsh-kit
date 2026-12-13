@@ -1,0 +1,823 @@
+{
+  "schema": 1,
+  "cohort": "dsh-kit/plugins.txt",
+  "endpoint": "https://api.npmjs.org/downloads/point",
+  "unit": "npm downloads per registry window; null = asked and not answered (never a zero)",
+  "windows": {
+    "week": "last 7 complete UTC days",
+    "month": "last 30 complete UTC days"
+  },
+  "snapshots": [
+    {
+      "date": "2026-10-13",
+      "capturedAt": "2026-10-13T14:19:07.184Z",
+      "cohort": "dsh-kit/plugins.txt",
+      "cohortSize": 92,
+      "frozenSize": 5,
+      "cohortSha256": "68abd1bfffbca94c04364a3d20cfa1fee0f72a7b545df059167cd0a807a36ca3",
+      "endpoint": "https://api.npmjs.org/downloads/point",
+      "windows": {
+        "week": {
+          "start": "2026-10-05",
+          "end": "2026-10-11"
+        },
+        "month": {
+          "start": "2026-09-12",
+          "end": "2026-10-11"
+        }
+      },
+      "answered": {
+        "week": 92,
+        "month": 92
+      },
+      "totals": {
+        "week": 109736,
+        "month": 224894
+      },
+      "failures": {
+        "week": [],
+        "month": []
+      },
+      "packages": {
+        "dsh-aqua-input-check": {
+          "week": 844,
+          "month": 844
+        },
+        "dsh-archive-check": {
+          "week": 983,
+          "month": 983
+        },
+        "dsh-bid-ca-precheck": {
+          "week": 1223,
+          "month": 1223
+        },
+        "dsh-bid-qual-check": {
+          "week": 1280,
+          "month": 1280
+        },
+        "dsh-contract-stance": {
+          "week": 1113,
+          "month": 1113
+        },
+        "dsh-customs-doc-check": {
+          "week": 868,
+          "month": 868
+        },
+        "dsh-demurrage-ledger": {
+          "week": 882,
+          "month": 882
+        },
+        "dsh-drill-script-check": {
+          "week": 865,
+          "month": 865
+        },
+        "dsh-eia-guide-check": {
+          "week": 891,
+          "month": 891
+        },
+        "dsh-emergency-plan": {
+          "week": 872,
+          "month": 872
+        },
+        "dsh-essay-rubric-check": {
+          "week": 862,
+          "month": 862
+        },
+        "dsh-evidence-check": {
+          "week": 1130,
+          "month": 1130
+        },
+        "dsh-export-ctl-check": {
+          "week": 1181,
+          "month": 1181
+        },
+        "dsh-fmea-table-check": {
+          "week": 870,
+          "month": 870
+        },
+        "dsh-forecast-penalty": {
+          "week": 965,
+          "month": 965
+        },
+        "dsh-gongwen-flow-check": {
+          "week": 1055,
+          "month": 1055
+        },
+        "dsh-gongwen-word-check": {
+          "week": 1221,
+          "month": 1221
+        },
+        "dsh-guard-plan-qc": {
+          "week": 977,
+          "month": 977
+        },
+        "dsh-hazchem-check": {
+          "week": 1000,
+          "month": 1000
+        },
+        "dsh-hazplan-check": {
+          "week": 1040,
+          "month": 1040
+        },
+        "dsh-hidden-risk-map": {
+          "week": 866,
+          "month": 866
+        },
+        "dsh-hs-classify": {
+          "week": 1231,
+          "month": 1231
+        },
+        "dsh-icd-rule-check": {
+          "week": 1020,
+          "month": 1020
+        },
+        "dsh-lawcite-adapter": {
+          "week": 1069,
+          "month": 1069
+        },
+        "dsh-lc-doc-check": {
+          "week": 1106,
+          "month": 1106
+        },
+        "dsh-learning-gap-check": {
+          "week": 877,
+          "month": 877
+        },
+        "dsh-medrec-qc": {
+          "week": 1037,
+          "month": 1037
+        },
+        "dsh-nsfc-form-check": {
+          "week": 839,
+          "month": 839
+        },
+        "dsh-nurse-record-check": {
+          "week": 1006,
+          "month": 1006
+        },
+        "dsh-origin-rvc-check": {
+          "week": 1067,
+          "month": 1067
+        },
+        "dsh-ota-review-check": {
+          "week": 1011,
+          "month": 1011
+        },
+        "dsh-paper-doc-adapter": {
+          "week": 948,
+          "month": 948
+        },
+        "dsh-permit-report-check": {
+          "week": 877,
+          "month": 877
+        },
+        "dsh-pipeline-check": {
+          "week": 867,
+          "month": 867
+        },
+        "dsh-pleading-draft": {
+          "week": 1210,
+          "month": 1210
+        },
+        "dsh-policy-brief-draft": {
+          "week": 1032,
+          "month": 1032
+        },
+        "dsh-power-loss-split": {
+          "week": 890,
+          "month": 890
+        },
+        "dsh-power-ticket-check": {
+          "week": 969,
+          "month": 969
+        },
+        "dsh-ppap-check": {
+          "week": 889,
+          "month": 889
+        },
+        "dsh-protest-deadline": {
+          "week": 1062,
+          "month": 1062
+        },
+        "dsh-railway-window": {
+          "week": 991,
+          "month": 991
+        },
+        "dsh-repair-order-qc": {
+          "week": 1292,
+          "month": 1292
+        },
+        "dsh-review-reply-check": {
+          "week": 863,
+          "month": 863
+        },
+        "dsh-rulefile-check": {
+          "week": 903,
+          "month": 903
+        },
+        "dsh-safety-brief-check": {
+          "week": 969,
+          "month": 969
+        },
+        "dsh-site-log-check": {
+          "week": 1148,
+          "month": 1148
+        },
+        "dsh-soe-decision-check": {
+          "week": 1310,
+          "month": 1310
+        },
+        "dsh-soilwater-check": {
+          "week": 925,
+          "month": 925
+        },
+        "dsh-sop-sync-check": {
+          "week": 887,
+          "month": 887
+        },
+        "dsh-spc-gbt-adapter": {
+          "week": 918,
+          "month": 918
+        },
+        "dsh-tender-extract": {
+          "week": 1433,
+          "month": 1433
+        },
+        "dsh-tender-matrix": {
+          "week": 1248,
+          "month": 1248
+        },
+        "dsh-warranty-calc": {
+          "week": 1229,
+          "month": 1229
+        },
+        "dsh-auto-review": {
+          "week": 2080,
+          "month": 7111
+        },
+        "dsh-autotier": {
+          "week": 1668,
+          "month": 3950
+        },
+        "dsh-budget": {
+          "week": 1603,
+          "month": 4495
+        },
+        "dsh-cert-mcp": {
+          "week": 1160,
+          "month": 2081
+        },
+        "dsh-checkpoint-rewind": {
+          "week": 1593,
+          "month": 5396
+        },
+        "dsh-claude-move": {
+          "week": 1211,
+          "month": 3576
+        },
+        "dsh-click": {
+          "week": 1524,
+          "month": 4816
+        },
+        "dsh-composer-history": {
+          "week": 1293,
+          "month": 3863
+        },
+        "dsh-data-quality": {
+          "week": 1114,
+          "month": 3801
+        },
+        "dsh-defend": {
+          "week": 1397,
+          "month": 4380
+        },
+        "dsh-doublecheck": {
+          "week": 1947,
+          "month": 5737
+        },
+        "dsh-draw": {
+          "week": 1277,
+          "month": 4093
+        },
+        "dsh-fast": {
+          "week": 814,
+          "month": 3457
+        },
+        "dsh-fund-research": {
+          "week": 1171,
+          "month": 3928
+        },
+        "dsh-industry-research": {
+          "week": 1256,
+          "month": 4406
+        },
+        "dsh-laya": {
+          "week": 344,
+          "month": 1697
+        },
+        "dsh-library": {
+          "week": 1321,
+          "month": 4482
+        },
+        "dsh-local-ai": {
+          "week": 1506,
+          "month": 4356
+        },
+        "dsh-lsp-actions": {
+          "week": 2038,
+          "month": 5796
+        },
+        "dsh-mask": {
+          "week": 1169,
+          "month": 3578
+        },
+        "dsh-mcp-panel": {
+          "week": 2921,
+          "month": 10304
+        },
+        "dsh-memento": {
+          "week": 1700,
+          "month": 5781
+        },
+        "dsh-observe": {
+          "week": 1096,
+          "month": 3969
+        },
+        "dsh-output-styles": {
+          "week": 1290,
+          "month": 3616
+        },
+        "dsh-permission-rules": {
+          "week": 2171,
+          "month": 7355
+        },
+        "dsh-plugin-guide": {
+          "week": 2520,
+          "month": 7578
+        },
+        "dsh-plugin-upgrade": {
+          "week": 914,
+          "month": 2591
+        },
+        "dsh-reach": {
+          "week": 1152,
+          "month": 3374
+        },
+        "dsh-research-report": {
+          "week": 1608,
+          "month": 5125
+        },
+        "dsh-score": {
+          "week": 1125,
+          "month": 3433
+        },
+        "dsh-session-sync": {
+          "week": 1164,
+          "month": 3754
+        },
+        "dsh-talk": {
+          "week": 1412,
+          "month": 4320
+        },
+        "dsh-test-drive": {
+          "week": 872,
+          "month": 2483
+        },
+        "dsh-translate": {
+          "week": 1150,
+          "month": 3575
+        },
+        "@perrylink/dsh-github": {
+          "week": 1661,
+          "month": 4988
+        },
+        "@perrylink/dsh-plugin-doctor": {
+          "week": 2469,
+          "month": 6802
+        },
+        "@perrylink/dsh-plugin-kit": {
+          "week": 907,
+          "month": 1758
+        },
+        "@perrylink/dsh-skill-pack-security-provider": {
+          "week": 884,
+          "month": 2032
+        },
+        "@perrylink/dsh-ticktick": {
+          "week": 1123,
+          "month": 2946
+        }
+      }
+    },
+    {
+      "date": "2026-10-14",
+      "capturedAt": "2026-10-13T17:44:48.232Z",
+      "cohort": "dsh-kit/plugins.txt",
+      "cohortSize": 92,
+      "frozenSize": 5,
+      "cohortSha256": "68abd1bfffbca94c04364a3d20cfa1fee0f72a7b545df059167cd0a807a36ca3",
+      "endpoint": "https://api.npmjs.org/downloads/point",
+      "windows": {
+        "week": {
+          "start": "2026-10-05",
+          "end": "2026-10-11"
+        },
+        "month": {
+          "start": "2026-09-12",
+          "end": "2026-10-11"
+        }
+      },
+      "answered": {
+        "week": 92,
+        "month": 90
+      },
+      "totals": {
+        "week": 109736,
+        "month": 219916
+      },
+      "failures": {
+        "week": [],
+        "month": [
+          {
+            "name": "@perrylink/dsh-skill-pack-security-provider",
+            "error": "HTTP 429"
+          },
+          {
+            "name": "@perrylink/dsh-ticktick",
+            "error": "HTTP 429"
+          }
+        ]
+      },
+      "packages": {
+        "dsh-aqua-input-check": {
+          "week": 844,
+          "month": 844
+        },
+        "dsh-archive-check": {
+          "week": 983,
+          "month": 983
+        },
+        "dsh-bid-ca-precheck": {
+          "week": 1223,
+          "month": 1223
+        },
+        "dsh-bid-qual-check": {
+          "week": 1280,
+          "month": 1280
+        },
+        "dsh-contract-stance": {
+          "week": 1113,
+          "month": 1113
+        },
+        "dsh-customs-doc-check": {
+          "week": 868,
+          "month": 868
+        },
+        "dsh-demurrage-ledger": {
+          "week": 882,
+          "month": 882
+        },
+        "dsh-drill-script-check": {
+          "week": 865,
+          "month": 865
+        },
+        "dsh-eia-guide-check": {
+          "week": 891,
+          "month": 891
+        },
+        "dsh-emergency-plan": {
+          "week": 872,
+          "month": 872
+        },
+        "dsh-essay-rubric-check": {
+          "week": 862,
+          "month": 862
+        },
+        "dsh-evidence-check": {
+          "week": 1130,
+          "month": 1130
+        },
+        "dsh-export-ctl-check": {
+          "week": 1181,
+          "month": 1181
+        },
+        "dsh-fmea-table-check": {
+          "week": 870,
+          "month": 870
+        },
+        "dsh-forecast-penalty": {
+          "week": 965,
+          "month": 965
+        },
+        "dsh-gongwen-flow-check": {
+          "week": 1055,
+          "month": 1055
+        },
+        "dsh-gongwen-word-check": {
+          "week": 1221,
+          "month": 1221
+        },
+        "dsh-guard-plan-qc": {
+          "week": 977,
+          "month": 977
+        },
+        "dsh-hazchem-check": {
+          "week": 1000,
+          "month": 1000
+        },
+        "dsh-hazplan-check": {
+          "week": 1040,
+          "month": 1040
+        },
+        "dsh-hidden-risk-map": {
+          "week": 866,
+          "month": 866
+        },
+        "dsh-hs-classify": {
+          "week": 1231,
+          "month": 1231
+        },
+        "dsh-icd-rule-check": {
+          "week": 1020,
+          "month": 1020
+        },
+        "dsh-lawcite-adapter": {
+          "week": 1069,
+          "month": 1069
+        },
+        "dsh-lc-doc-check": {
+          "week": 1106,
+          "month": 1106
+        },
+        "dsh-learning-gap-check": {
+          "week": 877,
+          "month": 877
+        },
+        "dsh-medrec-qc": {
+          "week": 1037,
+          "month": 1037
+        },
+        "dsh-nsfc-form-check": {
+          "week": 839,
+          "month": 839
+        },
+        "dsh-nurse-record-check": {
+          "week": 1006,
+          "month": 1006
+        },
+        "dsh-origin-rvc-check": {
+          "week": 1067,
+          "month": 1067
+        },
+        "dsh-ota-review-check": {
+          "week": 1011,
+          "month": 1011
+        },
+        "dsh-paper-doc-adapter": {
+          "week": 948,
+          "month": 948
+        },
+        "dsh-permit-report-check": {
+          "week": 877,
+          "month": 877
+        },
+        "dsh-pipeline-check": {
+          "week": 867,
+          "month": 867
+        },
+        "dsh-pleading-draft": {
+          "week": 1210,
+          "month": 1210
+        },
+        "dsh-policy-brief-draft": {
+          "week": 1032,
+          "month": 1032
+        },
+        "dsh-power-loss-split": {
+          "week": 890,
+          "month": 890
+        },
+        "dsh-power-ticket-check": {
+          "week": 969,
+          "month": 969
+        },
+        "dsh-ppap-check": {
+          "week": 889,
+          "month": 889
+        },
+        "dsh-protest-deadline": {
+          "week": 1062,
+          "month": 1062
+        },
+        "dsh-railway-window": {
+          "week": 991,
+          "month": 991
+        },
+        "dsh-repair-order-qc": {
+          "week": 1292,
+          "month": 1292
+        },
+        "dsh-review-reply-check": {
+          "week": 863,
+          "month": 863
+        },
+        "dsh-rulefile-check": {
+          "week": 903,
+          "month": 903
+        },
+        "dsh-safety-brief-check": {
+          "week": 969,
+          "month": 969
+        },
+        "dsh-site-log-check": {
+          "week": 1148,
+          "month": 1148
+        },
+        "dsh-soe-decision-check": {
+          "week": 1310,
+          "month": 1310
+        },
+        "dsh-soilwater-check": {
+          "week": 925,
+          "month": 925
+        },
+        "dsh-sop-sync-check": {
+          "week": 887,
+          "month": 887
+        },
+        "dsh-spc-gbt-adapter": {
+          "week": 918,
+          "month": 918
+        },
+        "dsh-tender-extract": {
+          "week": 1433,
+          "month": 1433
+        },
+        "dsh-tender-matrix": {
+          "week": 1248,
+          "month": 1248
+        },
+        "dsh-warranty-calc": {
+          "week": 1229,
+          "month": 1229
+        },
+        "dsh-auto-review": {
+          "week": 2080,
+          "month": 7111
+        },
+        "dsh-autotier": {
+          "week": 1668,
+          "month": 3950
+        },
+        "dsh-budget": {
+          "week": 1603,
+          "month": 4495
+        },
+        "dsh-cert-mcp": {
+          "week": 1160,
+          "month": 2081
+        },
+        "dsh-checkpoint-rewind": {
+          "week": 1593,
+          "month": 5396
+        },
+        "dsh-claude-move": {
+          "week": 1211,
+          "month": 3576
+        },
+        "dsh-click": {
+          "week": 1524,
+          "month": 4816
+        },
+        "dsh-composer-history": {
+          "week": 1293,
+          "month": 3863
+        },
+        "dsh-data-quality": {
+          "week": 1114,
+          "month": 3801
+        },
+        "dsh-defend": {
+          "week": 1397,
+          "month": 4380
+        },
+        "dsh-doublecheck": {
+          "week": 1947,
+          "month": 5737
+        },
+        "dsh-draw": {
+          "week": 1277,
+          "month": 4093
+        },
+        "dsh-fast": {
+          "week": 814,
+          "month": 3457
+        },
+        "dsh-fund-research": {
+          "week": 1171,
+          "month": 3928
+        },
+        "dsh-industry-research": {
+          "week": 1256,
+          "month": 4406
+        },
+        "dsh-laya": {
+          "week": 344,
+          "month": 1697
+        },
+        "dsh-library": {
+          "week": 1321,
+          "month": 4482
+        },
+        "dsh-local-ai": {
+          "week": 1506,
+          "month": 4356
+        },
+        "dsh-lsp-actions": {
+          "week": 2038,
+          "month": 5796
+        },
+        "dsh-mask": {
+          "week": 1169,
+          "month": 3578
+        },
+        "dsh-mcp-panel": {
+          "week": 2921,
+          "month": 10304
+        },
+        "dsh-memento": {
+          "week": 1700,
+          "month": 5781
+        },
+        "dsh-observe": {
+          "week": 1096,
+          "month": 3969
+        },
+        "dsh-output-styles": {
+          "week": 1290,
+          "month": 3616
+        },
+        "dsh-permission-rules": {
+          "week": 2171,
+          "month": 7355
+        },
+        "dsh-plugin-guide": {
+          "week": 2520,
+          "month": 7578
+        },
+        "dsh-plugin-upgrade": {
+          "week": 914,
+          "month": 2591
+        },
+        "dsh-reach": {
+          "week": 1152,
+          "month": 3374
+        },
+        "dsh-research-report": {
+          "week": 1608,
+          "month": 5125
+        },
+        "dsh-score": {
+          "week": 1125,
+          "month": 3433
+        },
+        "dsh-session-sync": {
+          "week": 1164,
+          "month": 3754
+        },
+        "dsh-talk": {
+          "week": 1412,
+          "month": 4320
+        },
+        "dsh-test-drive": {
+          "week": 872,
+          "month": 2483
+        },
+        "dsh-translate": {
+          "week": 1150,
+          "month": 3575
+        },
+        "@perrylink/dsh-github": {
+          "week": 1661,
+          "month": 4988
+        },
+        "@perrylink/dsh-plugin-doctor": {
+          "week": 2469,
+          "month": 6802
+        },
+        "@perrylink/dsh-plugin-kit": {
+          "week": 907,
+          "month": 1758
+        },
+        "@perrylink/dsh-skill-pack-security-provider": {
+          "week": 884,
+          "month": null
+        },
+        "@perrylink/dsh-ticktick": {
+          "week": 1123,
+          "month": null
+        }
+      }
+    }
+  ]
+}
