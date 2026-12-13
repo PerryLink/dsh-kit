@@ -1,6 +1,6 @@
 {
   "schema": "dsh-catalog/1",
-  "generatedAt": "2026-12-13T11:53:27.271Z",
+  "generatedAt": "2026-12-13T12:18:30.934Z",
   "count": 174,
   "plugins": [
     {
@@ -550,8 +550,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-export-ctl-check",
       "tools": 2,
-      "readmeLines": 460,
-      "updatedAt": "2026-12-13T15:01:56+08:00"
+      "readmeLines": 461,
+      "updatedAt": "2026-12-13T20:06:53+08:00"
     },
     {
       "id": "dsh-forecast-penalty",
@@ -580,8 +580,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-forecast-penalty",
       "tools": 2,
-      "readmeLines": 465,
-      "updatedAt": "2026-12-13T15:58:58+08:00"
+      "readmeLines": 464,
+      "updatedAt": "2026-12-13T20:13:03+08:00"
     },
     {
       "id": "dsh-hs-classify",
@@ -790,8 +790,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-excel-reconcile",
       "tools": 2,
-      "readmeLines": 382,
-      "updatedAt": "2026-12-13T15:01:48+08:00"
+      "readmeLines": 383,
+      "updatedAt": "2026-12-13T20:05:51+08:00"
     },
     {
       "id": "dsh-notebook-capture",
@@ -1060,8 +1060,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-eval-pack",
       "tools": 5,
-      "readmeLines": 432,
-      "updatedAt": "2026-12-13T15:30:47+08:00"
+      "readmeLines": 433,
+      "updatedAt": "2026-12-13T20:07:57+08:00"
     },
     {
       "id": "dsh-locator",
@@ -1234,7 +1234,7 @@
       "install": "dsh plugin --profile web add dsh-plugin-portal",
       "tools": 0,
       "readmeLines": 291,
-      "updatedAt": "2026-12-13T19:05:52+08:00"
+      "updatedAt": "2026-12-13T19:53:41+08:00"
     },
     {
       "id": "dsh-plugin-tools",
@@ -1539,7 +1539,7 @@
       "install": "dsh plugin --profile web add @perrylink/dsh-kit",
       "tools": 0,
       "readmeLines": 282,
-      "updatedAt": "2026-12-13T19:05:51+08:00"
+      "updatedAt": "2026-12-13T19:53:40+08:00"
     },
     {
       "id": "dsh-primer",
@@ -1601,8 +1601,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-ghg",
       "tools": 14,
-      "readmeLines": 458,
-      "updatedAt": "2026-12-13T15:02:21+08:00"
+      "readmeLines": 457,
+      "updatedAt": "2026-12-13T20:15:59+08:00"
     },
     {
       "id": "dsh-ap-three-way",
@@ -1782,8 +1782,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-einvoice",
       "tools": 13,
-      "readmeLines": 459,
-      "updatedAt": "2026-12-13T15:30:25+08:00"
+      "readmeLines": 460,
+      "updatedAt": "2026-12-13T20:07:56+08:00"
     },
     {
       "id": "dsh-finops-suite",
@@ -1811,8 +1811,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-finops-suite",
       "tools": 0,
-      "readmeLines": 468,
-      "updatedAt": "2026-12-13T17:55:39+08:00"
+      "readmeLines": 469,
+      "updatedAt": "2026-12-13T20:07:36+08:00"
     },
     {
       "id": "dsh-invoice-ledger",
@@ -2339,7 +2339,7 @@
       "install": "dsh plugin --profile web add dsh-contract-suite",
       "tools": 0,
       "readmeLines": 449,
-      "updatedAt": "2026-12-13T15:00:29+08:00"
+      "updatedAt": "2026-12-13T20:17:56+08:00"
     },
     {
       "id": "dsh-decision-record",
@@ -2393,8 +2393,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-evidence-check",
       "tools": 2,
-      "readmeLines": 428,
-      "updatedAt": "2026-12-13T15:58:57+08:00"
+      "readmeLines": 429,
+      "updatedAt": "2026-12-13T20:05:20+08:00"
     },
     {
       "id": "dsh-labor-contract",
@@ -2573,8 +2573,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-freight-audit",
       "tools": 9,
-      "readmeLines": 431,
-      "updatedAt": "2026-12-13T15:30:48+08:00"
+      "readmeLines": 430,
+      "updatedAt": "2026-12-13T20:13:46+08:00"
     },
     {
       "id": "dsh-icd-rule-check",
@@ -3188,8 +3188,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-fmea-table-check",
       "tools": 2,
-      "readmeLines": 489,
-      "updatedAt": "2026-12-13T15:02:09+08:00"
+      "readmeLines": 488,
+      "updatedAt": "2026-12-13T20:12:20+08:00"
     },
     {
       "id": "dsh-ota-review-check",
@@ -3547,8 +3547,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-essay-rubric-check",
       "tools": 2,
-      "readmeLines": 450,
-      "updatedAt": "2026-12-13T18:05:00+08:00"
+      "readmeLines": 451,
+      "updatedAt": "2026-12-13T20:07:59+08:00"
     },
     {
       "id": "dsh-fund-research",
@@ -4476,8 +4476,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-emergency-plan",
       "tools": 2,
-      "readmeLines": 490,
-      "updatedAt": "2026-12-13T15:01:21+08:00"
+      "readmeLines": 491,
+      "updatedAt": "2026-12-13T20:07:58+08:00"
     },
     {
       "id": "dsh-hazchem-check",
@@ -4852,8 +4852,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-bid-health-check",
       "tools": 2,
-      "readmeLines": 398,
-      "updatedAt": "2026-12-13T14:59:43+08:00"
+      "readmeLines": 399,
+      "updatedAt": "2026-12-13T20:03:36+08:00"
     },
     {
       "id": "dsh-bid-qual-check",
@@ -4882,8 +4882,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-bid-qual-check",
       "tools": 2,
-      "readmeLines": 452,
-      "updatedAt": "2026-12-13T18:05:33+08:00"
+      "readmeLines": 453,
+      "updatedAt": "2026-12-13T20:03:37+08:00"
     },
     {
       "id": "dsh-contract-stance",
@@ -4912,8 +4912,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-contract-stance",
       "tools": 2,
-      "readmeLines": 448,
-      "updatedAt": "2026-12-13T15:00:26+08:00"
+      "readmeLines": 449,
+      "updatedAt": "2026-12-13T20:03:38+08:00"
     },
     {
       "id": "dsh-protest-deadline",
