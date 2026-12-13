@@ -270,7 +270,7 @@ for (const entry of active) {
     repo: repoSlug(entry),
     npmName,
     displayName: { zh: entry.displayNameZh || displayName(name, entry), en: entry.displayName || displayName(name, entry) },
-    summary_en: description.slice(0, 200),
+    summary_en: (description || entry.displayName || entry.displayNameZh || name).slice(0, 200),
     summary_zh: summaryZh,
     tags: [...new Set([group, ...(entry.categories || []), ...(entry.group ? [entry.group] : []), ...keywords])],
     group,

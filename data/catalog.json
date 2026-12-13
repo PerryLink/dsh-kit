@@ -1,6 +1,6 @@
 {
   "schema": "dsh-catalog/1",
-  "generatedAt": "2026-12-13T15:50:09.669Z",
+  "generatedAt": "2026-12-13T15:51:08.727Z",
   "count": 174,
   "plugins": [
     {
@@ -1250,7 +1250,7 @@
       "install": "dsh plugin --profile web add dsh-plugin-portal",
       "tools": 0,
       "readmeLines": 291,
-      "updatedAt": "2026-12-13T23:39:17+08:00"
+      "updatedAt": "2026-12-13T23:50:26+08:00"
     },
     {
       "id": "dsh-plugin-tools",
@@ -1526,7 +1526,7 @@
       "install": "dsh plugin --profile web add @perrylink/dsh-kit",
       "tools": 0,
       "readmeLines": 282,
-      "updatedAt": "2026-12-13T23:39:16+08:00"
+      "updatedAt": "2026-12-13T23:50:25+08:00"
     },
     {
       "id": "dsh-primer",
@@ -3012,7 +3012,7 @@
         "zh": "下一代套件",
         "en": "Next Suite"
       },
-      "summary_en": "",
+      "summary_en": "下一代套件",
       "summary_zh": "下一代套件（other）",
       "tags": [
         "other"
@@ -3036,7 +3036,7 @@
         "zh": "OS 运维套件",
         "en": "Os Suite"
       },
-      "summary_en": "",
+      "summary_en": "OS 运维套件",
       "summary_zh": "OS 运维套件（other）",
       "tags": [
         "other"
