@@ -1,6 +1,6 @@
 {
   "schema": "dsh-catalog/1",
-  "generatedAt": "2026-12-13T10:07:53.333Z",
+  "generatedAt": "2026-12-13T10:26:31.291Z",
   "count": 174,
   "plugins": [
     {
@@ -979,8 +979,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-talk",
       "tools": 2,
-      "readmeLines": 498,
-      "updatedAt": "2026-12-13T15:09:30+08:00"
+      "readmeLines": 499,
+      "updatedAt": "2026-12-13T18:19:46+08:00"
     },
     {
       "id": "dsh-catalog",
@@ -1234,7 +1234,7 @@
       "install": "dsh plugin --profile web add dsh-plugin-portal",
       "tools": 0,
       "readmeLines": 291,
-      "updatedAt": "2026-12-13T17:32:37+08:00"
+      "updatedAt": "2026-12-13T18:08:07+08:00"
     },
     {
       "id": "dsh-plugin-tools",
@@ -1539,7 +1539,7 @@
       "install": "dsh plugin --profile web add @perrylink/dsh-kit",
       "tools": 0,
       "readmeLines": 282,
-      "updatedAt": "2026-12-13T17:32:35+08:00"
+      "updatedAt": "2026-12-13T18:08:06+08:00"
     },
     {
       "id": "dsh-primer",
@@ -4792,8 +4792,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-session-sync",
       "tools": 0,
-      "readmeLines": 484,
-      "updatedAt": "2026-12-13T17:30:44+08:00"
+      "readmeLines": 485,
+      "updatedAt": "2026-12-13T18:17:26+08:00"
     },
     {
       "id": "dsh-bid-ca-precheck",
@@ -5215,8 +5215,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-permission-rules",
       "tools": 0,
-      "readmeLines": 519,
-      "updatedAt": "2026-12-13T15:05:42+08:00"
+      "readmeLines": 518,
+      "updatedAt": "2026-12-13T18:24:28+08:00"
     },
     {
       "id": "dsh-personal-directive",
@@ -5244,8 +5244,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-personal-directive",
       "tools": 0,
-      "readmeLines": 399,
-      "updatedAt": "2026-12-13T18:04:25+08:00"
+      "readmeLines": 405,
+      "updatedAt": "2026-12-13T18:19:49+08:00"
     }
   ]
 }
