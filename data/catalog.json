@@ -1,37 +1,60 @@
 {
   "schema": "dsh-catalog/1",
-  "generatedAt": "2026-12-13T15:51:08.727Z",
-  "count": 174,
+  "generatedAt": "2026-12-15T10:53:58.690Z",
+  "count": 182,
   "plugins": [
     {
-      "id": "dsh-github-bot",
-      "repo": "PerryLink/dsh-github-bot",
-      "npmName": "dsh-github-bot",
+      "id": "dsh-audit-log",
+      "repo": "PerryLink/dsh-audit-log",
+      "npmName": "dsh-audit-log",
       "displayName": {
-        "zh": "GitHub 机器人",
-        "en": "Github Bot"
+        "zh": "审计日志",
+        "en": "Audit Log"
       },
-      "summary_en": "GitHub PRs, reviews, issues and CI for DeepSeek Harness: approval-gated write tools, a CI composite action, a polling review bot and a status-check gate.",
-      "summary_zh": "GitHub 机器人（compliance）",
+      "summary_en": "Local hash-chained audit log for DeepSeek Harness: tamper-evident append, verify, tail, retention and SIEM-friendly JSONL/JSON export.",
+      "summary_zh": "审计日志（compliance）",
       "tags": [
         "compliance",
         "dsh",
-        "github",
-        "github-actions",
-        "pull-request",
-        "code-review",
-        "ci"
+        "audit-log",
+        "hash-chain",
+        "siem",
+        "retention"
       ],
       "group": "compliance",
       "groupLabel": "",
       "aliases": [
-        "GitHub 机器人"
+        "审计日志"
       ],
       "status": "active",
-      "install": "dsh plugin --profile web add dsh-github-bot",
-      "tools": 30,
-      "readmeLines": 432,
-      "updatedAt": ""
+      "install": "dsh plugin --profile web add dsh-audit-log",
+      "tools": 0,
+      "readmeLines": 233,
+      "updatedAt": "2026-12-14T23:10:53+08:00"
+    },
+    {
+      "id": "dsh-certification",
+      "repo": "PerryLink/dsh-certification",
+      "npmName": "dsh-certification",
+      "displayName": {
+        "zh": "插件认证",
+        "en": "Certification"
+      },
+      "summary_en": "Community attestation registry for DeepSeek Harness plugins: public spec, machine-checkable scoring model, registry data and badges. Data repository - ships no Cordis plugin and is not installable.",
+      "summary_zh": "插件认证（compliance）",
+      "tags": [
+        "compliance"
+      ],
+      "group": "compliance",
+      "groupLabel": "",
+      "aliases": [
+        "插件认证"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-certification",
+      "tools": 0,
+      "readmeLines": 237,
+      "updatedAt": "2026-12-15T18:25:41+08:00"
     },
     {
       "id": "dsh-install-audit",
@@ -59,7 +82,7 @@
       "install": "dsh plugin --profile web add dsh-install-audit",
       "tools": 0,
       "readmeLines": 217,
-      "updatedAt": "2026-12-13T23:13:20+08:00"
+      "updatedAt": "2026-12-15T08:18:15+08:00"
     },
     {
       "id": "dsh-install-ledger",
@@ -87,7 +110,7 @@
       "install": "dsh plugin --profile web add dsh-install-ledger",
       "tools": 0,
       "readmeLines": 199,
-      "updatedAt": "2026-12-13T23:13:20+08:00"
+      "updatedAt": "2026-12-15T08:18:20+08:00"
     },
     {
       "id": "dsh-plugin-certification",
@@ -141,7 +164,7 @@
       "install": "dsh plugin --profile web add dsh-construction-doc-check",
       "tools": 2,
       "readmeLines": 436,
-      "updatedAt": "2026-12-13T19:46:45+08:00"
+      "updatedAt": "2026-12-15T08:59:19+08:00"
     },
     {
       "id": "dsh-eia-guide-check",
@@ -170,8 +193,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-eia-guide-check",
       "tools": 2,
-      "readmeLines": 464,
-      "updatedAt": "2026-12-13T19:50:23+08:00"
+      "readmeLines": 466,
+      "updatedAt": "2026-12-15T08:54:09+08:00"
     },
     {
       "id": "dsh-guard-plan-qc",
@@ -200,8 +223,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-guard-plan-qc",
       "tools": 2,
-      "readmeLines": 463,
-      "updatedAt": "2026-12-13T21:42:16+08:00"
+      "readmeLines": 465,
+      "updatedAt": "2026-12-15T08:55:05+08:00"
     },
     {
       "id": "dsh-hazplan-check",
@@ -229,8 +252,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-hazplan-check",
       "tools": 2,
-      "readmeLines": 485,
-      "updatedAt": "2026-12-13T20:30:41+08:00"
+      "readmeLines": 487,
+      "updatedAt": "2026-12-15T08:55:25+08:00"
     },
     {
       "id": "dsh-ifc-qto",
@@ -260,7 +283,7 @@
       "install": "dsh plugin --profile web add dsh-ifc-qto",
       "tools": 5,
       "readmeLines": 509,
-      "updatedAt": "2026-12-13T20:35:00+08:00"
+      "updatedAt": "2026-12-15T18:31:40+08:00"
     },
     {
       "id": "dsh-permit-report-check",
@@ -290,7 +313,7 @@
       "install": "dsh plugin --profile web add dsh-permit-report-check",
       "tools": 2,
       "readmeLines": 500,
-      "updatedAt": "2026-12-13T21:10:42+08:00"
+      "updatedAt": "2026-12-15T18:52:49+08:00"
     },
     {
       "id": "dsh-progress-payment",
@@ -320,7 +343,7 @@
       "install": "dsh plugin --profile web add dsh-progress-payment",
       "tools": 4,
       "readmeLines": 392,
-      "updatedAt": "2026-12-13T21:24:46+08:00"
+      "updatedAt": "2026-12-15T18:41:54+08:00"
     },
     {
       "id": "dsh-safety-brief-check",
@@ -350,7 +373,7 @@
       "install": "dsh plugin --profile web add dsh-safety-brief-check",
       "tools": 2,
       "readmeLines": 526,
-      "updatedAt": "2026-12-13T21:25:48+08:00"
+      "updatedAt": "2026-12-15T09:02:24+08:00"
     },
     {
       "id": "dsh-safety-ledger-check",
@@ -381,7 +404,7 @@
       "install": "dsh plugin --profile web add dsh-safety-ledger-check",
       "tools": 2,
       "readmeLines": 448,
-      "updatedAt": "2026-12-13T21:25:49+08:00"
+      "updatedAt": "2026-12-15T08:59:26+08:00"
     },
     {
       "id": "dsh-settlement-docs",
@@ -411,7 +434,7 @@
       "install": "dsh plugin --profile web add dsh-settlement-docs",
       "tools": 4,
       "readmeLines": 400,
-      "updatedAt": "2026-12-13T22:44:55+08:00"
+      "updatedAt": "2026-12-15T18:39:22+08:00"
     },
     {
       "id": "dsh-site-log-check",
@@ -441,7 +464,7 @@
       "install": "dsh plugin --profile web add dsh-site-log-check",
       "tools": 2,
       "readmeLines": 520,
-      "updatedAt": "2026-12-13T22:44:56+08:00"
+      "updatedAt": "2026-12-15T09:02:39+08:00"
     },
     {
       "id": "dsh-soilwater-check",
@@ -470,7 +493,7 @@
       "install": "dsh plugin --profile web add dsh-soilwater-check",
       "tools": 2,
       "readmeLines": 485,
-      "updatedAt": "2026-12-13T22:44:58+08:00"
+      "updatedAt": "2026-12-15T09:02:32+08:00"
     },
     {
       "id": "dsh-customs-doc-check",
@@ -498,8 +521,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-customs-doc-check",
       "tools": 2,
-      "readmeLines": 486,
-      "updatedAt": "2026-12-13T21:34:18+08:00"
+      "readmeLines": 488,
+      "updatedAt": "2026-12-15T08:53:55+08:00"
     },
     {
       "id": "dsh-demurrage-ledger",
@@ -528,8 +551,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-demurrage-ledger",
       "tools": 2,
-      "readmeLines": 449,
-      "updatedAt": "2026-12-13T19:50:22+08:00"
+      "readmeLines": 451,
+      "updatedAt": "2026-12-15T08:54:03+08:00"
     },
     {
       "id": "dsh-export-ctl-check",
@@ -558,8 +581,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-export-ctl-check",
       "tools": 2,
-      "readmeLines": 461,
-      "updatedAt": "2026-12-13T20:06:53+08:00"
+      "readmeLines": 463,
+      "updatedAt": "2026-12-15T08:54:39+08:00"
     },
     {
       "id": "dsh-forecast-penalty",
@@ -588,8 +611,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-forecast-penalty",
       "tools": 2,
-      "readmeLines": 464,
-      "updatedAt": "2026-12-13T20:13:03+08:00"
+      "readmeLines": 466,
+      "updatedAt": "2026-12-15T08:54:45+08:00"
     },
     {
       "id": "dsh-hs-classify",
@@ -617,8 +640,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-hs-classify",
       "tools": 2,
-      "readmeLines": 455,
-      "updatedAt": "2026-12-13T21:08:11+08:00"
+      "readmeLines": 457,
+      "updatedAt": "2026-12-15T08:59:49+08:00"
     },
     {
       "id": "dsh-import-customs-check",
@@ -648,7 +671,7 @@
       "install": "dsh plugin --profile web add dsh-import-customs-check",
       "tools": 4,
       "readmeLines": 467,
-      "updatedAt": "2026-12-13T20:35:01+08:00"
+      "updatedAt": "2026-12-15T18:35:58+08:00"
     },
     {
       "id": "dsh-lc-doc-check",
@@ -676,8 +699,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-lc-doc-check",
       "tools": 2,
-      "readmeLines": 514,
-      "updatedAt": "2026-12-13T20:36:06+08:00"
+      "readmeLines": 516,
+      "updatedAt": "2026-12-15T09:00:01+08:00"
     },
     {
       "id": "dsh-origin-rvc-check",
@@ -706,8 +729,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-origin-rvc-check",
       "tools": 2,
-      "readmeLines": 443,
-      "updatedAt": "2026-12-13T21:04:42+08:00"
+      "readmeLines": 445,
+      "updatedAt": "2026-12-15T09:00:26+08:00"
     },
     {
       "id": "dsh-railway-window",
@@ -737,7 +760,7 @@
       "install": "dsh plugin --profile web add dsh-railway-window",
       "tools": 2,
       "readmeLines": 506,
-      "updatedAt": "2026-12-13T21:30:20+08:00"
+      "updatedAt": "2026-12-15T08:59:17+08:00"
     },
     {
       "id": "dsh-dataset-card",
@@ -768,7 +791,7 @@
       "install": "dsh plugin --profile web add dsh-dataset-card",
       "tools": 6,
       "readmeLines": 245,
-      "updatedAt": "2026-12-13T22:24:36+08:00"
+      "updatedAt": "2026-12-15T08:33:16+08:00"
     },
     {
       "id": "dsh-excel-reconcile",
@@ -799,7 +822,7 @@
       "install": "dsh plugin --profile web add dsh-excel-reconcile",
       "tools": 2,
       "readmeLines": 383,
-      "updatedAt": "2026-12-13T20:05:51+08:00"
+      "updatedAt": "2026-12-15T18:38:44+08:00"
     },
     {
       "id": "dsh-notebook-capture",
@@ -829,7 +852,7 @@
       "install": "dsh plugin --profile web add dsh-notebook-capture",
       "tools": 6,
       "readmeLines": 241,
-      "updatedAt": "2026-12-13T22:23:57+08:00"
+      "updatedAt": "2026-12-15T08:39:28+08:00"
     },
     {
       "id": "dsh-pim-lint",
@@ -860,7 +883,7 @@
       "install": "dsh plugin --profile web add dsh-pim-lint",
       "tools": 5,
       "readmeLines": 427,
-      "updatedAt": "2026-12-13T21:05:10+08:00"
+      "updatedAt": "2026-12-15T18:50:02+08:00"
     },
     {
       "id": "dsh-store-replenish",
@@ -890,8 +913,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-store-replenish",
       "tools": 4,
-      "readmeLines": 475,
-      "updatedAt": "2026-12-13T22:47:49+08:00"
+      "readmeLines": 476,
+      "updatedAt": "2026-12-15T18:38:35+08:00"
     },
     {
       "id": "dsh-table-ingest",
@@ -922,7 +945,7 @@
       "install": "dsh plugin --profile web add dsh-table-ingest",
       "tools": 2,
       "readmeLines": 512,
-      "updatedAt": "2026-12-13T22:47:50+08:00"
+      "updatedAt": "2026-12-15T18:40:30+08:00"
     },
     {
       "id": "dsh-click",
@@ -955,7 +978,7 @@
       "install": "dsh plugin --profile web add dsh-click",
       "tools": 10,
       "readmeLines": 466,
-      "updatedAt": "2026-12-13T15:00:07+08:00"
+      "updatedAt": "2026-12-15T18:48:38+08:00"
     },
     {
       "id": "dsh-talk",
@@ -988,7 +1011,7 @@
       "install": "dsh plugin --profile web add dsh-talk",
       "tools": 2,
       "readmeLines": 499,
-      "updatedAt": "2026-12-13T21:42:55+08:00"
+      "updatedAt": "2026-12-15T08:21:57+08:00"
     },
     {
       "id": "dsh-catalog",
@@ -1012,20 +1035,54 @@
       "install": "dsh plugin --profile web add dsh-family-catalog",
       "tools": 0,
       "readmeLines": 302,
-      "updatedAt": "2026-12-13T16:31:48+08:00"
+      "updatedAt": "2026-12-15T18:41:15+08:00"
+    },
+    {
+      "id": "dsh-clinic",
+      "repo": "PerryLink/dsh-clinic",
+      "npmName": "dsh-clinic",
+      "displayName": {
+        "zh": "插件医生",
+        "en": "Clinic"
+      },
+      "summary_en": "Zero-dependency static + sandbox smoke detector for DeepSeek Harness (dsh) plugins: package-structure gates (R), cordis contract scans (K), keyless-headless sandbox smoke (D), and ecosystem-listing ch",
+      "summary_zh": "插件医生（生态）",
+      "tags": [
+        "dev",
+        "生态",
+        "dsh",
+        "cordis",
+        "plugin",
+        "doctor",
+        "lint",
+        "verification"
+      ],
+      "group": "dev",
+      "groupLabel": "生态",
+      "aliases": [
+        "插件医生",
+        "Clinic"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-clinic",
+      "tools": 0,
+      "readmeLines": 588,
+      "updatedAt": "2026-12-15T08:07:07+08:00"
     },
     {
       "id": "dsh-codemod",
       "repo": "PerryLink/dsh-codemod",
       "npmName": "dsh-codemod",
       "displayName": {
-        "zh": "代码迁移",
+        "zh": "插件升级技能",
         "en": "Codemod"
       },
       "summary_en": "Plugin-author upgrade skill for DeepSeek Harness: one package, one corridor index - the scanner detects the caller peer band and routes to the matching closed corridor card (0.1.3-alpha.1 -> 0.1.5-rc.",
-      "summary_zh": "代码迁移（dev）",
+      "summary_zh": "插件升级技能（生态）",
       "tags": [
         "dev",
+        "knowledge",
+        "生态",
         "dsh",
         "deepseek",
         "cordis",
@@ -1034,15 +1091,16 @@
         "skill"
       ],
       "group": "dev",
-      "groupLabel": "",
+      "groupLabel": "生态",
       "aliases": [
-        "代码迁移"
+        "插件升级技能",
+        "Codemod"
       ],
       "status": "active",
       "install": "dsh plugin --profile web add dsh-codemod",
       "tools": 0,
-      "readmeLines": 406,
-      "updatedAt": ""
+      "readmeLines": 415,
+      "updatedAt": "2026-12-15T08:19:48+08:00"
     },
     {
       "id": "dsh-eval-pack",
@@ -1073,7 +1131,7 @@
       "install": "dsh plugin --profile web add dsh-eval-pack",
       "tools": 5,
       "readmeLines": 433,
-      "updatedAt": "2026-12-13T20:07:57+08:00"
+      "updatedAt": "2026-12-15T18:45:06+08:00"
     },
     {
       "id": "dsh-locator",
@@ -1105,8 +1163,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-locator",
       "tools": 33,
-      "readmeLines": 354,
-      "updatedAt": "2026-12-13T15:07:35+08:00"
+      "readmeLines": 356,
+      "updatedAt": "2026-12-15T18:21:13+08:00"
     },
     {
       "id": "dsh-observe",
@@ -1138,7 +1196,7 @@
       "install": "dsh plugin --profile web add dsh-observe",
       "tools": 0,
       "readmeLines": 465,
-      "updatedAt": "2026-12-13T23:17:02+08:00"
+      "updatedAt": "2026-12-15T18:50:57+08:00"
     },
     {
       "id": "dsh-plugin-ci",
@@ -1193,8 +1251,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-plugin-dev",
       "tools": 0,
-      "readmeLines": 364,
-      "updatedAt": "2026-12-13T22:57:13+08:00"
+      "readmeLines": 366,
+      "updatedAt": "2026-12-14T00:24:36+08:00"
     },
     {
       "id": "dsh-plugin-guide",
@@ -1226,7 +1284,7 @@
       "install": "dsh plugin --profile web add dsh-plugin-guide",
       "tools": 0,
       "readmeLines": 404,
-      "updatedAt": "2026-12-13T22:58:14+08:00"
+      "updatedAt": "2026-12-15T18:44:03+08:00"
     },
     {
       "id": "dsh-plugin-portal",
@@ -1250,7 +1308,7 @@
       "install": "dsh plugin --profile web add dsh-plugin-portal",
       "tools": 0,
       "readmeLines": 291,
-      "updatedAt": "2026-12-13T23:50:26+08:00"
+      "updatedAt": "2026-12-15T18:41:35+08:00"
     },
     {
       "id": "dsh-plugin-tools",
@@ -1373,7 +1431,7 @@
       "install": "dsh plugin --profile web add dsh-policy-ledger",
       "tools": 9,
       "readmeLines": 428,
-      "updatedAt": "2026-12-13T21:28:51+08:00"
+      "updatedAt": "2026-12-15T18:20:11+08:00"
     },
     {
       "id": "dsh-provider-params",
@@ -1405,7 +1463,68 @@
       "install": "dsh plugin --profile web add dsh-provider-params",
       "tools": 5,
       "readmeLines": 453,
-      "updatedAt": "2026-12-13T21:24:46+08:00"
+      "updatedAt": "2026-12-15T08:49:03+08:00"
+    },
+    {
+      "id": "dsh-review-inbox",
+      "repo": "PerryLink/dsh-review-inbox",
+      "npmName": "dsh-review-inbox",
+      "displayName": {
+        "zh": "复核收件箱",
+        "en": "Review Inbox"
+      },
+      "summary_en": "Narrow local human-exception inbox for DeepSeek Harness auto-review fallbacks and permission-rule asks: add, list, show and resolve items without storing raw tool arguments.",
+      "summary_zh": "复核收件箱（dev）",
+      "tags": [
+        "dev",
+        "dsh",
+        "review-inbox",
+        "auto-review",
+        "permission-rules",
+        "human-in-the-loop",
+        "exception-queue"
+      ],
+      "group": "dev",
+      "groupLabel": "",
+      "aliases": [
+        "复核收件箱"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-review-inbox",
+      "tools": 0,
+      "readmeLines": 462,
+      "updatedAt": "2026-12-14T23:48:39+08:00"
+    },
+    {
+      "id": "dsh-scaffold",
+      "repo": "PerryLink/dsh-scaffold",
+      "npmName": "dsh-scaffold",
+      "displayName": {
+        "zh": "插件工具包",
+        "en": "Scaffold"
+      },
+      "summary_en": "Shared zero-runtime-dependency toolkit for PerryLink DSH plugins: a pluggable Provider registry seam, fail-closed approval and adaptive session-event gates, mechanical verify scripts, shared sanitize/",
+      "summary_zh": "插件工具包（dev）",
+      "tags": [
+        "dev",
+        "dsh",
+        "deepseek",
+        "cordis",
+        "perrylink",
+        "provider",
+        "seam"
+      ],
+      "group": "dev",
+      "groupLabel": "dev",
+      "aliases": [
+        "插件工具包",
+        "Scaffold"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-scaffold",
+      "tools": 0,
+      "readmeLines": 415,
+      "updatedAt": "2026-12-15T18:46:26+08:00"
     },
     {
       "id": "dsh-score",
@@ -1437,7 +1556,7 @@
       "install": "dsh plugin --profile web add dsh-score",
       "tools": 4,
       "readmeLines": 540,
-      "updatedAt": "2026-12-13T22:30:44+08:00"
+      "updatedAt": "2026-12-15T08:18:17+08:00"
     },
     {
       "id": "dsh-test-drive",
@@ -1469,7 +1588,7 @@
       "install": "dsh plugin --profile web add dsh-test-drive",
       "tools": 3,
       "readmeLines": 528,
-      "updatedAt": "2026-12-13T22:42:48+08:00"
+      "updatedAt": "2026-12-15T08:30:04+08:00"
     },
     {
       "id": "dsh-test-kit",
@@ -1500,8 +1619,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add @perrylink/dsh-test-kit",
       "tools": 0,
-      "readmeLines": 482,
-      "updatedAt": "2026-12-13T22:57:16+08:00"
+      "readmeLines": 485,
+      "updatedAt": "2026-12-14T00:24:44+08:00"
     },
     {
       "id": "dsh-kit",
@@ -1526,7 +1645,7 @@
       "install": "dsh plugin --profile web add @perrylink/dsh-kit",
       "tools": 0,
       "readmeLines": 282,
-      "updatedAt": "2026-12-13T23:50:25+08:00"
+      "updatedAt": "2026-12-13T23:51:23+08:00"
     },
     {
       "id": "dsh-primer",
@@ -1558,8 +1677,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-primer",
       "tools": 0,
-      "readmeLines": 504,
-      "updatedAt": "2026-12-13T18:44:32+08:00"
+      "readmeLines": 506,
+      "updatedAt": "2026-12-15T18:27:57+08:00"
     },
     {
       "id": "dsh-ghg",
@@ -1589,7 +1708,7 @@
       "install": "dsh plugin --profile web add dsh-ghg",
       "tools": 14,
       "readmeLines": 457,
-      "updatedAt": "2026-12-13T20:15:59+08:00"
+      "updatedAt": "2026-12-15T18:48:03+08:00"
     },
     {
       "id": "dsh-ap-three-way",
@@ -1618,8 +1737,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-ap-three-way",
       "tools": 7,
-      "readmeLines": 397,
-      "updatedAt": "2026-12-13T19:51:14+08:00"
+      "readmeLines": 400,
+      "updatedAt": "2026-12-15T18:52:10+08:00"
     },
     {
       "id": "dsh-ar-aging",
@@ -1649,7 +1768,7 @@
       "install": "dsh plugin --profile web add dsh-ar-aging",
       "tools": 4,
       "readmeLines": 410,
-      "updatedAt": "2026-12-13T19:32:51+08:00"
+      "updatedAt": "2026-12-15T18:32:52+08:00"
     },
     {
       "id": "dsh-ar-collection",
@@ -1678,8 +1797,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-ar-collection",
       "tools": 4,
-      "readmeLines": 416,
-      "updatedAt": "2026-12-13T19:51:14+08:00"
+      "readmeLines": 418,
+      "updatedAt": "2026-12-15T18:33:49+08:00"
     },
     {
       "id": "dsh-attendance-check",
@@ -1710,7 +1829,7 @@
       "install": "dsh plugin --profile web add dsh-attendance-check",
       "tools": 4,
       "readmeLines": 409,
-      "updatedAt": "2026-12-13T19:51:14+08:00"
+      "updatedAt": "2026-12-15T18:27:58+08:00"
     },
     {
       "id": "dsh-bankrec",
@@ -1740,7 +1859,7 @@
       "install": "dsh plugin --profile web add dsh-bankrec",
       "tools": 10,
       "readmeLines": 382,
-      "updatedAt": "2026-12-13T21:08:11+08:00"
+      "updatedAt": "2026-12-15T18:46:25+08:00"
     },
     {
       "id": "dsh-einvoice",
@@ -1770,7 +1889,7 @@
       "install": "dsh plugin --profile web add dsh-einvoice",
       "tools": 13,
       "readmeLines": 460,
-      "updatedAt": "2026-12-13T20:07:56+08:00"
+      "updatedAt": "2026-12-15T18:49:00+08:00"
     },
     {
       "id": "dsh-finops-suite",
@@ -1799,7 +1918,7 @@
       "install": "dsh plugin --profile web add dsh-finops-suite",
       "tools": 0,
       "readmeLines": 469,
-      "updatedAt": "2026-12-13T20:07:36+08:00"
+      "updatedAt": "2026-12-15T18:50:26+08:00"
     },
     {
       "id": "dsh-invoice-ledger",
@@ -1830,7 +1949,7 @@
       "install": "dsh plugin --profile web add dsh-invoice-ledger",
       "tools": 2,
       "readmeLines": 428,
-      "updatedAt": "2026-12-13T20:35:02+08:00"
+      "updatedAt": "2026-12-15T18:45:50+08:00"
     },
     {
       "id": "dsh-payroll-audit",
@@ -1858,8 +1977,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-payroll-audit",
       "tools": 2,
-      "readmeLines": 413,
-      "updatedAt": "2026-12-13T21:10:41+08:00"
+      "readmeLines": 414,
+      "updatedAt": "2026-12-15T18:37:26+08:00"
     },
     {
       "id": "dsh-rfq-compare",
@@ -1890,7 +2009,7 @@
       "install": "dsh plugin --profile web add dsh-rfq-compare",
       "tools": 4,
       "readmeLines": 457,
-      "updatedAt": "2026-12-13T21:25:47+08:00"
+      "updatedAt": "2026-12-15T18:37:39+08:00"
     },
     {
       "id": "dsh-travel-recon",
@@ -1920,7 +2039,7 @@
       "install": "dsh plugin --profile web add dsh-travel-recon",
       "tools": 8,
       "readmeLines": 465,
-      "updatedAt": "2026-12-13T22:49:12+08:00"
+      "updatedAt": "2026-12-15T18:49:31+08:00"
     },
     {
       "id": "dsh-soe-decision-check",
@@ -1950,7 +2069,7 @@
       "install": "dsh plugin --profile web add dsh-soe-decision-check",
       "tools": 2,
       "readmeLines": 486,
-      "updatedAt": "2026-12-13T22:44:57+08:00"
+      "updatedAt": "2026-12-15T08:59:19+08:00"
     },
     {
       "id": "dsh-sop-sync-check",
@@ -1980,7 +2099,7 @@
       "install": "dsh plugin --profile web add dsh-sop-sync-check",
       "tools": 2,
       "readmeLines": 447,
-      "updatedAt": "2026-12-13T22:47:49+08:00"
+      "updatedAt": "2026-12-15T09:02:47+08:00"
     },
     {
       "id": "dsh-dida",
@@ -2012,7 +2131,7 @@
       "install": "dsh plugin --profile web add dsh-dida",
       "tools": 12,
       "readmeLines": 501,
-      "updatedAt": "2026-12-13T17:51:49+08:00"
+      "updatedAt": "2026-12-15T08:38:42+08:00"
     },
     {
       "id": "dsh-github",
@@ -2043,7 +2162,39 @@
       "install": "dsh plugin --profile web add @perrylink/dsh-github",
       "tools": 18,
       "readmeLines": 512,
-      "updatedAt": "2026-12-09T20:52:17+08:00"
+      "updatedAt": "2026-12-15T18:29:13+08:00"
+    },
+    {
+      "id": "dsh-github-bot",
+      "repo": "PerryLink/dsh-github-bot",
+      "npmName": "dsh-github-bot",
+      "displayName": {
+        "zh": "GitHub 集成",
+        "en": "GitHub Bot"
+      },
+      "summary_en": "GitHub PRs, reviews, issues and CI for DeepSeek Harness: approval-gated write tools, a CI composite action, a polling review bot and a status-check gate.",
+      "summary_zh": "GitHub 集成（集成）",
+      "tags": [
+        "integration",
+        "集成",
+        "dsh",
+        "github",
+        "github-actions",
+        "pull-request",
+        "code-review",
+        "ci"
+      ],
+      "group": "integration",
+      "groupLabel": "集成",
+      "aliases": [
+        "GitHub 集成",
+        "GitHub Bot"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-github-bot",
+      "tools": 30,
+      "readmeLines": 552,
+      "updatedAt": "2026-12-15T08:21:46+08:00"
     },
     {
       "id": "dsh-laya",
@@ -2076,7 +2227,7 @@
       "install": "dsh plugin --profile web add dsh-laya",
       "tools": 0,
       "readmeLines": 416,
-      "updatedAt": "2026-12-13T23:17:08+08:00"
+      "updatedAt": "2026-12-15T18:18:35+08:00"
     },
     {
       "id": "dsh-local-ai",
@@ -2108,8 +2259,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-local-ai",
       "tools": 10,
-      "readmeLines": 495,
-      "updatedAt": "2026-12-13T22:24:37+08:00"
+      "readmeLines": 497,
+      "updatedAt": "2026-12-15T08:05:57+08:00"
     },
     {
       "id": "dsh-lsp-actions",
@@ -2142,7 +2293,7 @@
       "install": "dsh plugin --profile web add dsh-lsp-actions",
       "tools": 16,
       "readmeLines": 542,
-      "updatedAt": "2026-12-13T21:58:25+08:00"
+      "updatedAt": "2026-12-15T08:14:42+08:00"
     },
     {
       "id": "dsh-mcp-panel",
@@ -2174,7 +2325,7 @@
       "install": "dsh plugin --profile web add dsh-mcp-panel",
       "tools": 2,
       "readmeLines": 465,
-      "updatedAt": "2026-12-13T18:45:14+08:00"
+      "updatedAt": "2026-12-15T08:09:51+08:00"
     },
     {
       "id": "dsh-phocinae",
@@ -2205,8 +2356,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-phocinae",
       "tools": 0,
-      "readmeLines": 476,
-      "updatedAt": "2026-12-13T23:17:07+08:00"
+      "readmeLines": 478,
+      "updatedAt": "2026-12-15T18:52:16+08:00"
     },
     {
       "id": "dsh-phone-inbox",
@@ -2239,37 +2390,7 @@
       "install": "dsh plugin --profile web add dsh-phone-inbox",
       "tools": 4,
       "readmeLines": 468,
-      "updatedAt": "2026-12-13T21:58:25+08:00"
-    },
-    {
-      "id": "dsh-clinic",
-      "repo": "PerryLink/dsh-clinic",
-      "npmName": "dsh-clinic",
-      "displayName": {
-        "zh": "插件医生",
-        "en": "Clinic"
-      },
-      "summary_en": "Zero-dependency static + sandbox smoke detector for DeepSeek Harness (dsh) plugins: package-structure gates (R), cordis contract scans (K), keyless-headless sandbox smoke (D), and ecosystem-listing ch",
-      "summary_zh": "插件医生（legal）",
-      "tags": [
-        "legal",
-        "dsh",
-        "cordis",
-        "plugin",
-        "doctor",
-        "lint",
-        "verification"
-      ],
-      "group": "legal",
-      "groupLabel": "",
-      "aliases": [
-        "插件医生"
-      ],
-      "status": "active",
-      "install": "dsh plugin --profile web add dsh-clinic",
-      "tools": 0,
-      "readmeLines": 562,
-      "updatedAt": ""
+      "updatedAt": "2026-12-15T08:46:29+08:00"
     },
     {
       "id": "dsh-contract-renewal",
@@ -2298,8 +2419,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-contract-renewal",
       "tools": 4,
-      "readmeLines": 443,
-      "updatedAt": "2026-12-13T19:46:48+08:00"
+      "readmeLines": 444,
+      "updatedAt": "2026-12-15T18:28:00+08:00"
     },
     {
       "id": "dsh-contract-suite",
@@ -2328,7 +2449,7 @@
       "install": "dsh plugin --profile web add dsh-contract-suite",
       "tools": 0,
       "readmeLines": 455,
-      "updatedAt": "2026-12-13T22:58:12+08:00"
+      "updatedAt": "2026-12-15T18:49:29+08:00"
     },
     {
       "id": "dsh-decision-record",
@@ -2356,7 +2477,7 @@
       "install": "dsh plugin --profile web add dsh-decision-record",
       "tools": 0,
       "readmeLines": 195,
-      "updatedAt": "2026-12-13T23:36:08+08:00"
+      "updatedAt": "2026-12-15T08:18:29+08:00"
     },
     {
       "id": "dsh-evidence-check",
@@ -2384,8 +2505,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-evidence-check",
       "tools": 2,
-      "readmeLines": 429,
-      "updatedAt": "2026-12-13T20:05:20+08:00"
+      "readmeLines": 431,
+      "updatedAt": "2026-12-15T08:54:32+08:00"
     },
     {
       "id": "dsh-labor-contract",
@@ -2416,7 +2537,7 @@
       "install": "dsh plugin --profile web add dsh-labor-contract",
       "tools": 4,
       "readmeLines": 459,
-      "updatedAt": "2026-12-13T20:35:05+08:00"
+      "updatedAt": "2026-12-15T18:36:50+08:00"
     },
     {
       "id": "dsh-lawcite-adapter",
@@ -2444,8 +2565,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-lawcite-adapter",
       "tools": 2,
-      "readmeLines": 471,
-      "updatedAt": "2026-12-13T21:34:19+08:00"
+      "readmeLines": 473,
+      "updatedAt": "2026-12-15T08:58:15+08:00"
     },
     {
       "id": "dsh-legal-clause",
@@ -2475,7 +2596,7 @@
       "install": "dsh plugin --profile web add dsh-legal-clause",
       "tools": 8,
       "readmeLines": 479,
-      "updatedAt": "2026-12-13T20:36:06+08:00"
+      "updatedAt": "2026-12-15T18:42:51+08:00"
     },
     {
       "id": "dsh-legal-intake",
@@ -2485,7 +2606,7 @@
         "zh": "法务需求收件",
         "en": "Legal request intake"
       },
-      "summary_en": "Legal request intake from EML, thread dedupe and ledger export.",
+      "summary_en": "Legal request intake from EML, Message-ID dedupe and ledger export.",
       "summary_zh": "法务需求收件（legal）",
       "tags": [
         "legal",
@@ -2505,7 +2626,7 @@
       "install": "dsh plugin --profile web add dsh-legal-intake",
       "tools": 5,
       "readmeLines": 493,
-      "updatedAt": "2026-12-13T21:08:11+08:00"
+      "updatedAt": "2026-12-15T18:51:13+08:00"
     },
     {
       "id": "dsh-pleading-draft",
@@ -2535,7 +2656,7 @@
       "install": "dsh plugin --profile web add dsh-pleading-draft",
       "tools": 2,
       "readmeLines": 462,
-      "updatedAt": "2026-12-13T21:42:14+08:00"
+      "updatedAt": "2026-12-15T09:00:52+08:00"
     },
     {
       "id": "dsh-freight-audit",
@@ -2564,8 +2685,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-freight-audit",
       "tools": 9,
-      "readmeLines": 430,
-      "updatedAt": "2026-12-13T20:13:46+08:00"
+      "readmeLines": 433,
+      "updatedAt": "2026-12-15T18:52:47+08:00"
     },
     {
       "id": "dsh-icd-rule-check",
@@ -2594,8 +2715,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-icd-rule-check",
       "tools": 2,
-      "readmeLines": 450,
-      "updatedAt": "2026-12-13T21:34:19+08:00"
+      "readmeLines": 452,
+      "updatedAt": "2026-12-15T08:56:08+08:00"
     },
     {
       "id": "dsh-medrec-qc",
@@ -2623,8 +2744,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-medrec-qc",
       "tools": 2,
-      "readmeLines": 538,
-      "updatedAt": "2026-12-13T21:08:12+08:00"
+      "readmeLines": 541,
+      "updatedAt": "2026-12-15T09:00:13+08:00"
     },
     {
       "id": "dsh-nurse-record-check",
@@ -2653,8 +2774,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-nurse-record-check",
       "tools": 2,
-      "readmeLines": 499,
-      "updatedAt": "2026-12-13T21:04:41+08:00"
+      "readmeLines": 501,
+      "updatedAt": "2026-12-15T09:00:20+08:00"
     },
     {
       "id": "dsh-fast",
@@ -2687,7 +2808,7 @@
       "install": "dsh plugin --profile web add dsh-fast",
       "tools": 2,
       "readmeLines": 447,
-      "updatedAt": "2026-12-13T22:07:32+08:00"
+      "updatedAt": "2026-12-15T07:54:41+08:00"
     },
     {
       "id": "dsh-archive-check",
@@ -2716,8 +2837,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-archive-check",
       "tools": 2,
-      "readmeLines": 459,
-      "updatedAt": "2026-12-13T19:49:21+08:00"
+      "readmeLines": 461,
+      "updatedAt": "2026-12-15T08:53:31+08:00"
     },
     {
       "id": "dsh-doc-anchor",
@@ -2748,8 +2869,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-doc-anchor",
       "tools": 6,
-      "readmeLines": 277,
-      "updatedAt": "2026-12-13T22:02:10+08:00"
+      "readmeLines": 280,
+      "updatedAt": "2026-12-15T18:48:31+08:00"
     },
     {
       "id": "dsh-docx-redline",
@@ -2781,7 +2902,7 @@
       "install": "dsh plugin --profile web add dsh-docx-redline",
       "tools": 7,
       "readmeLines": 459,
-      "updatedAt": "2026-12-13T21:28:46+08:00"
+      "updatedAt": "2026-12-15T18:34:53+08:00"
     },
     {
       "id": "dsh-gongwen-flow-check",
@@ -2810,8 +2931,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-gongwen-flow-check",
       "tools": 2,
-      "readmeLines": 441,
-      "updatedAt": "2026-12-13T20:28:23+08:00"
+      "readmeLines": 443,
+      "updatedAt": "2026-12-15T08:54:57+08:00"
     },
     {
       "id": "dsh-gongwen-word-check",
@@ -2840,8 +2961,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-gongwen-word-check",
       "tools": 2,
-      "readmeLines": 511,
-      "updatedAt": "2026-12-13T20:28:23+08:00"
+      "readmeLines": 513,
+      "updatedAt": "2026-12-15T08:55:13+08:00"
     },
     {
       "id": "dsh-manuscript-check",
@@ -2873,7 +2994,7 @@
       "install": "dsh plugin --profile web add dsh-manuscript-check",
       "tools": 6,
       "readmeLines": 265,
-      "updatedAt": "2026-12-13T22:23:56+08:00"
+      "updatedAt": "2026-12-15T08:17:05+08:00"
     },
     {
       "id": "dsh-param-repair",
@@ -2906,7 +3027,7 @@
       "install": "dsh plugin --profile web add dsh-param-repair",
       "tools": 0,
       "readmeLines": 449,
-      "updatedAt": "2026-12-13T23:22:58+08:00"
+      "updatedAt": "2026-12-15T08:05:38+08:00"
     },
     {
       "id": "dsh-pdf-table",
@@ -2937,8 +3058,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-pdf-table",
       "tools": 4,
-      "readmeLines": 474,
-      "updatedAt": "2026-12-13T21:10:41+08:00"
+      "readmeLines": 477,
+      "updatedAt": "2026-12-15T18:46:09+08:00"
     },
     {
       "id": "dsh-response-letter",
@@ -2969,7 +3090,7 @@
       "install": "dsh plugin --profile web add dsh-response-letter",
       "tools": 6,
       "readmeLines": 231,
-      "updatedAt": "2026-12-13T22:28:05+08:00"
+      "updatedAt": "2026-12-15T08:01:36+08:00"
     },
     {
       "id": "dsh-translate",
@@ -3002,7 +3123,7 @@
       "install": "dsh plugin --profile web add dsh-translate",
       "tools": 0,
       "readmeLines": 258,
-      "updatedAt": "2026-12-13T23:22:55+08:00"
+      "updatedAt": "2026-12-15T08:42:34+08:00"
     },
     {
       "id": "dsh-next-suite",
@@ -3026,7 +3147,7 @@
       "install": "dsh plugin --profile web add dsh-next-suite",
       "tools": 0,
       "readmeLines": 108,
-      "updatedAt": "2026-12-13T20:52:07+08:00"
+      "updatedAt": "2026-12-15T18:39:13+08:00"
     },
     {
       "id": "dsh-os-suite",
@@ -3050,7 +3171,7 @@
       "install": "dsh plugin --profile web add dsh-os-suite",
       "tools": 0,
       "readmeLines": 101,
-      "updatedAt": "2026-12-13T20:56:48+08:00"
+      "updatedAt": "2026-12-15T18:36:50+08:00"
     },
     {
       "id": "dsh-review-lenses",
@@ -3078,8 +3199,35 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-review-lenses",
       "tools": 0,
-      "readmeLines": 181,
-      "updatedAt": "2026-12-13T23:13:20+08:00"
+      "readmeLines": 189,
+      "updatedAt": "2026-12-15T08:18:24+08:00"
+    },
+    {
+      "id": "dsh-sanctions",
+      "repo": "PerryLink/dsh-sanctions",
+      "npmName": "dsh-sanctions",
+      "displayName": {
+        "zh": "Sanctions",
+        "en": "Sanctions"
+      },
+      "summary_en": "制裁/受限清单名称预检（用户提供清单；离线归一化匹配与误报复核提示，仅作名称筛查预检，不构成合规结论）",
+      "summary_zh": "制裁/受限清单名称预检（用户提供清单；离线归一化匹配与误报复核提示，仅作名称筛查预检，不构成合规结论）",
+      "tags": [
+        "other",
+        "dsh",
+        "sanctions",
+        "screening",
+        "name-matching",
+        "compliance"
+      ],
+      "group": "other",
+      "groupLabel": "",
+      "aliases": [],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-sanctions",
+      "tools": 0,
+      "readmeLines": 251,
+      "updatedAt": "2026-12-14T23:11:16+08:00"
     },
     {
       "id": "dsh-wechat",
@@ -3136,7 +3284,7 @@
       "install": "dsh plugin --profile web add dsh-check-pack",
       "tools": 0,
       "readmeLines": 438,
-      "updatedAt": "2026-12-13T22:58:13+08:00"
+      "updatedAt": "2026-12-15T08:33:49+08:00"
     },
     {
       "id": "dsh-data-quality",
@@ -3169,7 +3317,7 @@
       "install": "dsh plugin --profile web add dsh-data-quality",
       "tools": 8,
       "readmeLines": 504,
-      "updatedAt": "2026-12-13T22:07:32+08:00"
+      "updatedAt": "2026-12-15T08:33:36+08:00"
     },
     {
       "id": "dsh-doublecheck",
@@ -3201,8 +3349,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-doublecheck",
       "tools": 6,
-      "readmeLines": 593,
-      "updatedAt": "2026-12-13T22:02:15+08:00"
+      "readmeLines": 597,
+      "updatedAt": "2026-12-15T08:38:42+08:00"
     },
     {
       "id": "dsh-fmea-table-check",
@@ -3231,8 +3379,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-fmea-table-check",
       "tools": 2,
-      "readmeLines": 488,
-      "updatedAt": "2026-12-13T20:12:20+08:00"
+      "readmeLines": 490,
+      "updatedAt": "2026-12-15T08:54:51+08:00"
     },
     {
       "id": "dsh-ota-review-check",
@@ -3261,8 +3409,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-ota-review-check",
       "tools": 2,
-      "readmeLines": 470,
-      "updatedAt": "2026-12-13T21:04:44+08:00"
+      "readmeLines": 472,
+      "updatedAt": "2026-12-15T09:00:33+08:00"
     },
     {
       "id": "dsh-pipeline-check",
@@ -3291,7 +3439,7 @@
       "install": "dsh plugin --profile web add dsh-pipeline-check",
       "tools": 2,
       "readmeLines": 468,
-      "updatedAt": "2026-12-13T21:05:12+08:00"
+      "updatedAt": "2026-12-15T09:00:42+08:00"
     },
     {
       "id": "dsh-ppap-check",
@@ -3320,7 +3468,7 @@
       "install": "dsh plugin --profile web add dsh-ppap-check",
       "tools": 2,
       "readmeLines": 462,
-      "updatedAt": "2026-12-13T21:24:45+08:00"
+      "updatedAt": "2026-12-15T09:01:31+08:00"
     },
     {
       "id": "dsh-qms-capa",
@@ -3351,7 +3499,7 @@
       "install": "dsh plugin --profile web add dsh-qms-capa",
       "tools": 8,
       "readmeLines": 476,
-      "updatedAt": "2026-12-13T21:30:20+08:00"
+      "updatedAt": "2026-12-15T18:30:34+08:00"
     },
     {
       "id": "dsh-repair-order-qc",
@@ -3381,7 +3529,7 @@
       "install": "dsh plugin --profile web add dsh-repair-order-qc",
       "tools": 2,
       "readmeLines": 512,
-      "updatedAt": "2026-12-13T21:30:21+08:00"
+      "updatedAt": "2026-12-15T08:59:32+08:00"
     },
     {
       "id": "dsh-review-reply-check",
@@ -3410,8 +3558,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-review-reply-check",
       "tools": 2,
-      "readmeLines": 469,
-      "updatedAt": "2026-12-13T21:30:21+08:00"
+      "readmeLines": 472,
+      "updatedAt": "2026-12-15T18:28:14+08:00"
     },
     {
       "id": "dsh-spc-gbt-adapter",
@@ -3441,7 +3589,7 @@
       "install": "dsh plugin --profile web add dsh-spc-gbt-adapter",
       "tools": 2,
       "readmeLines": 464,
-      "updatedAt": "2026-12-13T22:47:49+08:00"
+      "updatedAt": "2026-12-15T08:59:44+08:00"
     },
     {
       "id": "dsh-warranty-calc",
@@ -3471,7 +3619,7 @@
       "install": "dsh plugin --profile web add dsh-warranty-calc",
       "tools": 2,
       "readmeLines": 478,
-      "updatedAt": "2026-12-13T23:22:54+08:00"
+      "updatedAt": "2026-12-15T09:03:08+08:00"
     },
     {
       "id": "dsh-cite-verify",
@@ -3500,8 +3648,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-cite-verify",
       "tools": 10,
-      "readmeLines": 352,
-      "updatedAt": "2026-12-13T22:02:06+08:00"
+      "readmeLines": 354,
+      "updatedAt": "2026-12-15T08:01:01+08:00"
     },
     {
       "id": "dsh-claim-check",
@@ -3531,7 +3679,7 @@
       "install": "dsh plugin --profile web add @perrylink/dsh-claim-check",
       "tools": 6,
       "readmeLines": 325,
-      "updatedAt": "2026-12-13T22:24:36+08:00"
+      "updatedAt": "2026-12-15T08:04:23+08:00"
     },
     {
       "id": "dsh-dmp",
@@ -3561,7 +3709,7 @@
       "install": "dsh plugin --profile web add dsh-dmp",
       "tools": 6,
       "readmeLines": 252,
-      "updatedAt": "2026-12-13T22:07:32+08:00"
+      "updatedAt": "2026-12-15T08:29:17+08:00"
     },
     {
       "id": "dsh-essay-rubric-check",
@@ -3591,7 +3739,67 @@
       "install": "dsh plugin --profile web add dsh-essay-rubric-check",
       "tools": 2,
       "readmeLines": 451,
-      "updatedAt": "2026-12-13T20:07:59+08:00"
+      "updatedAt": "2026-12-15T18:43:30+08:00"
+    },
+    {
+      "id": "dsh-famling",
+      "repo": "PerryLink/dsh-famling",
+      "npmName": "dsh-famling",
+      "displayName": {
+        "zh": "像素桌宠",
+        "en": "Famling"
+      },
+      "summary_en": "Famling mini pet in the DSH sidebar footer: Tinglan / Ragdoll cat / Golden Retriever pixel animations with a minimal zero-button UI, a right-click / Shift+F10 hierarchical menu, region-aware interacti",
+      "summary_zh": "像素桌宠（interface）",
+      "tags": [
+        "research",
+        "interface",
+        "dsh",
+        "famling",
+        "desktop-pet",
+        "tinglan"
+      ],
+      "group": "research",
+      "groupLabel": "interface",
+      "aliases": [
+        "像素桌宠",
+        "Famling"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-famling",
+      "tools": 0,
+      "readmeLines": 73,
+      "updatedAt": "2026-12-15T18:49:36+08:00"
+    },
+    {
+      "id": "dsh-fin-statement",
+      "repo": "PerryLink/dsh-fin-statement",
+      "npmName": "dsh-fin-statement",
+      "displayName": {
+        "zh": "三表勾稽",
+        "en": "Fin Statement"
+      },
+      "summary_en": "Deterministic three-statement tie-out and workpaper for DeepSeek Harness: balance sheet, income statement and cash flow arithmetic checks, multi-period cash continuity and optional retained-earnings r",
+      "summary_zh": "三表勾稽（research）",
+      "tags": [
+        "research",
+        "dsh",
+        "financial-statements",
+        "tie-out",
+        "workpaper",
+        "accounting",
+        "balance-sheet"
+      ],
+      "group": "research",
+      "groupLabel": "",
+      "aliases": [
+        "三表勾稽"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-fin-statement",
+      "tools": 0,
+      "readmeLines": 259,
+      "updatedAt": "2026-12-14T23:11:04+08:00"
     },
     {
       "id": "dsh-fund-research",
@@ -3624,7 +3832,7 @@
       "install": "dsh plugin --profile web add dsh-fund-research",
       "tools": 4,
       "readmeLines": 461,
-      "updatedAt": "2026-12-13T22:05:11+08:00"
+      "updatedAt": "2026-12-15T08:02:39+08:00"
     },
     {
       "id": "dsh-grant-cn",
@@ -3654,7 +3862,7 @@
       "install": "dsh plugin --profile web add dsh-grant-cn",
       "tools": 6,
       "readmeLines": 235,
-      "updatedAt": "2026-12-13T22:05:12+08:00"
+      "updatedAt": "2026-12-15T08:20:42+08:00"
     },
     {
       "id": "dsh-image-integrity",
@@ -3684,7 +3892,7 @@
       "install": "dsh plugin --profile web add dsh-image-integrity",
       "tools": 6,
       "readmeLines": 247,
-      "updatedAt": "2026-12-13T22:05:13+08:00"
+      "updatedAt": "2026-12-15T08:45:40+08:00"
     },
     {
       "id": "dsh-industry-research",
@@ -3716,7 +3924,35 @@
       "install": "dsh plugin --profile web add dsh-industry-research",
       "tools": 8,
       "readmeLines": 484,
-      "updatedAt": "2026-12-13T22:24:37+08:00"
+      "updatedAt": "2026-12-15T08:12:37+08:00"
+    },
+    {
+      "id": "dsh-insurance-claim",
+      "repo": "PerryLink/dsh-insurance-claim",
+      "npmName": "dsh-insurance-claim",
+      "displayName": {
+        "zh": "Insurance Claim",
+        "en": "Insurance Claim"
+      },
+      "summary_en": "医保结算清单/DRG-DIP 算术与一致性核对工具：核对逐项金额、总额、可选政策字段与 DRG 测算，输出核对底稿与差异清单（仅算术提示，不做分组或临床判断）。",
+      "summary_zh": "医保结算清单/DRG-DIP 算术与一致性核对工具：核对逐项金额、总额、可选政策字段与 DRG 测算，输出核对底稿与差异清单（仅算术提示，不做分组或临床判断）。",
+      "tags": [
+        "research",
+        "dsh",
+        "insurance-claim",
+        "medical-insurance",
+        "drg",
+        "dip",
+        "settlement"
+      ],
+      "group": "research",
+      "groupLabel": "",
+      "aliases": [],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-insurance-claim",
+      "tools": 0,
+      "readmeLines": 253,
+      "updatedAt": "2026-12-14T23:11:08+08:00"
     },
     {
       "id": "dsh-irb",
@@ -3746,7 +3982,7 @@
       "install": "dsh plugin --profile web add dsh-irb",
       "tools": 6,
       "readmeLines": 245,
-      "updatedAt": "2026-12-13T22:05:13+08:00"
+      "updatedAt": "2026-12-15T08:26:26+08:00"
     },
     {
       "id": "dsh-learning-gap-check",
@@ -3775,8 +4011,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-learning-gap-check",
       "tools": 2,
-      "readmeLines": 505,
-      "updatedAt": "2026-12-13T20:36:06+08:00"
+      "readmeLines": 507,
+      "updatedAt": "2026-12-15T09:00:07+08:00"
     },
     {
       "id": "dsh-library",
@@ -3809,7 +4045,7 @@
       "install": "dsh plugin --profile web add dsh-library",
       "tools": 7,
       "readmeLines": 438,
-      "updatedAt": "2026-12-13T21:58:24+08:00"
+      "updatedAt": "2026-12-15T08:10:40+08:00"
     },
     {
       "id": "dsh-lit-harvest",
@@ -3839,7 +4075,7 @@
       "install": "dsh plugin --profile web add dsh-lit-harvest",
       "tools": 8,
       "readmeLines": 255,
-      "updatedAt": "2026-12-13T22:02:11+08:00"
+      "updatedAt": "2026-12-15T08:35:03+08:00"
     },
     {
       "id": "dsh-lit-watch",
@@ -3868,7 +4104,7 @@
       "install": "dsh plugin --profile web add dsh-lit-watch",
       "tools": 6,
       "readmeLines": 243,
-      "updatedAt": "2026-12-13T22:07:33+08:00"
+      "updatedAt": "2026-12-15T08:42:56+08:00"
     },
     {
       "id": "dsh-meta-analysis",
@@ -3898,7 +4134,7 @@
       "install": "dsh plugin --profile web add dsh-meta-analysis",
       "tools": 6,
       "readmeLines": 263,
-      "updatedAt": "2026-12-13T22:23:56+08:00"
+      "updatedAt": "2026-12-15T18:26:20+08:00"
     },
     {
       "id": "dsh-nsfc-form-check",
@@ -3928,7 +4164,7 @@
       "install": "dsh plugin --profile web add dsh-nsfc-form-check",
       "tools": 2,
       "readmeLines": 493,
-      "updatedAt": "2026-12-13T21:04:38+08:00"
+      "updatedAt": "2026-12-15T18:44:45+08:00"
     },
     {
       "id": "dsh-paper-doc-adapter",
@@ -3958,7 +4194,7 @@
       "install": "dsh plugin --profile web add dsh-paper-doc-adapter",
       "tools": 2,
       "readmeLines": 475,
-      "updatedAt": "2026-12-13T21:10:40+08:00"
+      "updatedAt": "2026-12-15T18:32:17+08:00"
     },
     {
       "id": "dsh-policy-brief-draft",
@@ -3989,7 +4225,7 @@
       "install": "dsh plugin --profile web add dsh-policy-brief-draft",
       "tools": 2,
       "readmeLines": 443,
-      "updatedAt": "2026-12-13T21:05:13+08:00"
+      "updatedAt": "2026-12-15T09:00:47+08:00"
     },
     {
       "id": "dsh-rep-mcp",
@@ -4018,8 +4254,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-rep-mcp",
       "tools": 0,
-      "readmeLines": 229,
-      "updatedAt": "2026-12-13T16:14:37+08:00"
+      "readmeLines": 231,
+      "updatedAt": "2026-12-14T00:24:39+08:00"
     },
     {
       "id": "dsh-repro-audit",
@@ -4049,7 +4285,7 @@
       "install": "dsh plugin --profile web add dsh-repro-audit",
       "tools": 6,
       "readmeLines": 294,
-      "updatedAt": "2026-12-13T22:23:57+08:00"
+      "updatedAt": "2026-12-15T08:42:08+08:00"
     },
     {
       "id": "dsh-research-bench",
@@ -4072,8 +4308,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-research-bench",
       "tools": 0,
-      "readmeLines": 298,
-      "updatedAt": "2026-12-13T16:14:40+08:00"
+      "readmeLines": 300,
+      "updatedAt": "2026-12-14T00:24:41+08:00"
     },
     {
       "id": "dsh-research-core",
@@ -4102,8 +4338,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add @perrylink/dsh-research-core",
       "tools": 0,
-      "readmeLines": 391,
-      "updatedAt": "2026-12-13T23:21:57+08:00"
+      "readmeLines": 393,
+      "updatedAt": "2026-12-15T08:16:22+08:00"
     },
     {
       "id": "dsh-research-report",
@@ -4134,8 +4370,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-research-report",
       "tools": 8,
-      "readmeLines": 485,
-      "updatedAt": "2026-12-13T22:28:00+08:00"
+      "readmeLines": 487,
+      "updatedAt": "2026-12-15T18:48:14+08:00"
     },
     {
       "id": "dsh-research-skills",
@@ -4163,8 +4399,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-research-skills",
       "tools": 0,
-      "readmeLines": 203,
-      "updatedAt": "2026-12-13T23:21:53+08:00"
+      "readmeLines": 204,
+      "updatedAt": "2026-12-15T18:49:06+08:00"
     },
     {
       "id": "dsh-research-suite",
@@ -4192,8 +4428,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add @perrylink/dsh-research-suite",
       "tools": 2,
-      "readmeLines": 237,
-      "updatedAt": "2026-12-13T22:58:14+08:00"
+      "readmeLines": 239,
+      "updatedAt": "2026-12-15T08:26:25+08:00"
     },
     {
       "id": "dsh-retraction-watch",
@@ -4223,37 +4459,7 @@
       "install": "dsh plugin --profile web add dsh-retraction-watch",
       "tools": 6,
       "readmeLines": 247,
-      "updatedAt": "2026-12-13T22:28:13+08:00"
-    },
-    {
-      "id": "dsh-security-pack",
-      "repo": "PerryLink/dsh-security-pack",
-      "npmName": "dsh-security-pack-workspace",
-      "displayName": {
-        "zh": "安全包",
-        "en": "Security Pack"
-      },
-      "summary_en": "Automated plugin supply-chain security gate for DeepSeek Harness (dsh): eight agent skills in Chinese and English editions teach the audit methodology, and the plugin_vet tool executes the pre-install",
-      "summary_zh": "安全包（research）",
-      "tags": [
-        "research",
-        "dsh",
-        "skill-pack",
-        "skills",
-        "security",
-        "security-audit",
-        "supply-chain"
-      ],
-      "group": "research",
-      "groupLabel": "",
-      "aliases": [
-        "安全包"
-      ],
-      "status": "active",
-      "install": "dsh plugin --profile web add dsh-security-pack-workspace",
-      "tools": 0,
-      "readmeLines": 419,
-      "updatedAt": ""
+      "updatedAt": "2026-12-15T08:16:57+08:00"
     },
     {
       "id": "dsh-skill-pack-security",
@@ -4283,7 +4489,7 @@
       "install": "dsh plugin --profile web add dsh-skill-pack-security",
       "tools": 0,
       "readmeLines": 523,
-      "updatedAt": "2026-12-09T21:30:52+08:00"
+      "updatedAt": "2026-12-15T18:34:01+08:00"
     },
     {
       "id": "dsh-source-cnki",
@@ -4313,7 +4519,7 @@
       "install": "dsh plugin --profile web add dsh-source-cnki",
       "tools": 6,
       "readmeLines": 241,
-      "updatedAt": "2026-12-13T22:28:03+08:00"
+      "updatedAt": "2026-12-15T08:26:43+08:00"
     },
     {
       "id": "dsh-sr-ledger",
@@ -4342,8 +4548,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-sr-ledger",
       "tools": 8,
-      "readmeLines": 248,
-      "updatedAt": "2026-12-13T22:28:03+08:00"
+      "readmeLines": 252,
+      "updatedAt": "2026-12-15T08:31:58+08:00"
     },
     {
       "id": "dsh-statcheck",
@@ -4373,7 +4579,7 @@
       "install": "dsh plugin --profile web add dsh-statcheck",
       "tools": 6,
       "readmeLines": 252,
-      "updatedAt": "2026-12-13T22:28:04+08:00"
+      "updatedAt": "2026-12-15T08:10:17+08:00"
     },
     {
       "id": "dsh-zotero-bridge",
@@ -4402,7 +4608,7 @@
       "install": "dsh plugin --profile web add dsh-zotero-bridge",
       "tools": 8,
       "readmeLines": 246,
-      "updatedAt": "2026-12-13T21:58:25+08:00"
+      "updatedAt": "2026-12-15T08:21:02+08:00"
     },
     {
       "id": "dsh-aqua-input-check",
@@ -4432,8 +4638,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-aqua-input-check",
       "tools": 2,
-      "readmeLines": 452,
-      "updatedAt": "2026-12-13T19:32:40+08:00"
+      "readmeLines": 456,
+      "updatedAt": "2026-12-15T18:53:44+08:00"
     },
     {
       "id": "dsh-canteen-retention-check",
@@ -4463,8 +4669,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-canteen-retention-check",
       "tools": 2,
-      "readmeLines": 503,
-      "updatedAt": "2026-12-13T19:46:45+08:00"
+      "readmeLines": 505,
+      "updatedAt": "2026-12-15T09:03:21+08:00"
     },
     {
       "id": "dsh-drill-script-check",
@@ -4494,8 +4700,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-drill-script-check",
       "tools": 2,
-      "readmeLines": 470,
-      "updatedAt": "2026-12-13T19:50:22+08:00"
+      "readmeLines": 472,
+      "updatedAt": "2026-12-15T08:54:15+08:00"
     },
     {
       "id": "dsh-emergency-plan",
@@ -4525,8 +4731,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-emergency-plan",
       "tools": 2,
-      "readmeLines": 491,
-      "updatedAt": "2026-12-13T21:42:15+08:00"
+      "readmeLines": 493,
+      "updatedAt": "2026-12-15T08:54:22+08:00"
     },
     {
       "id": "dsh-hazchem-check",
@@ -4555,8 +4761,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-hazchem-check",
       "tools": 2,
-      "readmeLines": 460,
-      "updatedAt": "2026-12-13T21:42:16+08:00"
+      "readmeLines": 462,
+      "updatedAt": "2026-12-15T08:55:18+08:00"
     },
     {
       "id": "dsh-hidden-risk-map",
@@ -4587,8 +4793,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-hidden-risk-map",
       "tools": 2,
-      "readmeLines": 473,
-      "updatedAt": "2026-12-13T20:30:41+08:00"
+      "readmeLines": 475,
+      "updatedAt": "2026-12-15T08:55:31+08:00"
     },
     {
       "id": "dsh-mask",
@@ -4621,7 +4827,7 @@
       "install": "dsh plugin --profile web add dsh-mask",
       "tools": 0,
       "readmeLines": 452,
-      "updatedAt": "2026-12-13T23:13:26+08:00"
+      "updatedAt": "2026-12-15T07:49:57+08:00"
     },
     {
       "id": "dsh-power-loss-split",
@@ -4653,7 +4859,7 @@
       "install": "dsh plugin --profile web add dsh-power-loss-split",
       "tools": 2,
       "readmeLines": 484,
-      "updatedAt": "2026-12-13T21:28:52+08:00"
+      "updatedAt": "2026-12-15T09:00:58+08:00"
     },
     {
       "id": "dsh-power-ticket-check",
@@ -4683,8 +4889,40 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-power-ticket-check",
       "tools": 2,
-      "readmeLines": 488,
-      "updatedAt": "2026-12-13T21:28:53+08:00"
+      "readmeLines": 489,
+      "updatedAt": "2026-12-15T09:01:26+08:00"
+    },
+    {
+      "id": "dsh-security-pack",
+      "repo": "PerryLink/dsh-security-pack",
+      "npmName": "dsh-security-pack-workspace",
+      "displayName": {
+        "zh": "安全技能包",
+        "en": "Security Pack"
+      },
+      "summary_en": "Automated plugin supply-chain security gate for DeepSeek Harness (dsh): eight agent skills in Chinese and English editions teach the audit methodology, and the plugin_vet tool executes the pre-install",
+      "summary_zh": "安全技能包（安全）",
+      "tags": [
+        "security",
+        "agent",
+        "安全",
+        "dsh",
+        "skill-pack",
+        "skills",
+        "security-audit",
+        "supply-chain"
+      ],
+      "group": "security",
+      "groupLabel": "安全",
+      "aliases": [
+        "安全技能包",
+        "Security Pack"
+      ],
+      "status": "active",
+      "install": "dsh plugin --profile web add dsh-security-pack-workspace",
+      "tools": 0,
+      "readmeLines": 547,
+      "updatedAt": "2026-12-15T08:17:59+08:00"
     },
     {
       "id": "dsh-sherlock",
@@ -4714,8 +4952,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-sherlock",
       "tools": 0,
-      "readmeLines": 378,
-      "updatedAt": "2026-12-13T23:22:02+08:00"
+      "readmeLines": 380,
+      "updatedAt": "2026-12-15T08:45:47+08:00"
     },
     {
       "id": "dsh-checkpoint-rewind",
@@ -4747,7 +4985,7 @@
       "install": "dsh plugin --profile web add dsh-checkpoint-rewind",
       "tools": 0,
       "readmeLines": 575,
-      "updatedAt": "2026-12-13T18:50:56+08:00"
+      "updatedAt": "2026-12-15T08:23:30+08:00"
     },
     {
       "id": "dsh-composer-history",
@@ -4778,8 +5016,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-composer-history",
       "tools": 0,
-      "readmeLines": 578,
-      "updatedAt": "2026-12-13T17:51:51+08:00"
+      "readmeLines": 580,
+      "updatedAt": "2026-12-15T18:53:07+08:00"
     },
     {
       "id": "dsh-memento",
@@ -4811,7 +5049,7 @@
       "install": "dsh plugin --profile web add dsh-memento",
       "tools": 0,
       "readmeLines": 586,
-      "updatedAt": "2026-12-13T19:11:45+08:00"
+      "updatedAt": "2026-12-15T08:06:02+08:00"
     },
     {
       "id": "dsh-session-sync",
@@ -4842,7 +5080,7 @@
       "install": "dsh plugin --profile web add dsh-session-sync",
       "tools": 0,
       "readmeLines": 491,
-      "updatedAt": "2026-12-13T23:17:01+08:00"
+      "updatedAt": "2026-12-15T18:47:09+08:00"
     },
     {
       "id": "dsh-bid-ca-precheck",
@@ -4871,8 +5109,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-bid-ca-precheck",
       "tools": 2,
-      "readmeLines": 491,
-      "updatedAt": "2026-12-13T19:46:42+08:00"
+      "readmeLines": 493,
+      "updatedAt": "2026-12-15T08:53:38+08:00"
     },
     {
       "id": "dsh-bid-health-check",
@@ -4902,7 +5140,7 @@
       "install": "dsh plugin --profile web add dsh-bid-health-check",
       "tools": 2,
       "readmeLines": 399,
-      "updatedAt": "2026-12-13T20:03:36+08:00"
+      "updatedAt": "2026-12-15T09:03:16+08:00"
     },
     {
       "id": "dsh-bid-qual-check",
@@ -4931,8 +5169,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-bid-qual-check",
       "tools": 2,
-      "readmeLines": 453,
-      "updatedAt": "2026-12-13T20:03:37+08:00"
+      "readmeLines": 455,
+      "updatedAt": "2026-12-15T08:53:43+08:00"
     },
     {
       "id": "dsh-contract-stance",
@@ -4961,8 +5199,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-contract-stance",
       "tools": 2,
-      "readmeLines": 449,
-      "updatedAt": "2026-12-13T20:03:38+08:00"
+      "readmeLines": 451,
+      "updatedAt": "2026-12-15T08:53:49+08:00"
     },
     {
       "id": "dsh-protest-deadline",
@@ -4992,7 +5230,7 @@
       "install": "dsh plugin --profile web add dsh-protest-deadline",
       "tools": 2,
       "readmeLines": 480,
-      "updatedAt": "2026-12-13T21:24:45+08:00"
+      "updatedAt": "2026-12-15T09:02:11+08:00"
     },
     {
       "id": "dsh-rulefile-check",
@@ -5021,7 +5259,7 @@
       "install": "dsh plugin --profile web add dsh-rulefile-check",
       "tools": 2,
       "readmeLines": 448,
-      "updatedAt": "2026-12-13T21:34:20+08:00"
+      "updatedAt": "2026-12-15T09:02:18+08:00"
     },
     {
       "id": "dsh-tender-extract",
@@ -5050,7 +5288,7 @@
       "install": "dsh plugin --profile web add dsh-tender-extract",
       "tools": 2,
       "readmeLines": 446,
-      "updatedAt": "2026-12-13T22:49:11+08:00"
+      "updatedAt": "2026-12-15T09:02:54+08:00"
     },
     {
       "id": "dsh-tender-matrix",
@@ -5079,7 +5317,7 @@
       "install": "dsh plugin --profile web add dsh-tender-matrix",
       "tools": 2,
       "readmeLines": 483,
-      "updatedAt": "2026-12-13T22:49:14+08:00"
+      "updatedAt": "2026-12-15T09:03:01+08:00"
     },
     {
       "id": "dsh-tender-requirements",
@@ -5109,7 +5347,7 @@
       "install": "dsh plugin --profile web add dsh-tender-requirements",
       "tools": 2,
       "readmeLines": 454,
-      "updatedAt": "2026-12-13T22:49:15+08:00"
+      "updatedAt": "2026-12-15T18:44:03+08:00"
     },
     {
       "id": "dsh-hs-candidate",
@@ -5138,8 +5376,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-hs-candidate",
       "tools": 8,
-      "readmeLines": 407,
-      "updatedAt": "2026-12-13T20:30:42+08:00"
+      "readmeLines": 408,
+      "updatedAt": "2026-12-15T18:27:06+08:00"
     },
     {
       "id": "dsh-output-styles",
@@ -5170,7 +5408,7 @@
       "install": "dsh plugin --profile web add dsh-output-styles",
       "tools": 0,
       "readmeLines": 529,
-      "updatedAt": "2026-12-13T23:22:59+08:00"
+      "updatedAt": "2026-12-15T08:32:22+08:00"
     },
     {
       "id": "dsh-auto-review",
@@ -5201,8 +5439,8 @@
       "status": "active",
       "install": "dsh plugin --profile web add dsh-auto-review",
       "tools": 0,
-      "readmeLines": 744,
-      "updatedAt": "2026-12-13T19:19:56+08:00"
+      "readmeLines": 745,
+      "updatedAt": "2026-12-15T08:02:47+08:00"
     },
     {
       "id": "dsh-permission-rules",
@@ -5234,7 +5472,7 @@
       "install": "dsh plugin --profile web add dsh-permission-rules",
       "tools": 0,
       "readmeLines": 518,
-      "updatedAt": "2026-12-13T19:29:07+08:00"
+      "updatedAt": "2026-12-15T08:12:41+08:00"
     },
     {
       "id": "dsh-personal-directive",
@@ -5263,7 +5501,7 @@
       "install": "dsh plugin --profile web add dsh-personal-directive",
       "tools": 0,
       "readmeLines": 405,
-      "updatedAt": "2026-12-13T18:19:49+08:00"
+      "updatedAt": "2026-12-15T18:31:33+08:00"
     }
   ]
 }

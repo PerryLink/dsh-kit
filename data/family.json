@@ -1,69 +1,74 @@
 {
   "schema": "dsh-family/2",
-  "generatedAt": "2026-12-13T15:49:50.051Z",
+  "generatedAt": "2026-12-15T11:02:05.170Z",
   "generatedBy": "dsh-kit/scripts/gen-family.mjs",
   "note": "Full-family registry. Install rosters remain plugins.txt (mainline) and plugins-domain.txt (opt-in); data/repos.json remains the legacy curated roster view.",
   "workspace": "/mnt/d/Projects/dsh/plugins",
-  "npmSnapshot": "2026-11-30T13:11:52.038Z",
+  "npmSnapshot": "2026-12-15T10:53:45.455Z",
   "counts": {
-    "entries": 185,
+    "entries": 193,
     "external": 5,
     "byKind": {
-      "plugin": 166,
-      "infra": 14,
-      "workspace": 4,
+      "plugin": 172,
+      "infra": 20,
       "registry": 1
     },
     "byTier": {
-      "U": 83,
+      "U": 86,
       "DOM": 62,
-      "UI": 22,
-      "INF": 18
+      "UI": 24,
+      "INF": 21
     },
     "byStatus": {
-      "active": 174,
+      "active": 182,
       "frozen": 8,
       "retired": 3
     },
     "byInstallScope": {
       "domain": 15,
       "mainline-opt-in": 54,
-      "none": 62,
+      "none": 68,
       "mainline-default": 43,
-      "catalog-only": 9,
-      "domain-opt-in": 2
+      "catalog-only": 10,
+      "domain-opt-in": 3
     },
-    "npmPublished": 171,
-    "npmProvenance": 150,
+    "npmPublished": 173,
+    "npmProvenance": 164,
     "npmUnpublished": [
+      "dsh-audit-log",
       "dsh-catalog",
+      "dsh-certification",
       "dsh-decision-record",
+      "dsh-fin-statement",
       "dsh-install-audit",
       "dsh-install-ledger",
+      "dsh-insurance-claim",
       "dsh-next-suite",
       "dsh-os-suite",
       "dsh-plugin-certification",
       "dsh-plugin-ci",
       "dsh-plugin-upgrade-016",
       "dsh-research-bench",
+      "dsh-review-inbox",
       "dsh-review-lenses",
-      "dsh-skill-pack-security",
-      "dsh-security-pack"
+      "dsh-sanctions",
+      "dsh-security-pack",
+      "dsh-skill-pack-security"
     ],
     "drift": {
-      "ahead": 164,
-      "behind": 5,
-      "none": 13,
-      "sync": 2,
+      "ahead": 108,
+      "none": 19,
+      "sync": 62,
+      "behind": 3,
       "no-npm": 1
     },
     "craft": {
-      "agents": 170,
-      "lint": 64,
-      "coverage": 49,
-      "check": 168,
+      "agents": 172,
+      "lint": 66,
+      "coverage": 50,
+      "check": 176,
       "socialPreview": 172,
-      "withBigFiles": 25
+      "withBigFiles": 28
     }
   },
   "repos": [
@@ -90,12 +95,12 @@
       "displayName": "AP three-way match",
       "displayNameZh": "AP 三单匹配",
       "npmName": "dsh-ap-three-way",
-      "localVersion": "0.2.10",
+      "localVersion": "0.2.11",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "07a59c0",
-        "lastCommit": "2026-12-13T19:51:14+08:00"
+        "head": "6dde346",
+        "lastCommit": "2026-12-15T18:52:10+08:00"
       },
       "craft": {
         "agents": true,
@@ -147,8 +152,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "244d98a",
-        "lastCommit": "2026-12-13T19:32:40+08:00"
+        "head": "c5018f1",
+        "lastCommit": "2026-12-15T18:53:44+08:00"
       },
       "craft": {
         "agents": true,
@@ -196,12 +201,12 @@
       "displayName": "AR Aging",
       "displayNameZh": "应收账龄分析",
       "npmName": "dsh-ar-aging",
-      "localVersion": "0.2.10",
+      "localVersion": "0.2.11",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "d1ff212",
-        "lastCommit": "2026-12-13T19:32:51+08:00"
+        "head": "42e2c34",
+        "lastCommit": "2026-12-15T18:32:52+08:00"
       },
       "craft": {
         "agents": true,
@@ -249,12 +254,12 @@
       "displayName": "AR Collection",
       "displayNameZh": "应收催收计划",
       "npmName": "dsh-ar-collection",
-      "localVersion": "0.2.10",
+      "localVersion": "0.2.11",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "da96e22",
-        "lastCommit": "2026-12-13T19:51:14+08:00"
+        "head": "26f29ce",
+        "lastCommit": "2026-12-15T18:33:49+08:00"
       },
       "craft": {
         "agents": true,
@@ -302,12 +307,12 @@
       "displayName": "Archive Register Check",
       "displayNameZh": "档案归档核对",
       "npmName": "dsh-archive-check",
-      "localVersion": "0.2.21",
+      "localVersion": "0.2.22",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "22095d2",
-        "lastCommit": "2026-12-13T19:49:21+08:00"
+        "head": "7050ed9",
+        "lastCommit": "2026-12-15T18:53:52+08:00"
       },
       "craft": {
         "agents": true,
@@ -359,8 +364,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "cb1e3f3",
-        "lastCommit": "2026-12-13T19:51:14+08:00"
+        "head": "ab81ce1",
+        "lastCommit": "2026-12-15T18:27:58+08:00"
       },
       "craft": {
         "agents": true,
@@ -386,6 +391,53 @@
       }
     },
     {
+      "name": "dsh-audit-log",
+      "pkg": "dsh-audit-log",
+      "kind": "plugin",
+      "role": "plugin",
+      "repo": "https://github.com/PerryLink/dsh-audit-log",
+      "dir": "plugins/dsh-audit-log",
+      "tier": "U",
+      "status": "active",
+      "group": "",
+      "categories": [],
+      "installScope": "none",
+      "install": {
+        "pluginsTxt": false,
+        "pluginsDomainTxt": false,
+        "familyScope": null
+      },
+      "stars": null,
+      "displayName": "",
+      "displayNameZh": "审计日志",
+      "npmName": "dsh-audit-log",
+      "localVersion": "0.1.0",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "cbf4310",
+        "lastCommit": "2026-12-14T23:10:53+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": false,
+        "typecheck": false,
+        "test": true,
+        "coverage": false,
+        "check": true,
+        "ciWorkflows": 1,
+        "readmeLanguages": 1,
+        "locales": 0,
+        "bigCodeFiles": 0,
+        "socialPreview": false
+      },
+      "npm": {
+        "name": "dsh-audit-log",
+        "published": false,
+        "status": 404
+      }
+    },
+    {
       "name": "dsh-auto-review",
       "pkg": "dsh-auto-review",
       "kind": "plugin",
@@ -408,12 +460,12 @@
       "displayName": "Auto Review",
       "displayNameZh": "自动复核",
       "npmName": "dsh-auto-review",
-      "localVersion": "0.15.12",
+      "localVersion": "0.15.13",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "3cdfaef",
-        "lastCommit": "2026-12-13T19:19:56+08:00"
+        "head": "b328377",
+        "lastCommit": "2026-12-15T08:02:47+08:00"
       },
       "craft": {
         "agents": true,
@@ -431,11 +483,11 @@
       "npm": {
         "name": "dsh-auto-review",
         "published": true,
-        "latest": "0.15.5",
+        "latest": "0.15.13",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -462,12 +514,12 @@
       "displayName": "Autotier",
       "displayNameZh": "模型分层路由",
       "npmName": "dsh-autotier",
-      "localVersion": "0.2.30",
+      "localVersion": "0.2.31",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "ca51a85",
-        "lastCommit": "2026-12-13T18:48:29+08:00"
+        "head": "828ce0f",
+        "lastCommit": "2026-12-15T08:09:03+08:00"
       },
       "craft": {
         "agents": true,
@@ -485,11 +537,11 @@
       "npm": {
         "name": "dsh-autotier",
         "published": true,
-        "latest": "0.2.25",
+        "latest": "0.2.31",
         "deprecated": false,
-        "provenance": false,
+        "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -568,12 +620,12 @@
       "displayName": "Bank statement reconciliation",
       "displayNameZh": "银行流水对账",
       "npmName": "dsh-bankrec",
-      "localVersion": "0.2.9",
+      "localVersion": "0.2.10",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "cfef60e",
-        "lastCommit": "2026-12-13T21:08:11+08:00"
+        "head": "1aaa28a",
+        "lastCommit": "2026-12-15T18:46:25+08:00"
       },
       "craft": {
         "agents": true,
@@ -625,8 +677,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "b2c34a7",
-        "lastCommit": "2026-12-13T19:46:42+08:00"
+        "head": "e955d69",
+        "lastCommit": "2026-12-15T18:53:57+08:00"
       },
       "craft": {
         "agents": true,
@@ -674,12 +726,12 @@
       "displayName": "Bid Health Check",
       "displayNameZh": "投标健康度检查",
       "npmName": "dsh-bid-health-check",
-      "localVersion": "0.1.12",
+      "localVersion": "0.1.13",
       "git": {
         "branch": "main",
-        "dirty": 0,
-        "head": "ea77a77",
-        "lastCommit": "2026-12-13T20:03:36+08:00"
+        "dirty": 7,
+        "head": "b6b5932",
+        "lastCommit": "2026-12-15T09:03:16+08:00"
       },
       "craft": {
         "agents": true,
@@ -731,8 +783,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "17abc8a",
-        "lastCommit": "2026-12-13T20:03:37+08:00"
+        "head": "6244d66",
+        "lastCommit": "2026-12-15T18:54:03+08:00"
       },
       "craft": {
         "agents": true,
@@ -780,12 +832,12 @@
       "displayName": "Budget",
       "displayNameZh": "成本治理",
       "npmName": "dsh-budget",
-      "localVersion": "0.4.33",
+      "localVersion": "0.4.34",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "4ec1724",
-        "lastCommit": "2026-12-13T18:24:32+08:00"
+        "head": "f81a550",
+        "lastCommit": "2026-12-15T18:47:13+08:00"
       },
       "craft": {
         "agents": true,
@@ -803,11 +855,11 @@
       "npm": {
         "name": "dsh-budget",
         "published": true,
-        "latest": "0.4.29",
+        "latest": "0.4.34",
         "deprecated": false,
-        "provenance": false,
+        "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -833,12 +885,12 @@
       "displayName": "Canteen Retention Check",
       "displayNameZh": "食堂留样台账核对",
       "npmName": "dsh-canteen-retention-check",
-      "localVersion": "0.2.11",
+      "localVersion": "0.2.12",
       "git": {
         "branch": "main",
-        "dirty": 0,
-        "head": "0e845be",
-        "lastCommit": "2026-12-13T19:46:45+08:00"
+        "dirty": 7,
+        "head": "6d1f0c7",
+        "lastCommit": "2026-12-15T09:03:21+08:00"
       },
       "craft": {
         "agents": true,
@@ -884,12 +936,12 @@
       "displayName": "",
       "displayNameZh": "家族目录",
       "npmName": "dsh-family-catalog",
-      "localVersion": "0.1.9",
+      "localVersion": "0.1.10",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "6e7f11b",
-        "lastCommit": "2026-12-13T16:31:48+08:00"
+        "head": "3682545",
+        "lastCommit": "2026-12-15T18:41:15+08:00"
       },
       "craft": {
         "agents": true,
@@ -933,12 +985,12 @@
       "displayName": "Certification MCP",
       "displayNameZh": "认证 MCP",
       "npmName": "dsh-cert-mcp",
-      "localVersion": "0.2.20",
+      "localVersion": "0.2.22",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "b203973",
-        "lastCommit": "2026-12-13T19:29:56+08:00"
+        "head": "78d96b6",
+        "lastCommit": "2026-12-15T18:23:29+08:00"
       },
       "craft": {
         "agents": true,
@@ -956,11 +1008,58 @@
       "npm": {
         "name": "dsh-cert-mcp",
         "published": true,
-        "latest": "0.2.17",
+        "latest": "0.2.22",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
+      }
+    },
+    {
+      "name": "dsh-certification",
+      "pkg": "dsh-certification",
+      "kind": "infra",
+      "role": "infra",
+      "repo": "https://github.com/PerryLink/dsh-certification",
+      "dir": "plugins/dsh-certification",
+      "tier": "INF",
+      "status": "active",
+      "group": "",
+      "categories": [],
+      "installScope": "none",
+      "install": {
+        "pluginsTxt": false,
+        "pluginsDomainTxt": false,
+        "familyScope": null
+      },
+      "stars": null,
+      "displayName": "",
+      "displayNameZh": "插件认证",
+      "npmName": "dsh-certification",
+      "localVersion": "",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "aef145e",
+        "lastCommit": "2026-12-15T18:25:41+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": false,
+        "typecheck": false,
+        "test": false,
+        "coverage": false,
+        "check": false,
+        "ciWorkflows": 2,
+        "readmeLanguages": 5,
+        "locales": 0,
+        "bigCodeFiles": 0,
+        "socialPreview": false
+      },
+      "npm": {
+        "name": "dsh-certification",
+        "published": false,
+        "status": 404
       }
     },
     {
@@ -986,12 +1085,12 @@
       "displayName": "Check Pack",
       "displayNameZh": "合规核查套件（53 个）",
       "npmName": "dsh-check-pack",
-      "localVersion": "0.2.12",
+      "localVersion": "0.2.14",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "94be324",
-        "lastCommit": "2026-12-13T22:58:13+08:00"
+        "head": "b6d9205",
+        "lastCommit": "2026-12-15T18:59:12+08:00"
       },
       "craft": {
         "agents": true,
@@ -1009,7 +1108,7 @@
       "npm": {
         "name": "dsh-check-pack",
         "published": true,
-        "latest": "0.2.4",
+        "latest": "0.2.13",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
@@ -1039,12 +1138,12 @@
       "displayName": "Checkpoint Rewind",
       "displayNameZh": "检查点回滚",
       "npmName": "dsh-checkpoint-rewind",
-      "localVersion": "0.6.44",
+      "localVersion": "0.6.45",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "764f89b",
-        "lastCommit": "2026-12-13T18:50:56+08:00"
+        "head": "d4d8fe3",
+        "lastCommit": "2026-12-15T08:23:30+08:00"
       },
       "craft": {
         "agents": true,
@@ -1062,11 +1161,11 @@
       "npm": {
         "name": "dsh-checkpoint-rewind",
         "published": true,
-        "latest": "0.6.38",
+        "latest": "0.6.45",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -1092,12 +1191,12 @@
       "displayName": "Citation Verify",
       "displayNameZh": "引用核验",
       "npmName": "dsh-cite-verify",
-      "localVersion": "0.2.12",
+      "localVersion": "0.2.13",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "784d7e9",
-        "lastCommit": "2026-12-13T22:02:06+08:00"
+        "head": "8f09a4a",
+        "lastCommit": "2026-12-15T08:01:01+08:00"
       },
       "craft": {
         "agents": true,
@@ -1115,11 +1214,11 @@
       "npm": {
         "name": "dsh-cite-verify",
         "published": true,
-        "latest": "0.2.3",
+        "latest": "0.2.13",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -1145,12 +1244,12 @@
       "displayName": "Claim Check",
       "displayNameZh": "断言支撑核对",
       "npmName": "@perrylink/dsh-claim-check",
-      "localVersion": "0.1.17",
+      "localVersion": "0.1.18",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "1503ce2",
-        "lastCommit": "2026-12-13T22:24:36+08:00"
+        "head": "bb18509",
+        "lastCommit": "2026-12-15T08:04:23+08:00"
       },
       "craft": {
         "agents": true,
@@ -1168,11 +1267,11 @@
       "npm": {
         "name": "@perrylink/dsh-claim-check",
         "published": true,
-        "latest": "0.1.10",
+        "latest": "0.1.18",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -1198,12 +1297,12 @@
       "displayName": "Claude Move",
       "displayNameZh": "配置迁移",
       "npmName": "dsh-claude-move",
-      "localVersion": "0.4.26",
+      "localVersion": "0.4.27",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "ac83abb",
-        "lastCommit": "2026-12-12T22:14:18+08:00"
+        "head": "aa6e7bd",
+        "lastCommit": "2026-12-15T08:28:26+08:00"
       },
       "craft": {
         "agents": true,
@@ -1221,11 +1320,11 @@
       "npm": {
         "name": "dsh-claude-move",
         "published": true,
-        "latest": "0.4.23",
+        "latest": "0.4.27",
         "deprecated": false,
-        "provenance": false,
+        "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -1251,12 +1350,12 @@
       "displayName": "Click",
       "displayNameZh": "桌面控制",
       "npmName": "dsh-click",
-      "localVersion": "0.3.39",
+      "localVersion": "0.3.40",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "a508574",
-        "lastCommit": "2026-12-13T15:00:07+08:00"
+        "head": "860cca0",
+        "lastCommit": "2026-12-15T18:48:38+08:00"
       },
       "craft": {
         "agents": true,
@@ -1274,33 +1373,56 @@
       "npm": {
         "name": "dsh-click",
         "published": true,
-        "latest": "0.3.34",
+        "latest": "0.3.40",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
       "name": "dsh-clinic",
       "pkg": "dsh-clinic",
-      "kind": "workspace",
+      "kind": "infra",
       "role": "infra",
       "repo": "https://github.com/PerryLink/dsh-clinic",
       "dir": "plugins/dsh-clinic",
       "tier": "INF",
       "status": "active",
-      "group": "",
-      "categories": [],
+      "group": "生态",
+      "categories": [
+        "dev"
+      ],
       "installScope": "mainline-default",
-      "stars": null,
-      "displayName": "",
+      "install": {
+        "pluginsTxt": true,
+        "pluginsDomainTxt": false,
+        "familyScope": "mainline-default"
+      },
+      "stars": 4,
+      "displayName": "Clinic",
       "displayNameZh": "插件医生",
       "npmName": "dsh-clinic",
-      "localVersion": "0.8.2",
-      "git": null,
-      "craft": null,
-      "note": "doctor (workspace clone, no git)",
+      "localVersion": "0.8.4",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "fed96a4",
+        "lastCommit": "2026-12-15T08:07:07+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": false,
+        "typecheck": false,
+        "test": true,
+        "coverage": false,
+        "check": false,
+        "ciWorkflows": 3,
+        "readmeLanguages": 5,
+        "locales": 0,
+        "bigCodeFiles": 1,
+        "socialPreview": false
+      },
       "npm": {
         "name": "dsh-clinic",
         "published": true,
@@ -1308,64 +1430,107 @@
         "deprecated": false,
         "provenance": false,
         "license": "Apache-2.0",
-        "drift": "sync"
+        "drift": "ahead"
       }
     },
     {
       "name": "dsh-codemod",
       "pkg": "dsh-codemod",
-      "kind": "workspace",
+      "kind": "infra",
       "role": "infra",
       "repo": "https://github.com/PerryLink/dsh-codemod",
       "dir": "plugins/dsh-codemod",
       "tier": "INF",
       "status": "active",
-      "group": "",
-      "categories": [],
+      "group": "生态",
+      "categories": [
+        "dev",
+        "knowledge"
+      ],
       "installScope": "mainline-default",
-      "stars": null,
-      "displayName": "",
-      "displayNameZh": "代码迁移",
+      "install": {
+        "pluginsTxt": true,
+        "pluginsDomainTxt": false,
+        "familyScope": "mainline-default"
+      },
+      "stars": 2,
+      "displayName": "Codemod",
+      "displayNameZh": "插件升级技能",
       "npmName": "dsh-codemod",
-      "localVersion": "3.0.3",
-      "git": null,
-      "craft": null,
-      "note": "upgrade codemod (workspace clone, no git)",
+      "localVersion": "3.0.5",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "e2a442b",
+        "lastCommit": "2026-12-15T08:19:48+08:00"
+      },
+      "craft": {
+        "agents": true,
+        "lint": false,
+        "typecheck": false,
+        "test": true,
+        "coverage": false,
+        "check": true,
+        "ciWorkflows": 5,
+        "readmeLanguages": 5,
+        "locales": 0,
+        "bigCodeFiles": 0,
+        "socialPreview": false
+      },
       "npm": {
         "name": "dsh-codemod",
         "published": true,
-        "latest": "3.0.4",
+        "latest": "3.0.5",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "behind"
+        "drift": "sync"
       }
     },
     {
       "name": "dsh-community-bench",
       "pkg": "dsh-community-bench",
-      "kind": "plugin",
-      "role": "plugin",
+      "kind": "infra",
+      "role": "infra",
       "repo": "https://github.com/PerryLink/dsh-community-bench",
-      "dir": null,
-      "tier": "U",
+      "dir": "plugins/dsh-community-bench",
+      "tier": "INF",
       "status": "frozen",
       "group": "生态",
-      "categories": [],
-      "installScope": "mainline-default",
+      "categories": [
+        "interface",
+        "workflow"
+      ],
+      "installScope": "catalog-only",
       "install": {
         "pluginsTxt": true,
         "pluginsDomainTxt": false,
-        "familyScope": null
+        "familyScope": "catalog-only"
       },
       "stars": 0,
-      "displayName": "",
-      "displayNameZh": "",
+      "displayName": "Community Bench",
+      "displayNameZh": "社区基准",
       "npmName": "dsh-community-bench",
-      "localVersion": "",
-      "git": null,
-      "craft": null,
-      "note": "no local checkout (roster-only entry)",
+      "localVersion": "0.2.7",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "74fe736",
+        "lastCommit": "2026-12-15T18:26:39+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": false,
+        "typecheck": false,
+        "test": true,
+        "coverage": false,
+        "check": false,
+        "ciWorkflows": 1,
+        "readmeLanguages": 5,
+        "locales": 2,
+        "bigCodeFiles": 0,
+        "socialPreview": false
+      },
       "npm": {
         "name": "dsh-community-bench",
         "published": true,
@@ -1373,7 +1538,7 @@
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "sync"
+        "drift": "ahead"
       }
     },
     {
@@ -1399,12 +1564,12 @@
       "displayName": "Composer History",
       "displayNameZh": "输入历史",
       "npmName": "dsh-composer-history",
-      "localVersion": "0.8.28",
+      "localVersion": "0.8.29",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "eae0de6",
-        "lastCommit": "2026-12-13T17:51:51+08:00"
+        "head": "0feb8f6",
+        "lastCommit": "2026-12-15T18:57:04+08:00"
       },
       "craft": {
         "agents": true,
@@ -1422,11 +1587,11 @@
       "npm": {
         "name": "dsh-composer-history",
         "published": true,
-        "latest": "0.8.19",
+        "latest": "0.8.29",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -1452,12 +1617,12 @@
       "displayName": "Construction Document Check",
       "displayNameZh": "施工资料目录核对",
       "npmName": "dsh-construction-doc-check",
-      "localVersion": "0.1.13",
+      "localVersion": "0.1.14",
       "git": {
         "branch": "main",
-        "dirty": 0,
-        "head": "bde5e91",
-        "lastCommit": "2026-12-13T19:46:45+08:00"
+        "dirty": 4,
+        "head": "329b5b1",
+        "lastCommit": "2026-12-15T08:59:19+08:00"
       },
       "craft": {
         "agents": true,
@@ -1509,8 +1674,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "46b422a",
-        "lastCommit": "2026-12-13T19:46:48+08:00"
+        "head": "73983e7",
+        "lastCommit": "2026-12-15T18:58:26+08:00"
       },
       "craft": {
         "agents": true,
@@ -1562,8 +1727,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "f73d78b",
-        "lastCommit": "2026-12-13T20:03:38+08:00"
+        "head": "0a4da1e",
+        "lastCommit": "2026-12-15T18:54:08+08:00"
       },
       "craft": {
         "agents": true,
@@ -1611,12 +1776,12 @@
       "displayName": "Contract ops suite",
       "displayNameZh": "合同法务套件",
       "npmName": "dsh-contract-suite",
-      "localVersion": "0.1.8",
+      "localVersion": "0.1.10",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "1c86c60",
-        "lastCommit": "2026-12-13T22:58:12+08:00"
+        "head": "d0b3d68",
+        "lastCommit": "2026-12-15T18:49:29+08:00"
       },
       "craft": {
         "agents": true,
@@ -1668,8 +1833,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "32a84c9",
-        "lastCommit": "2026-12-13T21:34:18+08:00"
+        "head": "ac4e233",
+        "lastCommit": "2026-12-15T18:54:14+08:00"
       },
       "craft": {
         "agents": true,
@@ -1717,12 +1882,12 @@
       "displayName": "Data Quality",
       "displayNameZh": "数据质量",
       "npmName": "dsh-data-quality",
-      "localVersion": "0.3.35",
+      "localVersion": "0.3.36",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "1650c48",
-        "lastCommit": "2026-12-13T22:07:32+08:00"
+        "head": "eedb1f2",
+        "lastCommit": "2026-12-15T08:33:36+08:00"
       },
       "craft": {
         "agents": true,
@@ -1740,11 +1905,11 @@
       "npm": {
         "name": "dsh-data-quality",
         "published": true,
-        "latest": "0.3.30",
+        "latest": "0.3.36",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -1770,12 +1935,12 @@
       "displayName": "Dataset Card",
       "displayNameZh": "数据集 Datasheet",
       "npmName": "dsh-dataset-card",
-      "localVersion": "0.1.11",
+      "localVersion": "0.1.12",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "6be4068",
-        "lastCommit": "2026-12-13T22:24:36+08:00"
+        "head": "f0978ae",
+        "lastCommit": "2026-12-15T08:33:16+08:00"
       },
       "craft": {
         "agents": true,
@@ -1793,11 +1958,11 @@
       "npm": {
         "name": "dsh-dataset-card",
         "published": true,
-        "latest": "0.1.4",
+        "latest": "0.1.12",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -1825,8 +1990,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "5cf1869",
-        "lastCommit": "2026-12-13T23:36:08+08:00"
+        "head": "7109518",
+        "lastCommit": "2026-12-15T08:18:29+08:00"
       },
       "craft": {
         "agents": false,
@@ -1844,7 +2009,7 @@
       "npm": {
         "name": "dsh-decision-record",
         "published": false,
-        "status": null
+        "status": 404
       }
     },
     {
@@ -1870,12 +2035,12 @@
       "displayName": "Defend",
       "displayNameZh": "注入防御",
       "npmName": "dsh-defend",
-      "localVersion": "0.4.2",
+      "localVersion": "0.4.3",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "a6b5005",
-        "lastCommit": "2026-12-12T21:44:32+08:00"
+        "head": "7c1d4e1",
+        "lastCommit": "2026-12-15T08:02:37+08:00"
       },
       "craft": {
         "agents": true,
@@ -1893,11 +2058,11 @@
       "npm": {
         "name": "dsh-defend",
         "published": true,
-        "latest": "0.3.31",
+        "latest": "0.4.3",
         "deprecated": false,
-        "provenance": false,
+        "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -1927,8 +2092,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "b0580e4",
-        "lastCommit": "2026-12-13T19:50:22+08:00"
+        "head": "cf43b87",
+        "lastCommit": "2026-12-15T18:54:21+08:00"
       },
       "craft": {
         "agents": true,
@@ -1976,12 +2141,12 @@
       "displayName": "Dida",
       "displayNameZh": "滴答清单桥",
       "npmName": "dsh-dida",
-      "localVersion": "0.2.11",
+      "localVersion": "0.2.12",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "a9ea2ad",
-        "lastCommit": "2026-12-13T17:51:49+08:00"
+        "head": "bb60490",
+        "lastCommit": "2026-12-15T18:53:52+08:00"
       },
       "craft": {
         "agents": true,
@@ -1999,11 +2164,11 @@
       "npm": {
         "name": "dsh-dida",
         "published": true,
-        "latest": "0.2.1",
+        "latest": "0.2.12",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -2029,12 +2194,12 @@
       "displayName": "DMP",
       "displayNameZh": "数据管理计划",
       "npmName": "dsh-dmp",
-      "localVersion": "0.1.11",
+      "localVersion": "0.1.12",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "1ed3f1c",
-        "lastCommit": "2026-12-13T22:07:32+08:00"
+        "head": "bc73afd",
+        "lastCommit": "2026-12-15T08:29:17+08:00"
       },
       "craft": {
         "agents": true,
@@ -2052,11 +2217,11 @@
       "npm": {
         "name": "dsh-dmp",
         "published": true,
-        "latest": "0.1.4",
+        "latest": "0.1.12",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -2082,12 +2247,12 @@
       "displayName": "Doc Anchor",
       "displayNameZh": "文档证据锚点",
       "npmName": "dsh-doc-anchor",
-      "localVersion": "0.2.16",
+      "localVersion": "0.2.17",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "97ed6b8",
-        "lastCommit": "2026-12-13T22:02:10+08:00"
+        "head": "b1ce3b0",
+        "lastCommit": "2026-12-15T18:48:31+08:00"
       },
       "craft": {
         "agents": true,
@@ -2105,11 +2270,11 @@
       "npm": {
         "name": "dsh-doc-anchor",
         "published": true,
-        "latest": "0.2.9",
+        "latest": "0.2.17",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -2135,12 +2300,12 @@
       "displayName": "DOCX inspect & text diff",
       "displayNameZh": "DOCX 检查与文本差异",
       "npmName": "dsh-docx-redline",
-      "localVersion": "0.2.9",
+      "localVersion": "0.2.10",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "fcd4380",
-        "lastCommit": "2026-12-13T21:28:46+08:00"
+        "head": "4561c33",
+        "lastCommit": "2026-12-15T18:34:53+08:00"
       },
       "craft": {
         "agents": true,
@@ -2188,12 +2353,12 @@
       "displayName": "DoubleCheck",
       "displayNameZh": "交付质检",
       "npmName": "dsh-doublecheck",
-      "localVersion": "0.9.43",
+      "localVersion": "0.9.44",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "9fac215",
-        "lastCommit": "2026-12-13T22:02:15+08:00"
+        "head": "ebef488",
+        "lastCommit": "2026-12-15T08:38:42+08:00"
       },
       "craft": {
         "agents": true,
@@ -2211,11 +2376,11 @@
       "npm": {
         "name": "dsh-doublecheck",
         "published": true,
-        "latest": "0.9.37",
+        "latest": "0.9.44",
         "deprecated": false,
-        "provenance": false,
+        "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -2241,12 +2406,12 @@
       "displayName": "Draw",
       "displayNameZh": "图像生成路由",
       "npmName": "dsh-draw",
-      "localVersion": "0.2.34",
+      "localVersion": "0.2.35",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "bd4c6a6",
-        "lastCommit": "2026-12-12T21:44:55+08:00"
+        "head": "607b011",
+        "lastCommit": "2026-12-15T18:48:44+08:00"
       },
       "craft": {
         "agents": true,
@@ -2264,11 +2429,11 @@
       "npm": {
         "name": "dsh-draw",
         "published": true,
-        "latest": "0.2.30",
+        "latest": "0.2.35",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -2298,8 +2463,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "f4921b1",
-        "lastCommit": "2026-12-13T19:50:22+08:00"
+        "head": "42d4a74",
+        "lastCommit": "2026-12-15T18:54:27+08:00"
       },
       "craft": {
         "agents": true,
@@ -2351,8 +2516,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "1ec1e88",
-        "lastCommit": "2026-12-13T19:50:23+08:00"
+        "head": "8e503e8",
+        "lastCommit": "2026-12-15T18:54:39+08:00"
       },
       "craft": {
         "agents": true,
@@ -2400,12 +2565,12 @@
       "displayName": "China e-invoice (file-level)",
       "displayNameZh": "中国电子发票（文件级）",
       "npmName": "dsh-einvoice",
-      "localVersion": "0.3.9",
+      "localVersion": "0.3.10",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "4f70316",
-        "lastCommit": "2026-12-13T20:07:56+08:00"
+        "head": "aebec01",
+        "lastCommit": "2026-12-15T18:49:00+08:00"
       },
       "craft": {
         "agents": true,
@@ -2457,8 +2622,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "73e8ba6",
-        "lastCommit": "2026-12-13T21:42:15+08:00"
+        "head": "8157076",
+        "lastCommit": "2026-12-15T18:54:44+08:00"
       },
       "craft": {
         "agents": true,
@@ -2506,12 +2671,12 @@
       "displayName": "Rubric Marking Check",
       "displayNameZh": "作文量表评分核对",
       "npmName": "dsh-essay-rubric-check",
-      "localVersion": "0.2.19",
+      "localVersion": "0.2.20",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "5d083f2",
-        "lastCommit": "2026-12-13T20:07:59+08:00"
+        "head": "8cbea5a",
+        "lastCommit": "2026-12-15T18:43:30+08:00"
       },
       "craft": {
         "agents": true,
@@ -2559,12 +2724,12 @@
       "displayName": "Eval pack lint & grader",
       "displayNameZh": "Eval pack 校验与评分",
       "npmName": "dsh-eval-pack",
-      "localVersion": "0.2.9",
+      "localVersion": "0.2.10",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "153f62f",
-        "lastCommit": "2026-12-13T20:07:57+08:00"
+        "head": "8d39e39",
+        "lastCommit": "2026-12-15T18:45:06+08:00"
       },
       "craft": {
         "agents": true,
@@ -2616,8 +2781,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "0a9719e",
-        "lastCommit": "2026-12-13T20:05:20+08:00"
+        "head": "959d6fd",
+        "lastCommit": "2026-12-15T18:54:50+08:00"
       },
       "craft": {
         "agents": true,
@@ -2665,12 +2830,12 @@
       "displayName": "Excel Reconcile",
       "displayNameZh": "Excel 两表对账",
       "npmName": "dsh-excel-reconcile",
-      "localVersion": "0.1.13",
+      "localVersion": "0.1.14",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "76dccf1",
-        "lastCommit": "2026-12-13T20:05:51+08:00"
+        "head": "d09bcda",
+        "lastCommit": "2026-12-15T18:38:44+08:00"
       },
       "craft": {
         "agents": true,
@@ -2722,8 +2887,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "1ffebb0",
-        "lastCommit": "2026-12-13T20:06:53+08:00"
+        "head": "de6be9c",
+        "lastCommit": "2026-12-15T18:54:56+08:00"
       },
       "craft": {
         "agents": true,
@@ -2749,6 +2914,59 @@
       }
     },
     {
+      "name": "dsh-famling",
+      "pkg": "dsh-famling",
+      "kind": "plugin",
+      "role": "plugin",
+      "repo": "https://github.com/PerryLink/dsh-famling",
+      "dir": "plugins/dsh-famling",
+      "tier": "UI",
+      "status": "active",
+      "group": "interface",
+      "categories": [
+        "interface"
+      ],
+      "installScope": "none",
+      "install": {
+        "pluginsTxt": false,
+        "pluginsDomainTxt": false,
+        "familyScope": null
+      },
+      "stars": null,
+      "displayName": "Famling",
+      "displayNameZh": "像素桌宠",
+      "npmName": "dsh-famling",
+      "localVersion": "0.14.3",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "c2215c4",
+        "lastCommit": "2026-12-15T18:49:36+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": true,
+        "typecheck": true,
+        "test": true,
+        "coverage": false,
+        "check": true,
+        "ciWorkflows": 2,
+        "readmeLanguages": 1,
+        "locales": 2,
+        "bigCodeFiles": 4,
+        "socialPreview": false
+      },
+      "npm": {
+        "name": "dsh-famling",
+        "published": true,
+        "latest": "0.14.3",
+        "deprecated": false,
+        "provenance": false,
+        "license": "PolyForm-Noncommercial-1.0.0",
+        "drift": "sync"
+      }
+    },
+    {
       "name": "dsh-fast",
       "pkg": "dsh-fast",
       "kind": "plugin",
@@ -2771,12 +2989,12 @@
       "displayName": "Fast",
       "displayNameZh": "性能诊断",
       "npmName": "dsh-fast",
-      "localVersion": "0.2.39",
+      "localVersion": "0.2.40",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "bf39842",
-        "lastCommit": "2026-12-13T22:07:32+08:00"
+        "head": "a63f0ed",
+        "lastCommit": "2026-12-15T07:54:41+08:00"
       },
       "craft": {
         "agents": true,
@@ -2794,11 +3012,58 @@
       "npm": {
         "name": "dsh-fast",
         "published": true,
-        "latest": "0.2.33",
+        "latest": "0.2.40",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
+      }
+    },
+    {
+      "name": "dsh-fin-statement",
+      "pkg": "dsh-fin-statement",
+      "kind": "plugin",
+      "role": "plugin",
+      "repo": "https://github.com/PerryLink/dsh-fin-statement",
+      "dir": "plugins/dsh-fin-statement",
+      "tier": "U",
+      "status": "active",
+      "group": "",
+      "categories": [],
+      "installScope": "none",
+      "install": {
+        "pluginsTxt": false,
+        "pluginsDomainTxt": false,
+        "familyScope": null
+      },
+      "stars": null,
+      "displayName": "",
+      "displayNameZh": "三表勾稽",
+      "npmName": "dsh-fin-statement",
+      "localVersion": "0.1.0",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "21b75b9",
+        "lastCommit": "2026-12-14T23:11:04+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": false,
+        "typecheck": false,
+        "test": true,
+        "coverage": false,
+        "check": true,
+        "ciWorkflows": 1,
+        "readmeLanguages": 1,
+        "locales": 2,
+        "bigCodeFiles": 0,
+        "socialPreview": false
+      },
+      "npm": {
+        "name": "dsh-fin-statement",
+        "published": false,
+        "status": 404
       }
     },
     {
@@ -2824,12 +3089,12 @@
       "displayName": "Finance ops suite",
       "displayNameZh": "财务运营套件",
       "npmName": "dsh-finops-suite",
-      "localVersion": "0.1.7",
+      "localVersion": "0.1.8",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "456c2a4",
-        "lastCommit": "2026-12-13T20:07:36+08:00"
+        "head": "2841062",
+        "lastCommit": "2026-12-15T18:50:26+08:00"
       },
       "craft": {
         "agents": true,
@@ -2881,8 +3146,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "ed50260",
-        "lastCommit": "2026-12-13T20:12:20+08:00"
+        "head": "5181952",
+        "lastCommit": "2026-12-15T18:55:02+08:00"
       },
       "craft": {
         "agents": true,
@@ -2934,8 +3199,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "e32ce80",
-        "lastCommit": "2026-12-13T20:13:03+08:00"
+        "head": "60a9c0e",
+        "lastCommit": "2026-12-15T18:55:09+08:00"
       },
       "craft": {
         "agents": true,
@@ -2983,12 +3248,12 @@
       "displayName": "Freight bill audit",
       "displayNameZh": "运费账单审计",
       "npmName": "dsh-freight-audit",
-      "localVersion": "0.2.9",
+      "localVersion": "0.2.10",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "14baf29",
-        "lastCommit": "2026-12-13T20:13:46+08:00"
+        "head": "24c4d4f",
+        "lastCommit": "2026-12-15T18:52:47+08:00"
       },
       "craft": {
         "agents": true,
@@ -3036,12 +3301,12 @@
       "displayName": "Fund Research",
       "displayNameZh": "基金研究",
       "npmName": "dsh-fund-research",
-      "localVersion": "0.5.12",
+      "localVersion": "0.5.13",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "a67717a",
-        "lastCommit": "2026-12-13T22:05:11+08:00"
+        "head": "2086a4e",
+        "lastCommit": "2026-12-15T08:02:39+08:00"
       },
       "craft": {
         "agents": true,
@@ -3059,11 +3324,11 @@
       "npm": {
         "name": "dsh-fund-research",
         "published": true,
-        "latest": "0.5.7",
+        "latest": "0.5.13",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -3089,12 +3354,12 @@
       "displayName": "Electricity GHG (Scope 2)",
       "displayNameZh": "用电碳排放（范围二）",
       "npmName": "dsh-ghg",
-      "localVersion": "0.2.8",
+      "localVersion": "0.2.9",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "7a73c45",
-        "lastCommit": "2026-12-13T20:15:59+08:00"
+        "head": "c54c4dd",
+        "lastCommit": "2026-12-15T18:48:03+08:00"
       },
       "craft": {
         "agents": true,
@@ -3146,8 +3411,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "62598ef",
-        "lastCommit": "2026-12-09T20:52:17+08:00"
+        "head": "2d03fff",
+        "lastCommit": "2026-12-15T18:29:13+08:00"
       },
       "craft": {
         "agents": true,
@@ -3175,31 +3440,54 @@
     {
       "name": "dsh-github-bot",
       "pkg": "dsh-github-bot",
-      "kind": "workspace",
+      "kind": "plugin",
       "role": "plugin",
       "repo": "https://github.com/PerryLink/dsh-github-bot",
       "dir": "plugins/dsh-github-bot",
-      "tier": "U",
+      "tier": "UI",
       "status": "active",
-      "group": "",
-      "categories": [],
+      "group": "集成",
+      "categories": [
+        "integration"
+      ],
       "installScope": "mainline-default",
-      "stars": null,
-      "displayName": "",
-      "displayNameZh": "GitHub 机器人",
+      "install": {
+        "pluginsTxt": true,
+        "pluginsDomainTxt": false,
+        "familyScope": null
+      },
+      "stars": 23,
+      "displayName": "GitHub Bot",
+      "displayNameZh": "GitHub 集成",
       "npmName": "dsh-github-bot",
-      "localVersion": "0.8.1",
-      "git": null,
-      "craft": null,
-      "note": "github bot (workspace clone, no git)",
+      "localVersion": "0.10.3",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "df16bfb",
+        "lastCommit": "2026-12-15T08:21:46+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": true,
+        "typecheck": true,
+        "test": true,
+        "coverage": true,
+        "check": false,
+        "ciWorkflows": 6,
+        "readmeLanguages": 5,
+        "locales": 0,
+        "bigCodeFiles": 2,
+        "socialPreview": false
+      },
       "npm": {
         "name": "dsh-github-bot",
         "published": true,
-        "latest": "0.9.2",
+        "latest": "0.10.3",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "behind"
+        "drift": "sync"
       }
     },
     {
@@ -3229,8 +3517,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "14b9270",
-        "lastCommit": "2026-12-13T20:28:23+08:00"
+        "head": "2988b60",
+        "lastCommit": "2026-12-15T18:55:16+08:00"
       },
       "craft": {
         "agents": true,
@@ -3282,8 +3570,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "ba44b51",
-        "lastCommit": "2026-12-13T20:28:23+08:00"
+        "head": "ec36235",
+        "lastCommit": "2026-12-15T18:55:20+08:00"
       },
       "craft": {
         "agents": true,
@@ -3331,12 +3619,12 @@
       "displayName": "CN Grant Check",
       "displayNameZh": "中文基金申请书检查",
       "npmName": "dsh-grant-cn",
-      "localVersion": "0.1.13",
+      "localVersion": "0.1.14",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "9a392e7",
-        "lastCommit": "2026-12-13T22:05:12+08:00"
+        "head": "b29fa9a",
+        "lastCommit": "2026-12-15T08:20:42+08:00"
       },
       "craft": {
         "agents": true,
@@ -3354,11 +3642,11 @@
       "npm": {
         "name": "dsh-grant-cn",
         "published": true,
-        "latest": "0.1.5",
+        "latest": "0.1.14",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -3388,8 +3676,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "331e348",
-        "lastCommit": "2026-12-13T21:42:16+08:00"
+        "head": "0fffb89",
+        "lastCommit": "2026-12-15T18:55:27+08:00"
       },
       "craft": {
         "agents": true,
@@ -3441,8 +3729,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "7e23afe",
-        "lastCommit": "2026-12-13T21:42:16+08:00"
+        "head": "f1a8adf",
+        "lastCommit": "2026-12-15T18:55:33+08:00"
       },
       "craft": {
         "agents": true,
@@ -3494,8 +3782,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "de787b6",
-        "lastCommit": "2026-12-13T20:30:41+08:00"
+        "head": "a544e6f",
+        "lastCommit": "2026-12-15T18:55:42+08:00"
       },
       "craft": {
         "agents": true,
@@ -3547,8 +3835,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "dbe2e71",
-        "lastCommit": "2026-12-13T20:30:41+08:00"
+        "head": "8c0c36a",
+        "lastCommit": "2026-12-15T18:55:48+08:00"
       },
       "craft": {
         "agents": true,
@@ -3596,12 +3884,12 @@
       "displayName": "HS candidate precheck",
       "displayNameZh": "HS 候选预检",
       "npmName": "dsh-hs-candidate",
-      "localVersion": "0.2.9",
+      "localVersion": "0.2.10",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "b1caed3",
-        "lastCommit": "2026-12-13T20:30:42+08:00"
+        "head": "6aef691",
+        "lastCommit": "2026-12-15T18:27:06+08:00"
       },
       "craft": {
         "agents": true,
@@ -3653,8 +3941,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "ae94519",
-        "lastCommit": "2026-12-13T21:08:11+08:00"
+        "head": "b7ded3f",
+        "lastCommit": "2026-12-15T18:55:54+08:00"
       },
       "craft": {
         "agents": true,
@@ -3706,8 +3994,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "fb78919",
-        "lastCommit": "2026-12-13T21:34:19+08:00"
+        "head": "e27909e",
+        "lastCommit": "2026-12-15T18:55:59+08:00"
       },
       "craft": {
         "agents": true,
@@ -3755,12 +4043,12 @@
       "displayName": "IFC quantity takeoff",
       "displayNameZh": "IFC 工程量清单",
       "npmName": "dsh-ifc-qto",
-      "localVersion": "0.2.8",
+      "localVersion": "0.2.9",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "690c50d",
-        "lastCommit": "2026-12-13T20:35:00+08:00"
+        "head": "ab99704",
+        "lastCommit": "2026-12-15T18:31:40+08:00"
       },
       "craft": {
         "agents": true,
@@ -3808,12 +4096,12 @@
       "displayName": "Image Integrity",
       "displayNameZh": "图像完整性核对",
       "npmName": "dsh-image-integrity",
-      "localVersion": "0.1.12",
+      "localVersion": "0.1.13",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "e555754",
-        "lastCommit": "2026-12-13T22:05:13+08:00"
+        "head": "1ddb11b",
+        "lastCommit": "2026-12-15T08:45:40+08:00"
       },
       "craft": {
         "agents": true,
@@ -3831,11 +4119,11 @@
       "npm": {
         "name": "dsh-image-integrity",
         "published": true,
-        "latest": "0.1.5",
+        "latest": "0.1.13",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -3861,12 +4149,12 @@
       "displayName": "Import Customs Check",
       "displayNameZh": "进口单证核对",
       "npmName": "dsh-import-customs-check",
-      "localVersion": "0.2.10",
+      "localVersion": "0.2.11",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "4d1b172",
-        "lastCommit": "2026-12-13T20:35:01+08:00"
+        "head": "0ad0985",
+        "lastCommit": "2026-12-15T18:35:58+08:00"
       },
       "craft": {
         "agents": true,
@@ -3914,12 +4202,12 @@
       "displayName": "Industry Research",
       "displayNameZh": "行业研究",
       "npmName": "dsh-industry-research",
-      "localVersion": "0.3.34",
+      "localVersion": "0.3.35",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "17d97ab",
-        "lastCommit": "2026-12-13T22:24:37+08:00"
+        "head": "887e7b5",
+        "lastCommit": "2026-12-15T08:12:37+08:00"
       },
       "craft": {
         "agents": true,
@@ -3937,11 +4225,11 @@
       "npm": {
         "name": "dsh-industry-research",
         "published": true,
-        "latest": "0.3.29",
+        "latest": "0.3.35",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -3969,8 +4257,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "d79d8d8",
-        "lastCommit": "2026-12-13T23:13:20+08:00"
+        "head": "6b688bf",
+        "lastCommit": "2026-12-15T08:18:15+08:00"
       },
       "craft": {
         "agents": false,
@@ -3988,7 +4276,7 @@
       "npm": {
         "name": "dsh-install-audit",
         "published": false,
-        "status": null
+        "status": 404
       }
     },
     {
@@ -4016,8 +4304,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "6ed67f0",
-        "lastCommit": "2026-12-13T23:13:20+08:00"
+        "head": "48f652e",
+        "lastCommit": "2026-12-15T08:18:20+08:00"
       },
       "craft": {
         "agents": false,
@@ -4035,7 +4323,54 @@
       "npm": {
         "name": "dsh-install-ledger",
         "published": false,
-        "status": null
+        "status": 404
+      }
+    },
+    {
+      "name": "dsh-insurance-claim",
+      "pkg": "dsh-insurance-claim",
+      "kind": "plugin",
+      "role": "plugin",
+      "repo": "https://github.com/PerryLink/dsh-insurance-claim",
+      "dir": "plugins/dsh-insurance-claim",
+      "tier": "U",
+      "status": "active",
+      "group": "",
+      "categories": [],
+      "installScope": "none",
+      "install": {
+        "pluginsTxt": false,
+        "pluginsDomainTxt": false,
+        "familyScope": null
+      },
+      "stars": null,
+      "displayName": "",
+      "displayNameZh": "",
+      "npmName": "dsh-insurance-claim",
+      "localVersion": "0.1.0",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "acbf108",
+        "lastCommit": "2026-12-14T23:11:08+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": false,
+        "typecheck": false,
+        "test": true,
+        "coverage": false,
+        "check": true,
+        "ciWorkflows": 1,
+        "readmeLanguages": 1,
+        "locales": 0,
+        "bigCodeFiles": 0,
+        "socialPreview": false
+      },
+      "npm": {
+        "name": "dsh-insurance-claim",
+        "published": false,
+        "status": 404
       }
     },
     {
@@ -4061,12 +4396,12 @@
       "displayName": "Invoice Ledger",
       "displayNameZh": "发票台账核对",
       "npmName": "dsh-invoice-ledger",
-      "localVersion": "0.1.14",
+      "localVersion": "0.1.15",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "9eec5fa",
-        "lastCommit": "2026-12-13T20:35:02+08:00"
+        "head": "19afa41",
+        "lastCommit": "2026-12-15T18:45:50+08:00"
       },
       "craft": {
         "agents": true,
@@ -4114,12 +4449,12 @@
       "displayName": "IRB Checklist",
       "displayNameZh": "伦理申请清单",
       "npmName": "dsh-irb",
-      "localVersion": "0.1.11",
+      "localVersion": "0.1.12",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "ca16543",
-        "lastCommit": "2026-12-13T22:05:13+08:00"
+        "head": "0d521d9",
+        "lastCommit": "2026-12-15T08:26:26+08:00"
       },
       "craft": {
         "agents": true,
@@ -4137,11 +4472,11 @@
       "npm": {
         "name": "dsh-irb",
         "published": true,
-        "latest": "0.1.4",
+        "latest": "0.1.12",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -4188,12 +4523,12 @@
       "displayName": "Labor Contract",
       "displayNameZh": "劳动合同体检",
       "npmName": "dsh-labor-contract",
-      "localVersion": "0.2.9",
+      "localVersion": "0.2.10",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "9ad17d9",
-        "lastCommit": "2026-12-13T20:35:05+08:00"
+        "head": "0a64256",
+        "lastCommit": "2026-12-15T18:36:50+08:00"
       },
       "craft": {
         "agents": true,
@@ -4245,8 +4580,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "1ca34dd",
-        "lastCommit": "2026-12-13T21:34:19+08:00"
+        "head": "0e38856",
+        "lastCommit": "2026-12-15T18:56:08+08:00"
       },
       "craft": {
         "agents": true,
@@ -4295,12 +4630,12 @@
       "displayName": "Laya",
       "displayNameZh": "Laya 决策引擎",
       "npmName": "dsh-laya",
-      "localVersion": "0.1.17",
+      "localVersion": "0.1.19",
       "git": {
         "branch": "main",
-        "dirty": 0,
-        "head": "64eb0b8",
-        "lastCommit": "2026-12-13T23:17:08+08:00"
+        "dirty": 7,
+        "head": "091a6e5",
+        "lastCommit": "2026-12-15T18:18:35+08:00"
       },
       "craft": {
         "agents": true,
@@ -4318,11 +4653,11 @@
       "npm": {
         "name": "dsh-laya",
         "published": true,
-        "latest": "0.1.10",
+        "latest": "0.1.19",
         "deprecated": false,
-        "provenance": false,
+        "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -4352,8 +4687,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "772fab5",
-        "lastCommit": "2026-12-13T20:36:06+08:00"
+        "head": "fd104ad",
+        "lastCommit": "2026-12-15T18:56:16+08:00"
       },
       "craft": {
         "agents": true,
@@ -4405,8 +4740,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "c0024fa",
-        "lastCommit": "2026-12-13T20:36:06+08:00"
+        "head": "faaa9f1",
+        "lastCommit": "2026-12-15T18:56:21+08:00"
       },
       "craft": {
         "agents": true,
@@ -4454,12 +4789,12 @@
       "displayName": "Contract clause & playbook review",
       "displayNameZh": "合同条款与 playbook 审查",
       "npmName": "dsh-legal-clause",
-      "localVersion": "0.2.9",
+      "localVersion": "0.2.10",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "5c5be40",
-        "lastCommit": "2026-12-13T20:36:06+08:00"
+        "head": "ac4a07f",
+        "lastCommit": "2026-12-15T18:42:51+08:00"
       },
       "craft": {
         "agents": true,
@@ -4507,12 +4842,12 @@
       "displayName": "Legal request intake",
       "displayNameZh": "法务需求收件",
       "npmName": "dsh-legal-intake",
-      "localVersion": "0.2.9",
+      "localVersion": "0.2.10",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "5a7ac10",
-        "lastCommit": "2026-12-13T21:08:11+08:00"
+        "head": "68b9e76",
+        "lastCommit": "2026-12-15T18:51:13+08:00"
       },
       "craft": {
         "agents": true,
@@ -4560,12 +4895,12 @@
       "displayName": "Library",
       "displayNameZh": "本地知识库",
       "npmName": "dsh-library",
-      "localVersion": "0.4.6",
+      "localVersion": "0.4.7",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "731fcc2",
-        "lastCommit": "2026-12-13T21:58:24+08:00"
+        "head": "f626ddd",
+        "lastCommit": "2026-12-15T08:10:40+08:00"
       },
       "craft": {
         "agents": true,
@@ -4583,11 +4918,11 @@
       "npm": {
         "name": "dsh-library",
         "published": true,
-        "latest": "0.3.3",
+        "latest": "0.4.7",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -4613,12 +4948,12 @@
       "displayName": "Literature Harvest",
       "displayNameZh": "文献收割",
       "npmName": "dsh-lit-harvest",
-      "localVersion": "0.1.10",
+      "localVersion": "0.1.11",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "363e23c",
-        "lastCommit": "2026-12-13T22:02:11+08:00"
+        "head": "9c5ffbc",
+        "lastCommit": "2026-12-15T08:35:03+08:00"
       },
       "craft": {
         "agents": true,
@@ -4636,11 +4971,11 @@
       "npm": {
         "name": "dsh-lit-harvest",
         "published": true,
-        "latest": "0.1.2",
+        "latest": "0.1.11",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -4666,12 +5001,12 @@
       "displayName": "Literature Watch",
       "displayNameZh": "文献监测",
       "npmName": "dsh-lit-watch",
-      "localVersion": "0.1.12",
+      "localVersion": "0.1.13",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "6916c96",
-        "lastCommit": "2026-12-13T22:07:33+08:00"
+        "head": "c8d5bb6",
+        "lastCommit": "2026-12-15T08:42:56+08:00"
       },
       "craft": {
         "agents": true,
@@ -4689,11 +5024,11 @@
       "npm": {
         "name": "dsh-lit-watch",
         "published": true,
-        "latest": "0.1.4",
+        "latest": "0.1.13",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -4719,12 +5054,12 @@
       "displayName": "Local AI",
       "displayNameZh": "本地模型",
       "npmName": "dsh-local-ai",
-      "localVersion": "0.2.40",
+      "localVersion": "0.2.41",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "f67cb09",
-        "lastCommit": "2026-12-13T22:24:37+08:00"
+        "head": "d2a8489",
+        "lastCommit": "2026-12-15T08:05:57+08:00"
       },
       "craft": {
         "agents": true,
@@ -4742,11 +5077,11 @@
       "npm": {
         "name": "dsh-local-ai",
         "published": true,
-        "latest": "0.2.33",
+        "latest": "0.2.41",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -4776,9 +5111,9 @@
       "localVersion": "0.24.1",
       "git": {
         "branch": "main",
-        "dirty": 0,
-        "head": "ea3a179",
-        "lastCommit": "2026-12-13T15:07:35+08:00"
+        "dirty": 4,
+        "head": "21ba01d",
+        "lastCommit": "2026-12-15T18:21:13+08:00"
       },
       "craft": {
         "agents": true,
@@ -4826,12 +5161,12 @@
       "displayName": "LSP Actions",
       "displayNameZh": "LSP 动作",
       "npmName": "dsh-lsp-actions",
-      "localVersion": "0.5.32",
+      "localVersion": "0.5.33",
       "git": {
         "branch": "heads/main",
         "dirty": 0,
-        "head": "e9ab738",
-        "lastCommit": "2026-12-13T21:58:25+08:00"
+        "head": "f210d7b",
+        "lastCommit": "2026-12-15T08:14:42+08:00"
       },
       "craft": {
         "agents": true,
@@ -4849,11 +5184,11 @@
       "npm": {
         "name": "dsh-lsp-actions",
         "published": true,
-        "latest": "0.5.24",
+        "latest": "0.5.33",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -4879,12 +5214,12 @@
       "displayName": "Manuscript Check",
       "displayNameZh": "投稿前稿件检查",
       "npmName": "dsh-manuscript-check",
-      "localVersion": "0.1.12",
+      "localVersion": "0.1.13",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "6ab69a4",
-        "lastCommit": "2026-12-13T22:23:56+08:00"
+        "head": "97d739c",
+        "lastCommit": "2026-12-15T08:17:05+08:00"
       },
       "craft": {
         "agents": true,
@@ -4902,11 +5237,11 @@
       "npm": {
         "name": "dsh-manuscript-check",
         "published": true,
-        "latest": "0.1.5",
+        "latest": "0.1.13",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -4932,12 +5267,12 @@
       "displayName": "Mask",
       "displayNameZh": "隐私脱敏",
       "npmName": "dsh-mask",
-      "localVersion": "0.2.36",
+      "localVersion": "0.2.37",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "fc7574b",
-        "lastCommit": "2026-12-13T23:13:26+08:00"
+        "head": "423ed12",
+        "lastCommit": "2026-12-15T07:49:57+08:00"
       },
       "craft": {
         "agents": true,
@@ -4955,11 +5290,11 @@
       "npm": {
         "name": "dsh-mask",
         "published": true,
-        "latest": "0.2.29",
+        "latest": "0.2.37",
         "deprecated": false,
-        "provenance": false,
+        "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -4985,12 +5320,12 @@
       "displayName": "MCP Panel",
       "displayNameZh": "MCP 面板",
       "npmName": "dsh-mcp-panel",
-      "localVersion": "0.6.45",
+      "localVersion": "0.6.46",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "cf0d88b",
-        "lastCommit": "2026-12-13T18:45:14+08:00"
+        "head": "63bad2d",
+        "lastCommit": "2026-12-15T08:09:51+08:00"
       },
       "craft": {
         "agents": true,
@@ -5008,11 +5343,11 @@
       "npm": {
         "name": "dsh-mcp-panel",
         "published": true,
-        "latest": "0.6.36",
+        "latest": "0.6.46",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -5042,8 +5377,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "7d645ae",
-        "lastCommit": "2026-12-13T21:08:12+08:00"
+        "head": "c7b7349",
+        "lastCommit": "2026-12-15T18:56:29+08:00"
       },
       "craft": {
         "agents": true,
@@ -5091,12 +5426,12 @@
       "displayName": "Memento",
       "displayNameZh": "跨会话记忆",
       "npmName": "dsh-memento",
-      "localVersion": "0.5.41",
+      "localVersion": "0.5.42",
       "git": {
         "branch": "heads/main",
         "dirty": 0,
-        "head": "01c2404",
-        "lastCommit": "2026-12-13T19:11:45+08:00"
+        "head": "b5de8c4",
+        "lastCommit": "2026-12-15T18:54:43+08:00"
       },
       "craft": {
         "agents": true,
@@ -5114,11 +5449,11 @@
       "npm": {
         "name": "dsh-memento",
         "published": true,
-        "latest": "0.5.35",
+        "latest": "0.5.42",
         "deprecated": false,
-        "provenance": false,
+        "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -5144,12 +5479,12 @@
       "displayName": "Meta-analysis",
       "displayNameZh": "元分析算术",
       "npmName": "dsh-meta-analysis",
-      "localVersion": "0.1.13",
+      "localVersion": "0.1.15",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "10ca5ff",
-        "lastCommit": "2026-12-13T22:23:56+08:00"
+        "head": "3020f58",
+        "lastCommit": "2026-12-15T18:26:20+08:00"
       },
       "craft": {
         "agents": true,
@@ -5167,11 +5502,11 @@
       "npm": {
         "name": "dsh-meta-analysis",
         "published": true,
-        "latest": "0.1.5",
+        "latest": "0.1.15",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -5199,8 +5534,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "9947676",
-        "lastCommit": "2026-12-13T20:52:07+08:00"
+        "head": "2e2c551",
+        "lastCommit": "2026-12-15T18:58:44+08:00"
       },
       "craft": {
         "agents": false,
@@ -5218,7 +5553,7 @@
       "npm": {
         "name": "dsh-next-suite",
         "published": false,
-        "status": null
+        "status": 404
       }
     },
     {
@@ -5244,12 +5579,12 @@
       "displayName": "Notebook Capture",
       "displayNameZh": "Notebook 复现采集",
       "npmName": "dsh-notebook-capture",
-      "localVersion": "0.1.12",
+      "localVersion": "0.1.13",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "05461da",
-        "lastCommit": "2026-12-13T22:23:57+08:00"
+        "head": "a32d2c4",
+        "lastCommit": "2026-12-15T08:39:28+08:00"
       },
       "craft": {
         "agents": true,
@@ -5267,11 +5602,11 @@
       "npm": {
         "name": "dsh-notebook-capture",
         "published": true,
-        "latest": "0.1.4",
+        "latest": "0.1.13",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -5297,12 +5632,12 @@
       "displayName": "Grant Form Check",
       "displayNameZh": "基金申请书形式审查",
       "npmName": "dsh-nsfc-form-check",
-      "localVersion": "0.2.21",
+      "localVersion": "0.2.22",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "2327954",
-        "lastCommit": "2026-12-13T21:04:38+08:00"
+        "head": "4204b35",
+        "lastCommit": "2026-12-15T18:44:45+08:00"
       },
       "craft": {
         "agents": true,
@@ -5354,8 +5689,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "f613e98",
-        "lastCommit": "2026-12-13T21:04:41+08:00"
+        "head": "6c732a2",
+        "lastCommit": "2026-12-15T18:56:34+08:00"
       },
       "craft": {
         "agents": true,
@@ -5403,12 +5738,12 @@
       "displayName": "Observe",
       "displayNameZh": "可观测性",
       "npmName": "dsh-observe",
-      "localVersion": "0.2.37",
+      "localVersion": "0.2.38",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "b36eccb",
-        "lastCommit": "2026-12-13T23:17:02+08:00"
+        "head": "fbee5b2",
+        "lastCommit": "2026-12-15T18:50:57+08:00"
       },
       "craft": {
         "agents": true,
@@ -5426,11 +5761,11 @@
       "npm": {
         "name": "dsh-observe",
         "published": true,
-        "latest": "0.2.31",
+        "latest": "0.2.38",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -5460,8 +5795,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "b41b40c",
-        "lastCommit": "2026-12-13T21:04:42+08:00"
+        "head": "76584d3",
+        "lastCommit": "2026-12-15T18:56:39+08:00"
       },
       "craft": {
         "agents": true,
@@ -5511,8 +5846,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "acc28bb",
-        "lastCommit": "2026-12-13T20:56:48+08:00"
+        "head": "4a16dff",
+        "lastCommit": "2026-12-15T18:56:16+08:00"
       },
       "craft": {
         "agents": false,
@@ -5530,7 +5865,7 @@
       "npm": {
         "name": "dsh-os-suite",
         "published": false,
-        "status": null
+        "status": 404
       }
     },
     {
@@ -5560,8 +5895,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "96763e6",
-        "lastCommit": "2026-12-13T21:04:44+08:00"
+        "head": "502babe",
+        "lastCommit": "2026-12-15T18:56:47+08:00"
       },
       "craft": {
         "agents": true,
@@ -5609,12 +5944,12 @@
       "displayName": "Output Styles",
       "displayNameZh": "输出风格",
       "npmName": "dsh-output-styles",
-      "localVersion": "0.8.11",
+      "localVersion": "0.8.12",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "3b9e933",
-        "lastCommit": "2026-12-13T23:22:59+08:00"
+        "head": "5444000",
+        "lastCommit": "2026-12-15T08:32:22+08:00"
       },
       "craft": {
         "agents": true,
@@ -5632,11 +5967,11 @@
       "npm": {
         "name": "dsh-output-styles",
         "published": true,
-        "latest": "0.8.5",
+        "latest": "0.8.12",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -5662,12 +5997,12 @@
       "displayName": "Manuscript Format Check",
       "displayNameZh": "试卷结构核对",
       "npmName": "dsh-paper-doc-adapter",
-      "localVersion": "0.2.19",
+      "localVersion": "0.2.20",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "0a7764a",
-        "lastCommit": "2026-12-13T21:10:40+08:00"
+        "head": "bc1d623",
+        "lastCommit": "2026-12-15T18:32:17+08:00"
       },
       "craft": {
         "agents": true,
@@ -5715,12 +6050,12 @@
       "displayName": "Vendor parameter mapping & JSON repair",
       "displayNameZh": "厂商参数映射与报文修复",
       "npmName": "dsh-param-repair",
-      "localVersion": "1.0.11",
+      "localVersion": "1.0.12",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "0cba8e9",
-        "lastCommit": "2026-12-13T23:22:58+08:00"
+        "head": "b3c809a",
+        "lastCommit": "2026-12-15T08:05:38+08:00"
       },
       "craft": {
         "agents": true,
@@ -5738,11 +6073,11 @@
       "npm": {
         "name": "dsh-param-repair",
         "published": true,
-        "latest": "1.0.5",
+        "latest": "1.0.12",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -5768,12 +6103,12 @@
       "displayName": "Payroll Audit",
       "displayNameZh": "工资表审计",
       "npmName": "dsh-payroll-audit",
-      "localVersion": "0.1.12",
+      "localVersion": "0.1.13",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "420eb12",
-        "lastCommit": "2026-12-13T21:10:41+08:00"
+        "head": "6f2d03a",
+        "lastCommit": "2026-12-15T18:37:26+08:00"
       },
       "craft": {
         "agents": true,
@@ -5821,12 +6156,12 @@
       "displayName": "PDF Table",
       "displayNameZh": "PDF 表格抽取",
       "npmName": "dsh-pdf-table",
-      "localVersion": "0.2.9",
+      "localVersion": "0.2.10",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "d608ea7",
-        "lastCommit": "2026-12-13T21:10:41+08:00"
+        "head": "f4de9a0",
+        "lastCommit": "2026-12-15T18:46:09+08:00"
       },
       "craft": {
         "agents": true,
@@ -5874,12 +6209,12 @@
       "displayName": "Permission Rules",
       "displayNameZh": "权限规则",
       "npmName": "dsh-permission-rules",
-      "localVersion": "0.8.15",
+      "localVersion": "0.8.17",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "4a89582",
-        "lastCommit": "2026-12-13T19:29:07+08:00"
+        "head": "88ed765",
+        "lastCommit": "2026-12-15T08:12:41+08:00"
       },
       "craft": {
         "agents": true,
@@ -5897,11 +6232,11 @@
       "npm": {
         "name": "dsh-permission-rules",
         "published": true,
-        "latest": "0.8.8",
+        "latest": "0.8.17",
         "deprecated": false,
-        "provenance": false,
+        "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -5927,12 +6262,12 @@
       "displayName": "Permit Report Check",
       "displayNameZh": "行政许可办理核对",
       "npmName": "dsh-permit-report-check",
-      "localVersion": "0.2.23",
+      "localVersion": "0.2.24",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "ff8dab2",
-        "lastCommit": "2026-12-13T21:10:42+08:00"
+        "head": "e790058",
+        "lastCommit": "2026-12-15T18:52:49+08:00"
       },
       "craft": {
         "agents": true,
@@ -5984,8 +6319,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "8207022",
-        "lastCommit": "2026-12-13T18:19:49+08:00"
+        "head": "a7b091c",
+        "lastCommit": "2026-12-15T18:31:33+08:00"
       },
       "craft": {
         "agents": true,
@@ -6033,12 +6368,12 @@
       "displayName": "Phocinae",
       "displayNameZh": "Phocinae 决策层",
       "npmName": "dsh-phocinae",
-      "localVersion": "0.2.13",
+      "localVersion": "0.2.14",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "80c86d3",
-        "lastCommit": "2026-12-13T23:17:07+08:00"
+        "head": "c78ff8b",
+        "lastCommit": "2026-12-15T18:52:16+08:00"
       },
       "craft": {
         "agents": true,
@@ -6087,12 +6422,12 @@
       "displayName": "Phone Inbox",
       "displayNameZh": "手机收件箱",
       "npmName": "dsh-phone-inbox",
-      "localVersion": "0.1.15",
+      "localVersion": "0.1.16",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "5e1d54a",
-        "lastCommit": "2026-12-13T21:58:25+08:00"
+        "head": "d8574fd",
+        "lastCommit": "2026-12-15T08:46:29+08:00"
       },
       "craft": {
         "agents": true,
@@ -6110,11 +6445,11 @@
       "npm": {
         "name": "dsh-phone-inbox",
         "published": true,
-        "latest": "0.1.9",
+        "latest": "0.1.16",
         "deprecated": false,
-        "provenance": false,
+        "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -6140,12 +6475,12 @@
       "displayName": "PIM catalog lint",
       "displayNameZh": "PIM 目录 lint",
       "npmName": "dsh-pim-lint",
-      "localVersion": "0.2.9",
+      "localVersion": "0.2.10",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "995ca0d",
-        "lastCommit": "2026-12-13T21:05:10+08:00"
+        "head": "93b2f65",
+        "lastCommit": "2026-12-15T18:50:02+08:00"
       },
       "craft": {
         "agents": true,
@@ -6193,12 +6528,12 @@
       "displayName": "Pipeline Inspection Check",
       "displayNameZh": "项目文件链条核对",
       "npmName": "dsh-pipeline-check",
-      "localVersion": "0.2.18",
+      "localVersion": "0.2.19",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "2881170",
-        "lastCommit": "2026-12-13T21:05:12+08:00"
+        "head": "9608a19",
+        "lastCommit": "2026-12-15T18:53:57+08:00"
       },
       "craft": {
         "agents": true,
@@ -6246,12 +6581,12 @@
       "displayName": "Pleading Draft Check",
       "displayNameZh": "起诉状要素核对",
       "npmName": "dsh-pleading-draft",
-      "localVersion": "0.2.20",
+      "localVersion": "0.2.21",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "d2319ac",
-        "lastCommit": "2026-12-13T21:42:14+08:00"
+        "head": "026c5d6",
+        "lastCommit": "2026-12-15T18:55:01+08:00"
       },
       "craft": {
         "agents": true,
@@ -6367,7 +6702,7 @@
       "npm": {
         "name": "dsh-plugin-ci",
         "published": false,
-        "status": null
+        "status": 404
       }
     },
     {
@@ -6397,8 +6732,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "e7fee1e",
-        "lastCommit": "2026-12-13T22:57:13+08:00"
+        "head": "2df5308",
+        "lastCommit": "2026-12-14T00:24:36+08:00"
       },
       "craft": {
         "agents": true,
@@ -6446,12 +6781,12 @@
       "displayName": "DSH Plugin Guide",
       "displayNameZh": "DSH 插件指南",
       "npmName": "dsh-plugin-guide",
-      "localVersion": "0.5.18",
+      "localVersion": "0.5.19",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "bd7251b",
-        "lastCommit": "2026-12-13T22:58:14+08:00"
+        "head": "cd52a8d",
+        "lastCommit": "2026-12-15T18:44:03+08:00"
       },
       "craft": {
         "agents": true,
@@ -6497,12 +6832,12 @@
       "displayName": "",
       "displayNameZh": "插件门户",
       "npmName": "dsh-plugin-portal",
-      "localVersion": "1.0.22",
+      "localVersion": "1.0.25",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "e195ad7",
-        "lastCommit": "2026-12-13T23:39:17+08:00"
+        "head": "8d0d026",
+        "lastCommit": "2026-12-15T18:57:26+08:00"
       },
       "craft": {
         "agents": true,
@@ -6704,12 +7039,12 @@
       "displayName": "Policy Brief Check",
       "displayNameZh": "政策专报要素核对",
       "npmName": "dsh-policy-brief-draft",
-      "localVersion": "0.2.21",
+      "localVersion": "0.2.22",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "d6494bd",
-        "lastCommit": "2026-12-13T21:05:13+08:00"
+        "head": "3c12762",
+        "lastCommit": "2026-12-15T18:56:00+08:00"
       },
       "craft": {
         "agents": true,
@@ -6757,12 +7092,12 @@
       "displayName": "Install doctor",
       "displayNameZh": "安装诊断",
       "npmName": "dsh-policy-ledger",
-      "localVersion": "0.3.9",
+      "localVersion": "0.3.10",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "187cc37",
-        "lastCommit": "2026-12-13T21:28:51+08:00"
+        "head": "217c44a",
+        "lastCommit": "2026-12-15T18:20:11+08:00"
       },
       "craft": {
         "agents": true,
@@ -6810,12 +7145,12 @@
       "displayName": "Power Loss Split Check",
       "displayNameZh": "线损电量拆分核对",
       "npmName": "dsh-power-loss-split",
-      "localVersion": "0.3.8",
+      "localVersion": "0.3.9",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "b45ab90",
-        "lastCommit": "2026-12-13T21:28:52+08:00"
+        "head": "565d945",
+        "lastCommit": "2026-12-15T18:58:30+08:00"
       },
       "craft": {
         "agents": true,
@@ -6863,12 +7198,12 @@
       "displayName": "Power Work Ticket Check",
       "displayNameZh": "电力工作票核对",
       "npmName": "dsh-power-ticket-check",
-      "localVersion": "0.2.19",
+      "localVersion": "0.2.20",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "08469f2",
-        "lastCommit": "2026-12-13T21:28:53+08:00"
+        "head": "86dfd5e",
+        "lastCommit": "2026-12-15T19:01:09+08:00"
       },
       "craft": {
         "agents": true,
@@ -6920,8 +7255,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "c6dce30",
-        "lastCommit": "2026-12-13T21:24:45+08:00"
+        "head": "50fe0b3",
+        "lastCommit": "2026-12-15T09:01:31+08:00"
       },
       "craft": {
         "agents": true,
@@ -6973,8 +7308,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "b43da50",
-        "lastCommit": "2026-12-13T18:44:32+08:00"
+        "head": "16124e6",
+        "lastCommit": "2026-12-15T18:27:57+08:00"
       },
       "craft": {
         "agents": true,
@@ -7022,12 +7357,12 @@
       "displayName": "Progress Payment",
       "displayNameZh": "进度款审核",
       "npmName": "dsh-progress-payment",
-      "localVersion": "0.2.9",
+      "localVersion": "0.2.10",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "26349ed",
-        "lastCommit": "2026-12-13T21:24:46+08:00"
+        "head": "a1546cb",
+        "lastCommit": "2026-12-15T18:41:54+08:00"
       },
       "craft": {
         "agents": true,
@@ -7079,8 +7414,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "6bbaa84",
-        "lastCommit": "2026-12-13T21:24:45+08:00"
+        "head": "a1790b8",
+        "lastCommit": "2026-12-15T09:02:11+08:00"
       },
       "craft": {
         "agents": true,
@@ -7132,8 +7467,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "b2cea0a",
-        "lastCommit": "2026-12-13T21:24:46+08:00"
+        "head": "f64a4e3",
+        "lastCommit": "2026-12-15T08:49:03+08:00"
       },
       "craft": {
         "agents": true,
@@ -7181,12 +7516,12 @@
       "displayName": "QMS NCR, CAPA & 8D",
       "displayNameZh": "QMS NCR、CAPA 与 8D",
       "npmName": "dsh-qms-capa",
-      "localVersion": "0.2.8",
+      "localVersion": "0.2.9",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "2538fb8",
-        "lastCommit": "2026-12-13T21:30:20+08:00"
+        "head": "f5f4177",
+        "lastCommit": "2026-12-15T18:30:34+08:00"
       },
       "craft": {
         "agents": true,
@@ -7238,8 +7573,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "7acfd59",
-        "lastCommit": "2026-12-13T21:30:20+08:00"
+        "head": "4e7e7bf",
+        "lastCommit": "2026-12-15T08:59:17+08:00"
       },
       "craft": {
         "agents": true,
@@ -7287,12 +7622,12 @@
       "displayName": "Reach",
       "displayNameZh": "多渠道审批桥",
       "npmName": "dsh-reach",
-      "localVersion": "0.1.33",
+      "localVersion": "0.1.34",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "0c01b77",
-        "lastCommit": "2026-12-13T19:04:14+08:00"
+        "head": "b44ae88",
+        "lastCommit": "2026-12-15T08:26:14+08:00"
       },
       "craft": {
         "agents": true,
@@ -7310,11 +7645,11 @@
       "npm": {
         "name": "dsh-reach",
         "published": true,
-        "latest": "0.1.28",
+        "latest": "0.1.34",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -7344,8 +7679,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "d56826a",
-        "lastCommit": "2026-12-13T16:14:37+08:00"
+        "head": "1bbee3f",
+        "lastCommit": "2026-12-14T00:24:39+08:00"
       },
       "craft": {
         "agents": true,
@@ -7397,8 +7732,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "a2b6fc3",
-        "lastCommit": "2026-12-13T21:30:21+08:00"
+        "head": "0a683d7",
+        "lastCommit": "2026-12-15T18:56:54+08:00"
       },
       "craft": {
         "agents": true,
@@ -7446,12 +7781,12 @@
       "displayName": "Repro Audit",
       "displayNameZh": "复现审计",
       "npmName": "dsh-repro-audit",
-      "localVersion": "0.1.14",
+      "localVersion": "0.1.15",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "f3edd6a",
-        "lastCommit": "2026-12-13T22:23:57+08:00"
+        "head": "f577d6e",
+        "lastCommit": "2026-12-15T08:42:08+08:00"
       },
       "craft": {
         "agents": true,
@@ -7469,11 +7804,11 @@
       "npm": {
         "name": "dsh-repro-audit",
         "published": true,
-        "latest": "0.1.6",
+        "latest": "0.1.15",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -7501,8 +7836,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "47eddec",
-        "lastCommit": "2026-12-13T16:14:40+08:00"
+        "head": "1590cd0",
+        "lastCommit": "2026-12-14T00:24:41+08:00"
       },
       "craft": {
         "agents": true,
@@ -7546,12 +7881,12 @@
       "displayName": "Research Core (REP v1)",
       "displayNameZh": "科研证据协议（REP v1）",
       "npmName": "@perrylink/dsh-research-core",
-      "localVersion": "0.1.15",
+      "localVersion": "0.1.16",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "79849ca",
-        "lastCommit": "2026-12-13T23:21:57+08:00"
+        "head": "460525e",
+        "lastCommit": "2026-12-15T08:16:22+08:00"
       },
       "craft": {
         "agents": true,
@@ -7569,11 +7904,11 @@
       "npm": {
         "name": "@perrylink/dsh-research-core",
         "published": true,
-        "latest": "0.1.6",
+        "latest": "0.1.16",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -7599,12 +7934,12 @@
       "displayName": "Research Report",
       "displayNameZh": "研究报告",
       "npmName": "dsh-research-report",
-      "localVersion": "0.4.12",
+      "localVersion": "0.4.13",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "68d9052",
-        "lastCommit": "2026-12-13T22:28:00+08:00"
+        "head": "e0cf203",
+        "lastCommit": "2026-12-15T18:48:14+08:00"
       },
       "craft": {
         "agents": true,
@@ -7622,11 +7957,11 @@
       "npm": {
         "name": "dsh-research-report",
         "published": true,
-        "latest": "0.4.6",
+        "latest": "0.4.13",
         "deprecated": false,
-        "provenance": false,
+        "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -7652,12 +7987,12 @@
       "displayName": "Research Skills",
       "displayNameZh": "科研 SOP 技能",
       "npmName": "dsh-research-skills",
-      "localVersion": "0.1.9",
+      "localVersion": "0.1.10",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "93abd8a",
-        "lastCommit": "2026-12-13T23:21:53+08:00"
+        "head": "3325595",
+        "lastCommit": "2026-12-15T18:49:06+08:00"
       },
       "craft": {
         "agents": true,
@@ -7675,11 +8010,11 @@
       "npm": {
         "name": "dsh-research-skills",
         "published": true,
-        "latest": "0.1.2",
+        "latest": "0.1.10",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -7695,22 +8030,22 @@
       "categories": [
         "research"
       ],
-      "installScope": "none",
+      "installScope": "domain-opt-in",
       "install": {
         "pluginsTxt": false,
-        "pluginsDomainTxt": false,
+        "pluginsDomainTxt": true,
         "familyScope": null
       },
       "stars": null,
       "displayName": "Research Suite",
       "displayNameZh": "科研套件",
       "npmName": "@perrylink/dsh-research-suite",
-      "localVersion": "0.1.16",
+      "localVersion": "0.1.17",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "1472c8b",
-        "lastCommit": "2026-12-13T22:58:14+08:00"
+        "head": "7a399a8",
+        "lastCommit": "2026-12-15T08:26:25+08:00"
       },
       "craft": {
         "agents": true,
@@ -7758,12 +8093,12 @@
       "displayName": "Response Letter",
       "displayNameZh": "审稿回复信",
       "npmName": "dsh-response-letter",
-      "localVersion": "0.1.11",
+      "localVersion": "0.1.12",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "e993dca",
-        "lastCommit": "2026-12-13T22:28:05+08:00"
+        "head": "9486568",
+        "lastCommit": "2026-12-15T08:01:36+08:00"
       },
       "craft": {
         "agents": true,
@@ -7781,11 +8116,11 @@
       "npm": {
         "name": "dsh-response-letter",
         "published": true,
-        "latest": "0.1.4",
+        "latest": "0.1.12",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -7811,12 +8146,12 @@
       "displayName": "Retraction Watch",
       "displayNameZh": "撤稿与更正监测",
       "npmName": "dsh-retraction-watch",
-      "localVersion": "0.1.11",
+      "localVersion": "0.1.12",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "6fa444e",
-        "lastCommit": "2026-12-13T22:28:13+08:00"
+        "head": "248c3df",
+        "lastCommit": "2026-12-15T08:16:57+08:00"
       },
       "craft": {
         "agents": true,
@@ -7834,11 +8169,58 @@
       "npm": {
         "name": "dsh-retraction-watch",
         "published": true,
-        "latest": "0.1.4",
+        "latest": "0.1.12",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
+      }
+    },
+    {
+      "name": "dsh-review-inbox",
+      "pkg": "dsh-review-inbox",
+      "kind": "plugin",
+      "role": "plugin",
+      "repo": "https://github.com/PerryLink/dsh-review-inbox",
+      "dir": "plugins/dsh-review-inbox",
+      "tier": "U",
+      "status": "active",
+      "group": "",
+      "categories": [],
+      "installScope": "none",
+      "install": {
+        "pluginsTxt": false,
+        "pluginsDomainTxt": false,
+        "familyScope": null
+      },
+      "stars": null,
+      "displayName": "",
+      "displayNameZh": "复核收件箱",
+      "npmName": "dsh-review-inbox",
+      "localVersion": "0.1.0",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "1e48788",
+        "lastCommit": "2026-12-14T23:48:39+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": false,
+        "typecheck": false,
+        "test": true,
+        "coverage": false,
+        "check": true,
+        "ciWorkflows": 1,
+        "readmeLanguages": 1,
+        "locales": 2,
+        "bigCodeFiles": 0,
+        "socialPreview": false
+      },
+      "npm": {
+        "name": "dsh-review-inbox",
+        "published": false,
+        "status": 404
       }
     },
     {
@@ -7866,8 +8248,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "ad6a4a3",
-        "lastCommit": "2026-12-13T23:13:20+08:00"
+        "head": "cd6e433",
+        "lastCommit": "2026-12-15T08:18:24+08:00"
       },
       "craft": {
         "agents": false,
@@ -7885,7 +8267,7 @@
       "npm": {
         "name": "dsh-review-lenses",
         "published": false,
-        "status": null
+        "status": 404
       }
     },
     {
@@ -7911,12 +8293,12 @@
       "displayName": "Review Reply Check",
       "displayNameZh": "审稿意见回应核对",
       "npmName": "dsh-review-reply-check",
-      "localVersion": "0.2.18",
+      "localVersion": "0.2.20",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "3012f1f",
-        "lastCommit": "2026-12-13T21:30:21+08:00"
+        "head": "553455e",
+        "lastCommit": "2026-12-15T18:28:14+08:00"
       },
       "craft": {
         "agents": true,
@@ -7964,12 +8346,12 @@
       "displayName": "RFQ Compare",
       "displayNameZh": "供应商比价",
       "npmName": "dsh-rfq-compare",
-      "localVersion": "0.2.9",
+      "localVersion": "0.2.10",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "394af7c",
-        "lastCommit": "2026-12-13T21:25:47+08:00"
+        "head": "65ff083",
+        "lastCommit": "2026-12-15T18:37:39+08:00"
       },
       "craft": {
         "agents": true,
@@ -8021,8 +8403,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "40a692f",
-        "lastCommit": "2026-12-13T21:34:20+08:00"
+        "head": "3d5ce74",
+        "lastCommit": "2026-12-15T09:02:18+08:00"
       },
       "craft": {
         "agents": true,
@@ -8074,8 +8456,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "cbffafc",
-        "lastCommit": "2026-12-13T21:25:48+08:00"
+        "head": "4f49fef",
+        "lastCommit": "2026-12-15T09:02:24+08:00"
       },
       "craft": {
         "agents": true,
@@ -8123,12 +8505,12 @@
       "displayName": "Safety Ledger Check",
       "displayNameZh": "施工安全资格台账核对",
       "npmName": "dsh-safety-ledger-check",
-      "localVersion": "0.1.11",
+      "localVersion": "0.1.12",
       "git": {
         "branch": "main",
-        "dirty": 0,
-        "head": "7900867",
-        "lastCommit": "2026-12-13T21:25:49+08:00"
+        "dirty": 7,
+        "head": "1e5c27d",
+        "lastCommit": "2026-12-15T08:59:26+08:00"
       },
       "craft": {
         "agents": true,
@@ -8154,6 +8536,106 @@
       }
     },
     {
+      "name": "dsh-sanctions",
+      "pkg": "dsh-sanctions",
+      "kind": "plugin",
+      "role": "plugin",
+      "repo": "https://github.com/PerryLink/dsh-sanctions",
+      "dir": "plugins/dsh-sanctions",
+      "tier": "U",
+      "status": "active",
+      "group": "",
+      "categories": [],
+      "installScope": "none",
+      "install": {
+        "pluginsTxt": false,
+        "pluginsDomainTxt": false,
+        "familyScope": null
+      },
+      "stars": null,
+      "displayName": "",
+      "displayNameZh": "",
+      "npmName": "dsh-sanctions",
+      "localVersion": "0.1.0",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "711a33d",
+        "lastCommit": "2026-12-14T23:11:16+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": false,
+        "typecheck": false,
+        "test": true,
+        "coverage": false,
+        "check": true,
+        "ciWorkflows": 1,
+        "readmeLanguages": 1,
+        "locales": 0,
+        "bigCodeFiles": 0,
+        "socialPreview": false
+      },
+      "npm": {
+        "name": "dsh-sanctions",
+        "published": false,
+        "status": 404
+      }
+    },
+    {
+      "name": "dsh-scaffold",
+      "pkg": "dsh-scaffold",
+      "kind": "infra",
+      "role": "infra",
+      "repo": "https://github.com/PerryLink/dsh-scaffold",
+      "dir": "plugins/dsh-scaffold",
+      "tier": "INF",
+      "status": "active",
+      "group": "dev",
+      "categories": [
+        "dev"
+      ],
+      "installScope": "mainline-default",
+      "install": {
+        "pluginsTxt": false,
+        "pluginsDomainTxt": false,
+        "familyScope": "mainline-default"
+      },
+      "stars": null,
+      "displayName": "Scaffold",
+      "displayNameZh": "插件工具包",
+      "npmName": "dsh-scaffold",
+      "localVersion": "0.2.5",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "61bdee8",
+        "lastCommit": "2026-12-15T18:55:04+08:00"
+      },
+      "craft": {
+        "agents": true,
+        "lint": false,
+        "typecheck": true,
+        "test": true,
+        "coverage": false,
+        "check": false,
+        "ciWorkflows": 8,
+        "readmeLanguages": 5,
+        "locales": 0,
+        "bigCodeFiles": 0,
+        "socialPreview": false
+      },
+      "npm": {
+        "name": "dsh-scaffold",
+        "published": true,
+        "latest": "0.2.5",
+        "deprecated": false,
+        "provenance": true,
+        "license": "Apache-2.0",
+        "drift": "sync"
+      }
+    },
+    {
       "name": "dsh-score",
       "pkg": "dsh-score",
       "kind": "plugin",
@@ -8176,12 +8658,12 @@
       "displayName": "Score",
       "displayNameZh": "插件评分",
       "npmName": "dsh-score",
-      "localVersion": "0.2.37",
+      "localVersion": "0.2.38",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "b68f47b",
-        "lastCommit": "2026-12-13T22:30:44+08:00"
+        "head": "6abecd2",
+        "lastCommit": "2026-12-15T08:18:17+08:00"
       },
       "craft": {
         "agents": true,
@@ -8199,33 +8681,56 @@
       "npm": {
         "name": "dsh-score",
         "published": true,
-        "latest": "0.2.31",
+        "latest": "0.2.38",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
       "name": "dsh-security-pack",
       "pkg": "dsh-security-pack-workspace",
-      "kind": "workspace",
+      "kind": "infra",
       "role": "infra",
       "repo": "https://github.com/PerryLink/dsh-security-pack",
       "dir": "plugins/dsh-security-pack",
       "tier": "INF",
       "status": "active",
-      "group": "",
-      "categories": [],
+      "group": "安全",
+      "categories": [
+        "agent"
+      ],
       "installScope": "mainline-default",
-      "stars": null,
-      "displayName": "",
-      "displayNameZh": "安全包",
+      "install": {
+        "pluginsTxt": true,
+        "pluginsDomainTxt": false,
+        "familyScope": "mainline-default"
+      },
+      "stars": 19,
+      "displayName": "Security Pack",
+      "displayNameZh": "安全技能包",
       "npmName": "dsh-security-pack-workspace",
-      "localVersion": "3.0.1",
-      "git": null,
-      "craft": null,
-      "note": "security skills pack (workspace clone, no git)",
+      "localVersion": "3.0.5",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "f36c383",
+        "lastCommit": "2026-12-15T08:17:59+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": false,
+        "typecheck": false,
+        "test": false,
+        "coverage": false,
+        "check": true,
+        "ciWorkflows": 5,
+        "readmeLanguages": 5,
+        "locales": 0,
+        "bigCodeFiles": 0,
+        "socialPreview": false
+      },
       "npm": {
         "name": "dsh-security-pack-workspace",
         "published": false,
@@ -8259,8 +8764,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "8ce8508",
-        "lastCommit": "2026-12-09T22:35:45+08:00"
+        "head": "0ccb515",
+        "lastCommit": "2026-12-15T18:31:38+08:00"
       },
       "craft": {
         "agents": true,
@@ -8278,11 +8783,11 @@
       "npm": {
         "name": "dsh-session-pin",
         "published": true,
-        "latest": "0.7.21",
+        "latest": "0.7.22",
         "deprecated": false,
-        "provenance": false,
+        "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -8308,12 +8813,12 @@
       "displayName": "Session Sync",
       "displayNameZh": "会话同步",
       "npmName": "dsh-session-sync",
-      "localVersion": "0.3.17",
+      "localVersion": "0.3.19",
       "git": {
         "branch": "main",
-        "dirty": 0,
-        "head": "9afd7e1",
-        "lastCommit": "2026-12-13T23:17:01+08:00"
+        "dirty": 7,
+        "head": "c3e06c1",
+        "lastCommit": "2026-12-15T18:47:09+08:00"
       },
       "craft": {
         "agents": true,
@@ -8331,9 +8836,9 @@
       "npm": {
         "name": "dsh-session-sync",
         "published": true,
-        "latest": "0.3.7",
+        "latest": "0.3.18",
         "deprecated": false,
-        "provenance": false,
+        "provenance": true,
         "license": "Apache-2.0",
         "drift": "ahead"
       }
@@ -8361,12 +8866,12 @@
       "displayName": "Settlement Docs",
       "displayNameZh": "竣工结算资料核对",
       "npmName": "dsh-settlement-docs",
-      "localVersion": "0.2.9",
+      "localVersion": "0.2.10",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "a94a662",
-        "lastCommit": "2026-12-13T22:44:55+08:00"
+        "head": "fbc022c",
+        "lastCommit": "2026-12-15T18:39:22+08:00"
       },
       "craft": {
         "agents": true,
@@ -8414,12 +8919,12 @@
       "displayName": "Sherlock username check",
       "displayNameZh": "公开用户名检查",
       "npmName": "dsh-sherlock",
-      "localVersion": "0.5.8",
+      "localVersion": "0.5.9",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "146e83e",
-        "lastCommit": "2026-12-13T23:22:02+08:00"
+        "head": "5fbd1ad",
+        "lastCommit": "2026-12-15T08:45:47+08:00"
       },
       "craft": {
         "agents": true,
@@ -8437,11 +8942,11 @@
       "npm": {
         "name": "dsh-sherlock",
         "published": true,
-        "latest": "0.5.1",
+        "latest": "0.5.9",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0 AND MIT",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -8471,8 +8976,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "31187c1",
-        "lastCommit": "2026-12-13T22:44:56+08:00"
+        "head": "58f9fd8",
+        "lastCommit": "2026-12-15T09:02:39+08:00"
       },
       "craft": {
         "agents": true,
@@ -8522,8 +9027,8 @@
       "git": {
         "branch": "batch/0.2.3-alpha.4",
         "dirty": 0,
-        "head": "d712b4e",
-        "lastCommit": "2026-12-09T21:30:52+08:00"
+        "head": "61291aa",
+        "lastCommit": "2026-12-15T18:34:01+08:00"
       },
       "craft": {
         "agents": true,
@@ -8567,12 +9072,12 @@
       "displayName": "SOE Decision Check",
       "displayNameZh": "三重一大决策台账核对",
       "npmName": "dsh-soe-decision-check",
-      "localVersion": "0.2.24",
+      "localVersion": "0.2.25",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "ab7aa8b",
-        "lastCommit": "2026-12-13T22:44:57+08:00"
+        "head": "85881f5",
+        "lastCommit": "2026-12-15T19:00:44+08:00"
       },
       "craft": {
         "agents": true,
@@ -8620,12 +9125,12 @@
       "displayName": "Soil & Groundwater Check",
       "displayNameZh": "土壤地下水监测核对",
       "npmName": "dsh-soilwater-check",
-      "localVersion": "0.2.18",
+      "localVersion": "0.2.19",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "a54b7a8",
-        "lastCommit": "2026-12-13T22:44:58+08:00"
+        "head": "f95150c",
+        "lastCommit": "2026-12-15T19:01:06+08:00"
       },
       "craft": {
         "agents": true,
@@ -8673,12 +9178,12 @@
       "displayName": "SOP Sync Check",
       "displayNameZh": "作业规程同步核对",
       "npmName": "dsh-sop-sync-check",
-      "localVersion": "0.2.18",
+      "localVersion": "0.2.19",
       "git": {
         "branch": "main",
-        "dirty": 0,
-        "head": "8934a60",
-        "lastCommit": "2026-12-13T22:47:49+08:00"
+        "dirty": 7,
+        "head": "a26c8fd",
+        "lastCommit": "2026-12-15T09:02:47+08:00"
       },
       "craft": {
         "agents": true,
@@ -8726,12 +9231,12 @@
       "displayName": "CNKI Source",
       "displayNameZh": "中文文献来源",
       "npmName": "dsh-source-cnki",
-      "localVersion": "0.1.11",
+      "localVersion": "0.1.12",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "01c3b0e",
-        "lastCommit": "2026-12-13T22:28:03+08:00"
+        "head": "2f7d243",
+        "lastCommit": "2026-12-15T08:26:43+08:00"
       },
       "craft": {
         "agents": true,
@@ -8749,11 +9254,11 @@
       "npm": {
         "name": "dsh-source-cnki",
         "published": true,
-        "latest": "0.1.4",
+        "latest": "0.1.12",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -8779,12 +9284,12 @@
       "displayName": "SPC Control Chart Check",
       "displayNameZh": "控制图常数核对",
       "npmName": "dsh-spc-gbt-adapter",
-      "localVersion": "0.2.19",
+      "localVersion": "0.2.20",
       "git": {
         "branch": "main",
-        "dirty": 0,
-        "head": "7752a2b",
-        "lastCommit": "2026-12-13T22:47:49+08:00"
+        "dirty": 7,
+        "head": "6946d9b",
+        "lastCommit": "2026-12-15T08:59:44+08:00"
       },
       "craft": {
         "agents": true,
@@ -8832,12 +9337,12 @@
       "displayName": "SR Ledger",
       "displayNameZh": "系统综述账本",
       "npmName": "dsh-sr-ledger",
-      "localVersion": "0.2.11",
+      "localVersion": "0.2.12",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "d7fecca",
-        "lastCommit": "2026-12-13T22:28:03+08:00"
+        "head": "9b583ea",
+        "lastCommit": "2026-12-15T08:31:58+08:00"
       },
       "craft": {
         "agents": true,
@@ -8855,11 +9360,11 @@
       "npm": {
         "name": "dsh-sr-ledger",
         "published": true,
-        "latest": "0.2.3",
+        "latest": "0.2.12",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -8885,12 +9390,12 @@
       "displayName": "Stat Check",
       "displayNameZh": "统计复算",
       "npmName": "dsh-statcheck",
-      "localVersion": "0.1.11",
+      "localVersion": "0.1.12",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "8092b86",
-        "lastCommit": "2026-12-13T22:28:04+08:00"
+        "head": "2dcc79d",
+        "lastCommit": "2026-12-15T08:10:17+08:00"
       },
       "craft": {
         "agents": true,
@@ -8908,11 +9413,11 @@
       "npm": {
         "name": "dsh-statcheck",
         "published": true,
-        "latest": "0.1.4",
+        "latest": "0.1.12",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -8938,12 +9443,12 @@
       "displayName": "Store Replenish",
       "displayNameZh": "门店补货建议",
       "npmName": "dsh-store-replenish",
-      "localVersion": "0.2.9",
+      "localVersion": "0.2.10",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "6c919b1",
-        "lastCommit": "2026-12-13T22:47:49+08:00"
+        "head": "8876eb3",
+        "lastCommit": "2026-12-15T18:38:35+08:00"
       },
       "craft": {
         "agents": true,
@@ -8991,12 +9496,12 @@
       "displayName": "Table Ingest",
       "displayNameZh": "表格入库",
       "npmName": "dsh-table-ingest",
-      "localVersion": "0.2.13",
+      "localVersion": "0.2.14",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "411f0b2",
-        "lastCommit": "2026-12-13T22:47:50+08:00"
+        "head": "1521ad0",
+        "lastCommit": "2026-12-15T18:40:30+08:00"
       },
       "craft": {
         "agents": true,
@@ -9044,12 +9549,12 @@
       "displayName": "Talk",
       "displayNameZh": "语音对话",
       "npmName": "dsh-talk",
-      "localVersion": "0.3.39",
+      "localVersion": "0.3.40",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "fced347",
-        "lastCommit": "2026-12-13T21:42:55+08:00"
+        "head": "35f6d2f",
+        "lastCommit": "2026-12-15T08:21:57+08:00"
       },
       "craft": {
         "agents": true,
@@ -9067,11 +9572,11 @@
       "npm": {
         "name": "dsh-talk",
         "published": true,
-        "latest": "0.3.32",
+        "latest": "0.3.40",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -9150,12 +9655,12 @@
       "displayName": "Tender Requirement Extract",
       "displayNameZh": "招标条款摘录核对",
       "npmName": "dsh-tender-extract",
-      "localVersion": "0.2.22",
+      "localVersion": "0.2.23",
       "git": {
         "branch": "main",
-        "dirty": 0,
-        "head": "f33efa4",
-        "lastCommit": "2026-12-13T22:49:11+08:00"
+        "dirty": 7,
+        "head": "e63da94",
+        "lastCommit": "2026-12-15T09:02:54+08:00"
       },
       "craft": {
         "agents": true,
@@ -9203,12 +9708,12 @@
       "displayName": "Tender Scoring Matrix Check",
       "displayNameZh": "评标评分矩阵核对",
       "npmName": "dsh-tender-matrix",
-      "localVersion": "0.2.24",
+      "localVersion": "0.2.26",
       "git": {
         "branch": "main",
-        "dirty": 0,
-        "head": "8a5d3a8",
-        "lastCommit": "2026-12-13T22:49:14+08:00"
+        "dirty": 7,
+        "head": "cc2c68f",
+        "lastCommit": "2026-12-15T09:03:01+08:00"
       },
       "craft": {
         "agents": true,
@@ -9256,12 +9761,12 @@
       "displayName": "Tender Requirements",
       "displayNameZh": "招标要求抽取",
       "npmName": "dsh-tender-requirements",
-      "localVersion": "0.2.13",
+      "localVersion": "0.2.14",
       "git": {
         "branch": "main",
-        "dirty": 0,
-        "head": "9a030c4",
-        "lastCommit": "2026-12-13T22:49:15+08:00"
+        "dirty": 9,
+        "head": "023dc11",
+        "lastCommit": "2026-12-15T18:44:03+08:00"
       },
       "craft": {
         "agents": true,
@@ -9309,12 +9814,12 @@
       "displayName": "Test Drive",
       "displayNameZh": "装机试驾",
       "npmName": "dsh-test-drive",
-      "localVersion": "0.3.36",
+      "localVersion": "0.3.37",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "10d0d0a",
-        "lastCommit": "2026-12-13T22:42:48+08:00"
+        "head": "9d35723",
+        "lastCommit": "2026-12-15T08:30:04+08:00"
       },
       "craft": {
         "agents": true,
@@ -9332,11 +9837,11 @@
       "npm": {
         "name": "dsh-test-drive",
         "published": true,
-        "latest": "0.3.29",
+        "latest": "0.3.37",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -9366,8 +9871,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "c07201b",
-        "lastCommit": "2026-12-13T22:57:16+08:00"
+        "head": "d46ccab",
+        "lastCommit": "2026-12-14T00:24:44+08:00"
       },
       "craft": {
         "agents": true,
@@ -9416,12 +9921,12 @@
       "displayName": "Full-page translation",
       "displayNameZh": "整页翻译",
       "npmName": "dsh-translate",
-      "localVersion": "0.3.16",
+      "localVersion": "0.3.17",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "c739dd2",
-        "lastCommit": "2026-12-13T23:22:55+08:00"
+        "head": "0443775",
+        "lastCommit": "2026-12-15T08:42:34+08:00"
       },
       "craft": {
         "agents": true,
@@ -9439,11 +9944,11 @@
       "npm": {
         "name": "dsh-translate",
         "published": true,
-        "latest": "0.3.8",
+        "latest": "0.3.17",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -9469,12 +9974,12 @@
       "displayName": "Travel reconciliation & policy check",
       "displayNameZh": "差旅对账与政策检查",
       "npmName": "dsh-travel-recon",
-      "localVersion": "0.2.8",
+      "localVersion": "0.2.9",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "6feb26e",
-        "lastCommit": "2026-12-13T22:49:12+08:00"
+        "head": "b51fbde",
+        "lastCommit": "2026-12-15T18:49:31+08:00"
       },
       "craft": {
         "agents": true,
@@ -9526,8 +10031,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "c9e3ec6",
-        "lastCommit": "2026-12-13T23:22:54+08:00"
+        "head": "346daac",
+        "lastCommit": "2026-12-15T18:56:59+08:00"
       },
       "craft": {
         "agents": true,
@@ -9596,7 +10101,7 @@
       "npm": {
         "name": "dsh-wechat",
         "published": true,
-        "latest": "0.17.1",
+        "latest": "0.17.2",
         "deprecated": false,
         "provenance": true,
         "license": "MIT",
@@ -9626,12 +10131,12 @@
       "displayName": "Zotero Bridge",
       "displayNameZh": "Zotero 桥",
       "npmName": "dsh-zotero-bridge",
-      "localVersion": "0.1.10",
+      "localVersion": "0.1.11",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "b91ae89",
-        "lastCommit": "2026-12-13T21:58:25+08:00"
+        "head": "8187cb7",
+        "lastCommit": "2026-12-15T08:21:02+08:00"
       },
       "craft": {
         "agents": true,
@@ -9649,11 +10154,11 @@
       "npm": {
         "name": "dsh-zotero-bridge",
         "published": true,
-        "latest": "0.1.2",
+        "latest": "0.1.11",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {

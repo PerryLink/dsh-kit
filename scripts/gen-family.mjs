@@ -39,10 +39,14 @@ const repoOf = (spec) => ({ '@perrylink/dsh-github': 'dsh-github', '@perrylink/d
 // summary for them. Keep a small curated Chinese display-name fallback here so
 // `summary_zh` is never blank while the market catalog stays plugin-only.
 const INFRA_ZH = new Map([
+  ['dsh-audit-log', '审计日志'],
   ['dsh-catalog', '家族目录'],
+  ['dsh-certification', '插件认证'],
   ['dsh-clinic', '插件医生'],
   ['dsh-codemod', '代码迁移'],
   ['dsh-decision-record', '决策记录'],
+  ['dsh-famling', '像素桌宠'],
+  ['dsh-fin-statement', '三表勾稽'],
   ['dsh-github-bot', 'GitHub 机器人'],
   ['dsh-install-audit', '安装审计'],
   ['dsh-install-ledger', '安装台账'],
@@ -53,6 +57,8 @@ const INFRA_ZH = new Map([
   ['dsh-plugin-upgrade-016', '插件升级 0.16'],
   ['dsh-research-bench', '研究基准'],
   ['dsh-review-lenses', '评审透镜'],
+  ['dsh-review-inbox', '复核收件箱'],
+  ['dsh-scaffold', '插件脚手架'],
   ['dsh-security-pack', '安全包'],
   ['dsh-skill-pack-security', '技能安全包'],
   ['dsh-wechat', '微信桥'],
@@ -60,7 +66,7 @@ const INFRA_ZH = new Map([
   ['dsh-os-suite', 'OS 运维套件'],
 ])
 
-const INFRA = new Set(['dsh-kit', 'dsh-plugin-tools', 'dsh-family-catalog', 'dsh-catalog', 'dsh-plugin-portal', 'dsh-plugin-certification', 'dsh-plugin-guide', 'dsh-primer', 'dsh-clinic', 'dsh-codemod', 'dsh-security-pack', 'dsh-eval-pack', 'dsh-test-kit', 'dsh-community-bench', 'dsh-plugin-upgrade-015', 'dsh-plugin-upgrade-016', 'dsh-policy-ledger', 'dsh-cert-mcp', 'dsh-check-pack', 'dsh-plugin-dev', 'dsh-plugin-doctor', 'dsh-plugin-kit']);
+const INFRA = new Set(['dsh-kit', 'dsh-plugin-tools', 'dsh-family-catalog', 'dsh-catalog', 'dsh-plugin-portal', 'dsh-plugin-certification', 'dsh-certification', 'dsh-scaffold', 'dsh-plugin-guide', 'dsh-primer', 'dsh-clinic', 'dsh-codemod', 'dsh-security-pack', 'dsh-eval-pack', 'dsh-test-kit', 'dsh-community-bench', 'dsh-plugin-upgrade-015', 'dsh-plugin-upgrade-016', 'dsh-policy-ledger', 'dsh-cert-mcp', 'dsh-check-pack', 'dsh-plugin-dev', 'dsh-plugin-doctor', 'dsh-plugin-kit']);
 const WORKSPACE_DIRS = [
   { name: 'dsh-clinic', role: 'infra', note: 'doctor (workspace clone, no git)' },
   { name: 'dsh-codemod', role: 'infra', note: 'upgrade codemod (workspace clone, no git)' },

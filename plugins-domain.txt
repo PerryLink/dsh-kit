@@ -34,5 +34,5 @@ dsh-qms-capa  # FROZEN — see the repo README
 dsh-safety-ledger-check
 dsh-table-ingest
 dsh-tender-requirements
-dsh-research-suite-plugin  # research suite bundle (13 members)
+@perrylink/dsh-research-suite  # research suite bundle (13 members)
 dsh-travel-recon
