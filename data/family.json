@@ -1,10 +1,10 @@
 {
   "schema": "dsh-family/2",
-  "generatedAt": "2026-12-15T11:47:41.846Z",
+  "generatedAt": "2026-12-15T12:03:19.147Z",
   "generatedBy": "dsh-kit/scripts/gen-family.mjs",
   "note": "Full-family registry. Install rosters remain plugins.txt (mainline) and plugins-domain.txt (opt-in); data/repos.json remains the legacy curated roster view.",
   "workspace": "/mnt/d/Projects/dsh/plugins",
-  "npmSnapshot": "2026-12-15T11:36:18.033Z",
+  "npmSnapshot": "2026-12-15T12:03:19.142Z",
   "counts": {
     "entries": 193,
     "external": 5,
@@ -940,8 +940,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "fe889a5",
-        "lastCommit": "2026-12-15T19:39:48+08:00"
+        "head": "0690150",
+        "lastCommit": "2026-12-15T19:58:10+08:00"
       },
       "craft": {
         "agents": true,
@@ -1089,8 +1089,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "b6d9205",
-        "lastCommit": "2026-12-15T18:59:12+08:00"
+        "head": "de7e542",
+        "lastCommit": "2026-12-15T20:01:11+08:00"
       },
       "craft": {
         "agents": true,
@@ -5108,12 +5108,12 @@
       "displayName": "Locator",
       "displayNameZh": "全盘文件搜索",
       "npmName": "dsh-locator",
-      "localVersion": "0.24.3",
+      "localVersion": "0.24.4",
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "5e5cfa8",
-        "lastCommit": "2026-12-15T19:43:33+08:00"
+        "head": "396932a",
+        "lastCommit": "2026-12-15T19:59:01+08:00"
       },
       "craft": {
         "agents": true,
@@ -6683,8 +6683,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "45af9b4",
-        "lastCommit": "2026-12-13T22:57:17+08:00"
+        "head": "98ed4cc",
+        "lastCommit": "2026-12-15T19:56:42+08:00"
       },
       "craft": {
         "agents": false,
@@ -6732,8 +6732,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "2df5308",
-        "lastCommit": "2026-12-14T00:24:36+08:00"
+        "head": "b1c2a8a",
+        "lastCommit": "2026-12-15T19:56:46+08:00"
       },
       "craft": {
         "agents": true,
@@ -6836,8 +6836,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "3b61003",
-        "lastCommit": "2026-12-15T19:40:06+08:00"
+        "head": "9b65559",
+        "lastCommit": "2026-12-15T20:01:35+08:00"
       },
       "craft": {
         "agents": true,
@@ -6889,8 +6889,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "66fd9f2",
-        "lastCommit": "2026-12-13T22:57:12+08:00"
+        "head": "14113f5",
+        "lastCommit": "2026-12-15T19:56:53+08:00"
       },
       "craft": {
         "agents": true,
@@ -7679,8 +7679,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "1bbee3f",
-        "lastCommit": "2026-12-14T00:24:39+08:00"
+        "head": "7766057",
+        "lastCommit": "2026-12-15T19:56:56+08:00"
       },
       "craft": {
         "agents": true,
@@ -7836,8 +7836,8 @@
       "git": {
         "branch": "main",
         "dirty": 0,
-        "head": "1590cd0",
-        "lastCommit": "2026-12-14T00:24:41+08:00"
+        "head": "30b6424",
+        "lastCommit": "2026-12-15T19:57:00+08:00"
       },
       "craft": {
         "agents": true,
