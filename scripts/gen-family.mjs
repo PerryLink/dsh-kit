@@ -262,7 +262,11 @@ const json = JSON.stringify(doc, null, 2) + '\n';
 if (CHECK) {
   let prev = '';
   try { prev = read(OUT); } catch {}
-  if (prev !== json) { console.error('family.json is stale - run: node scripts/gen-family.mjs'); process.exit(1); }
+  // generatedAt is the wall-clock stamp of the generation run, not data. Ignore
+  // it when checking freshness so `--check` can actually succeed against the
+  // file written a second earlier; every data field is still compared exactly.
+  const comparable = (text) => { try { const parsed = JSON.parse(text); delete parsed.generatedAt; return JSON.stringify(parsed); } catch { return text; } };
+  if (comparable(prev) !== comparable(json)) { console.error('family.json is stale - run: node scripts/gen-family.mjs'); process.exit(1); }
   console.log('family.json is up to date (' + family.length + ' entries)');
   process.exit(0);
 }
