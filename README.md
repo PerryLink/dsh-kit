@@ -283,4 +283,6 @@ Two surfaces are catalog-only, installed by name and deliberately absent from `p
 
 ## Compatibility coverage
 
-[HCB](https://github.com/PerryLink/dsh-hcb) 0.14.0 records **143 rows — 129 checked + 14 tested** — the full 112-package family roster (34 mainline-default + 53 opt-in + 10 catalog-only + 15 domain) plus 31 external plugins — with **3 FLOW `manual`** and **gate 2 blocked · 31 review · 108 pilot · 2 `production-candidate`** (`dsh-auto-review` and `dsh-plugin-guide` are the two PCs; 14 rows passed a real G0–G3 boot on host 0.2.2-rc.3 and the other 129 rows are checked), checker **143/143 rows on `dsh-standards@1.7.0`**. CI can call `PerryLink/dsh-hcb-action@main`.
+[HCB](https://github.com/PerryLink/dsh-hcb) 0.15.0 records **143 rows — 129 checked + 14 tested** — the full 112-package family roster (34 mainline-default + 53 opt-in + 10 catalog-only + 15 domain) plus 31 external plugins — with **3 FLOW `manual`** and **gate 2 blocked · 31 review · 108 pilot · 2 `production-candidate`** (`dsh-auto-review` and `dsh-plugin-guide` are the two PCs; 14 rows passed a real G0–G3 boot on host 0.2.2-rc.3 and the other 129 rows are checked), checker **143/143 rows on `dsh-standards@1.7.0`**. CI can call `PerryLink/dsh-hcb-action@main`.
+
+A separate runtime layer adds **166 rows / 1,131 evidence files** (83 rows at 0.3.0-rc.2 + 83 at 0.3.0-rc.3; runtime latestHost=0.3.0-rc.3); it does not relabel the 143-row declared matrix.

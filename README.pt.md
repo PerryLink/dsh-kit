@@ -247,4 +247,6 @@ Duas superfícies são apenas de catálogo, são instaladas pelo nome e ficam de
 
 ## Cobertura de compatibilidade
 
-[HCB](https://github.com/PerryLink/dsh-hcb) 0.14.0 registra **143 linhas — 129 checked + 14 tested** — o roster completo de 112 pacotes da família (34 mainline-default + 53 opt-in + 10 catalog-only + 15 domain) mais 31 plugins externos — com **3 FLOW `manual`** e **portão 2 blocked · 31 review · 108 pilot · 2 `production-candidate`** (`dsh-auto-review` e `dsh-plugin-guide` são os dois PC; 14 linhas passaram por um boot G0–G3 real no host 0.2.2-rc.3 e as outras 129 linhas estão checked), e o checker marca **143/143 linhas em `dsh-standards@1.7.0`**. A CI pode chamar `PerryLink/dsh-hcb-action@main`.
+[HCB](https://github.com/PerryLink/dsh-hcb) 0.15.0 registra **143 linhas — 129 checked + 14 tested** — o roster completo de 112 pacotes da família (34 mainline-default + 53 opt-in + 10 catalog-only + 15 domain) mais 31 plugins externos — com **3 FLOW `manual`** e **portão 2 blocked · 31 review · 108 pilot · 2 `production-candidate`** (`dsh-auto-review` e `dsh-plugin-guide` são os dois PC; 14 linhas passaram por um boot G0–G3 real no host 0.2.2-rc.3 e as outras 129 linhas estão checked), e o checker marca **143/143 linhas em `dsh-standards@1.7.0`**. A CI pode chamar `PerryLink/dsh-hcb-action@main`.
+
+Uma camada de runtime separada acrescenta **166 linhas / 1.131 arquivos de evidência** (83 linhas para 0.3.0-rc.2 + 83 para 0.3.0-rc.3; latestHost de runtime=0.3.0-rc.3); não reclassifica a matriz declarada de 143 linhas.

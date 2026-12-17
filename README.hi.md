@@ -247,4 +247,6 @@ issues और फ़ीचर अनुरोध संबंधित प्ल
 
 ## संगतता कवरेज
 
-[HCB](https://github.com/PerryLink/dsh-hcb) 0.14.0 **143 पंक्तियाँ — 129 checked + 14 tested** दर्ज करता है — पूरा 112-पैकेज परिवार roster (34 mainline-default + 53 opt-in + 10 catalog-only + 15 domain) और 31 बाहरी प्लगइन — **3 FLOW `manual`** तथा **गेट 2 blocked · 31 review · 108 pilot · 2 `production-candidate`** के साथ (`dsh-auto-review` और `dsh-plugin-guide` दोनों PC हैं; 14 पंक्तियों ने host 0.2.2-rc.3 पर वास्तविक G0–G3 boot पास किया और शेष 129 पंक्तियाँ checked हैं), और checker **`dsh-standards@1.7.0` पर 143/143 पंक्तियाँ** दर्ज करता है। CI `PerryLink/dsh-hcb-action@main` को कॉल कर सकती है।
+[HCB](https://github.com/PerryLink/dsh-hcb) 0.15.0 **143 पंक्तियाँ — 129 checked + 14 tested** दर्ज करता है — पूरा 112-पैकेज परिवार roster (34 mainline-default + 53 opt-in + 10 catalog-only + 15 domain) और 31 बाहरी प्लगइन — **3 FLOW `manual`** तथा **गेट 2 blocked · 31 review · 108 pilot · 2 `production-candidate`** के साथ (`dsh-auto-review` और `dsh-plugin-guide` दोनों PC हैं; 14 पंक्तियों ने host 0.2.2-rc.3 पर वास्तविक G0–G3 boot पास किया और शेष 129 पंक्तियाँ checked हैं), और checker **`dsh-standards@1.7.0` पर 143/143 पंक्तियाँ** दर्ज करता है। CI `PerryLink/dsh-hcb-action@main` को कॉल कर सकती है।
+
+एक अलग runtime परत **166 पंक्तियाँ / 1,131 प्रमाण फ़ाइलें** जोड़ती है (0.3.0-rc.2 की 83 पंक्तियाँ + 0.3.0-rc.3 की 83; runtime latestHost=0.3.0-rc.3); यह 143-पंक्ति declared matrix को नहीं बदलती।
