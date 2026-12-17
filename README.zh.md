@@ -258,4 +258,4 @@ npm run test:market    # offline generator fixtures
 
 ## 兼容性覆盖
 
-[HCB](https://github.com/PerryLink/dsh-hcb) 0.12.0 记录 **143 行——136 项已检查 + 7 项已实测**——即完整的 112 包家族名册（34 个主线默认 + 53 个可选 + 10 个仅目录 + 15 个领域）加上 31 个外部插件——并记录 **3 条 FLOW `manual`** 与 **gate 2 受阻 · 31 条 review · 109 条 pilot · 1 条 `production-candidate`**（`dsh-plugin-guide@0.5.9` 是唯一的 PC；另有六行已实测：`dsh-budget@0.4.26`、`dsh-defend@0.3.28`、`dsh-mask@0.2.25`、`dsh-memento@0.5.31`、`dsh-observe@0.2.28`、`dsh-test-drive@0.3.26`；其余 136 行未实测），检查器**在 `dsh-standards@1.7.0` 上 143/143 行通过**。CI 可以调用 `PerryLink/dsh-hcb-action@main`。
+[HCB](https://github.com/PerryLink/dsh-hcb) 0.14.0 记录 **143 行——129 项已检查 + 14 项已实测**——即完整的 112 包家族名册（34 个主线默认 + 53 个可选 + 10 个仅目录 + 15 个领域）加上 31 个外部插件——并记录 **3 条 FLOW `manual`** 与 **gate 2 受阻 · 31 条 review · 108 条 pilot · 2 条 `production-candidate`**（`dsh-auto-review` 与 `dsh-plugin-guide` 是仅有的两个 PC；14 行已在 host 0.2.2-rc.3 上通过真实 G0–G3 启动测试，其余 129 行为 checked），检查器**在 `dsh-standards@1.7.0` 上 143/143 行通过**。CI 可以调用 `PerryLink/dsh-hcb-action@main`。

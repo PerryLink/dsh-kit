@@ -276,6 +276,11 @@ Two surfaces are catalog-only, installed by name and deliberately absent from `p
   `dsh plugin --profile <name> add dsh-research-suite-plugin`.
 
 
+## Trust Suite
+
+[`suites/trust/`](suites/trust/README.md) installs the review-and-audit stack as one entry point: `dsh-auto-review`, `dsh-permission-rules`, `dsh-audit-log` and `dsh-review-inbox`. The first two are on npm; the latter two are not published yet and the installer pins them to GitHub 0.2.0 commits. `dsh-fin-statement`, `dsh-insurance-claim` and `dsh-sanctions` are also pending npm. Because `plugins.txt` accepts only published npm specs, these five pending packages stay outside the 95-spec roster until publication.
+
+
 ## Compatibility coverage
 
-[HCB](https://github.com/PerryLink/dsh-hcb) 0.12.0 records **143 rows — 136 checked + 7 tested** — the full 112-package family roster (34 mainline-default + 53 opt-in + 10 catalog-only + 15 domain) plus 31 external plugins — with **3 FLOW `manual`** and **gate 2 blocked · 31 review · 109 pilot · 1 `production-candidate`** (`dsh-plugin-guide@0.5.9` is the only PC; six further rows are tested: `dsh-budget@0.4.26`, `dsh-defend@0.3.28`, `dsh-mask@0.2.25`, `dsh-memento@0.5.31`, `dsh-observe@0.2.28`, `dsh-test-drive@0.3.26`; the other 136 rows are not), checker **143/143 rows on `dsh-standards@1.7.0`**. CI can call `PerryLink/dsh-hcb-action@main`.
+[HCB](https://github.com/PerryLink/dsh-hcb) 0.14.0 records **143 rows — 129 checked + 14 tested** — the full 112-package family roster (34 mainline-default + 53 opt-in + 10 catalog-only + 15 domain) plus 31 external plugins — with **3 FLOW `manual`** and **gate 2 blocked · 31 review · 108 pilot · 2 `production-candidate`** (`dsh-auto-review` and `dsh-plugin-guide` are the two PCs; 14 rows passed a real G0–G3 boot on host 0.2.2-rc.3 and the other 129 rows are checked), checker **143/143 rows on `dsh-standards@1.7.0`**. CI can call `PerryLink/dsh-hcb-action@main`.

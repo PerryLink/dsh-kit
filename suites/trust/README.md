@@ -10,10 +10,14 @@ reviewable and auditable:
 | `dsh-audit-log` | local hash-chained audit log with SIEM export | **GitHub only today** |
 | `dsh-review-inbox` | human-exception queue for auto-review fallbacks and permission asks | **GitHub only today** |
 
-`dsh-audit-log` and `dsh-review-inbox` are not on npm yet; the installer uses
-their GitHub sources so the suite is usable before an npm publication. The
-packages keep their own names, manifests and versions — this directory is an
-entry point, not a new brand or a bundle package.
+`dsh-audit-log` and `dsh-review-inbox` are not on npm yet; the installer pins
+their GitHub sources to 0.2.0 commits so the suite is usable before an npm
+publication. The dsh-kit roster (`plugins.txt`) only accepts published npm
+specs, so these two — and the other pending-npm packages `dsh-fin-statement`,
+`dsh-insurance-claim` and `dsh-sanctions` — stay outside the 95-spec roster
+until they are published. The packages keep their own names, manifests and
+versions — this directory is an entry point, not a new brand or a bundle
+package.
 
 ## Install
 
@@ -38,8 +42,28 @@ suite does not change their defaults.
 
 ## Verify
 
+The patch ids are `dsh-auto-review`, `permission-rules` (not
+`dsh-permission-rules`), `dsh-audit-log` and `dsh-review-inbox`. To check the
+profile you installed into:
+
 ```sh
-dsh --profile web --dump-config | grep -E 'id: (dsh-auto-review|dsh-permission-rules|dsh-audit-log|dsh-review-inbox)'
+dsh --profile web --dump-config \
+  | grep -E 'id: (dsh-auto-review|permission-rules|dsh-audit-log|dsh-review-inbox)'
 ```
+
+If `--dump-config` fails with `patch: entry "..." not found` for an entry this
+suite does not install (for example `dsh-locator`), that profile's own
+`cordis.patch.yml` is stale; it is not a Trust Suite problem. Verify the suite
+in a throwaway profile without touching the existing profile:
+
+```sh
+TRUST_HOME=$(mktemp -d)
+DSH_HOME="$TRUST_HOME" ./suites/trust/install-trust.sh verify
+DSH_HOME="$TRUST_HOME" dsh --profile verify --dump-config \
+  | grep -E 'id: (dsh-auto-review|permission-rules|dsh-audit-log|dsh-review-inbox)'
+```
+
+Four matching `id:` rows prove the bundle patches resolve to the expected
+entries. Remove the throwaway directory when you are done.
 
 `not affiliated with DeepSeek`. The packages remain community projects.
