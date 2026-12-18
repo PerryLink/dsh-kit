@@ -35,7 +35,8 @@ suite does not change their defaults.
 
 1. `dsh-auto-review` reviews approval requests with a second model.
 2. `dsh-permission-rules` decides allow/ask/deny before the request reaches the
-   tool, including network-host rules.
+   tool, including network-host rules. 0.10.0 adds optional per-tool call
+   quotas (e.g. `mcp__*` with a sliding window) with audit; see its README.
 3. `dsh-audit-log` writes a tamper-evident local audit chain; rejected network
    connections, auto-review verdicts, and CUA operation/approval evidence
    (`cua.operation` / `cua.approval`) can be ingested automatically. CUA
