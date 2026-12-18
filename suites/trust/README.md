@@ -7,12 +7,13 @@ reviewable and auditable:
 |---|---|---|
 | `dsh-auto-review` | second-model review of approval requests | npm / GitHub |
 | `dsh-permission-rules` | declarative allow/ask/deny rules, including network policy | npm / GitHub |
-| `dsh-audit-log` | local hash-chained audit log with SIEM export | **GitHub only today** |
+| `dsh-audit-log` | local hash-chained audit log with CUA operation/approval evidence + SIEM export | **GitHub only today** |
 | `dsh-review-inbox` | human-exception queue for auto-review fallbacks and permission asks | **GitHub only today** |
 
 `dsh-audit-log` and `dsh-review-inbox` are not on npm yet; the installer pins
-their GitHub sources to 0.2.0 commits so the suite is usable before an npm
-publication. The dsh-kit roster (`plugins.txt`) only accepts published npm
+their GitHub sources to fixed commits (`dsh-audit-log` 0.3.0 with CUA
+operation/approval evidence; `dsh-review-inbox` 0.2.0) so the suite is usable
+before an npm publication. The dsh-kit roster (`plugins.txt`) only accepts published npm
 specs, so these two — and the other pending-npm packages `dsh-fin-statement`,
 `dsh-insurance-claim` and `dsh-sanctions` — stay outside the 95-spec roster
 until they are published. The packages keep their own names, manifests and
@@ -36,7 +37,13 @@ suite does not change their defaults.
 2. `dsh-permission-rules` decides allow/ask/deny before the request reaches the
    tool, including network-host rules.
 3. `dsh-audit-log` writes a tamper-evident local audit chain; rejected network
-   connections and auto-review verdicts can be ingested automatically.
+   connections, auto-review verdicts, and CUA operation/approval evidence
+   (`cua.operation` / `cua.approval`) can be ingested automatically. CUA
+   approvals are observed through the user-questions waterfall (best effort,
+   not a veto and not a native durable approval event); operation records say
+   `settled`/`failed`, not native success/failure. For an incident pack, pair
+   it with `dsh-ir` (`github:PerryLink/dsh-ir#v0.2.0`, optional, not installed
+   by this script).
 4. `dsh-review-inbox` records human exceptions, so a review decision is not
    lost when the model cannot finish the review.
 
