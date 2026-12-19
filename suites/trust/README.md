@@ -7,18 +7,16 @@ reviewable and auditable:
 |---|---|---|
 | `dsh-auto-review` | second-model review of approval requests | npm / GitHub |
 | `dsh-permission-rules` | declarative allow/ask/deny rules, including network policy | npm / GitHub |
-| `dsh-audit-log` | local hash-chained audit log with CUA operation/approval evidence + SIEM export | **GitHub only today** |
-| `dsh-review-inbox` | human-exception queue for auto-review fallbacks and permission asks | **GitHub only today** |
+| `dsh-audit-log` | local hash-chained audit log with CUA operation/approval evidence + SIEM export | npm / GitHub |
+| `dsh-review-inbox` | human-exception queue for auto-review fallbacks and permission asks | npm / GitHub |
 
-`dsh-audit-log` and `dsh-review-inbox` are not on npm yet; the installer pins
-their GitHub sources to fixed commits (`dsh-audit-log` 0.3.0 with CUA
-operation/approval evidence; `dsh-review-inbox` 0.2.0) so the suite is usable
-before an npm publication. The dsh-kit roster (`plugins.txt`) only accepts published npm
-specs, so these two — and the other pending-npm packages `dsh-fin-statement`,
-`dsh-insurance-claim` and `dsh-sanctions` — stay outside the 95-spec roster
-until they are published. The packages keep their own names, manifests and
-versions — this directory is an entry point, not a new brand or a bundle
-package.
+All four packages are on npm as of 2026-12-19 (`dsh-audit-log@0.3.1`,
+`dsh-review-inbox@0.2.1`); the installer now uses npm specs. The dsh-kit
+roster (`plugins.txt`) remains the 95-spec mainline for now; the newly
+published packages (`dsh-fin-statement`, `dsh-insurance-claim`, `dsh-sanctions`
+and the five workbenches) can be added in a future roster revision. The
+packages keep their own names, manifests and versions — this directory is an
+entry point, not a new brand or a bundle package.
 
 ## Install
 
@@ -47,6 +45,9 @@ suite does not change their defaults.
    by this script).
 4. `dsh-review-inbox` records human exceptions, so a review decision is not
    lost when the model cannot finish the review.
+
+Optional: `dsh-review-lenses` (npm `0.2.0`) adds review lenses for diffs; it
+is not installed by this script because it needs the forge bundle.
 
 ## Verify
 

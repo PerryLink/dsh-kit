@@ -278,7 +278,7 @@ Two surfaces are catalog-only, installed by name and deliberately absent from `p
 
 ## Trust Suite
 
-[`suites/trust/`](suites/trust/README.md) installs the review-and-audit stack as one entry point: `dsh-auto-review`, `dsh-permission-rules`, `dsh-audit-log` and `dsh-review-inbox`. The first two are on npm; the latter two are not published yet and the installer pins them to fixed GitHub commits (`dsh-audit-log` 0.3.0 with CUA operation/approval evidence; `dsh-review-inbox` 0.2.0). `dsh-fin-statement`, `dsh-insurance-claim` and `dsh-sanctions` are also pending npm. Because `plugins.txt` accepts only published npm specs, these five pending packages stay outside the 95-spec roster until publication.
+[`suites/trust/`](suites/trust/README.md) installs the review-and-audit stack as one entry point: `dsh-auto-review`, `dsh-permission-rules`, `dsh-audit-log` and `dsh-review-inbox`. All four are on npm as of 2026-12-19 (`dsh-audit-log@0.3.1`, `dsh-review-inbox@0.2.1`), and the installer now uses npm specs. Newly published `dsh-fin-statement`, `dsh-insurance-claim`, `dsh-sanctions` and the five workbenches are outside the 95-spec mainline roster for now; they can be added in a future roster revision. For a curated first-wave list, see [`market/official-ready/`](market/official-ready/README.md).
 
 
 ## Compatibility coverage

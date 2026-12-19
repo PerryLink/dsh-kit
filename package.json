@@ -9,7 +9,10 @@
   "scripts": {
     "build:market": "node scripts/build-market-index.mjs",
     "check:market": "node scripts/market-check.mjs",
-    "test:market": "node --test scripts/market.test.mjs"
+    "test:market": "node --test scripts/market.test.mjs",
+    "build:official-ready": "node scripts/build-official-ready-index.mjs",
+    "check:official-ready": "node scripts/build-official-ready-index.mjs --check",
+    "test:official-ready": "node --test scripts/official-ready.test.mjs"
   },
   "devDependencies": {
     "@deepseek-ai/dsh-plugin-market-index": "0.2.2-rc.1",
