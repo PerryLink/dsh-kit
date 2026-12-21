@@ -4,7 +4,7 @@
   "type": "module",
   "description": "Market index tooling for the PerryLink DSH plugin roster.",
   "engines": {
-    "node": ">=22"
+    "node": ">=24.9.0 <25"
   },
   "scripts": {
     "build:market": "node scripts/build-market-index.mjs",
