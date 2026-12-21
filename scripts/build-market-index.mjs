@@ -12,6 +12,7 @@ import {
   mapLimit,
   readDenylist,
   readDisplay,
+  readYankList,
   roster,
   serialize,
 } from './market-lib.mjs';
@@ -23,6 +24,7 @@ function parseArgs(argv) {
     family: 'family.txt',
     denylist: 'market/denylist.txt',
     display: 'market/display.json',
+    yanklist: 'market/yank-list.json',
     out: 'market',
     registry: PUBLIC_REGISTRY,
     concurrency: 8,
@@ -39,6 +41,7 @@ function parseArgs(argv) {
       case '--family': opts.family = value; break;
       case '--denylist': opts.denylist = value; break;
       case '--display': opts.display = value; break;
+      case '--yanklist': opts.yanklist = value; break;
       case '--out': opts.out = value; break;
       case '--registry': opts.registry = value; break;
       case '--concurrency': opts.concurrency = Number(value); break;
@@ -57,6 +60,7 @@ async function main() {
   const specs = roster({ pluginsFile: file(opts.plugins), familyFile: file(opts.family) });
   const denylist = readDenylist(file(opts.denylist));
   const display = readDisplay(file(opts.display));
+  const yankList = readYankList(file(opts.yanklist));
   const targets = specs.filter((spec) => !denylist.has(spec.name));
   console.log(`roster: ${specs.length} specs, ${targets.length} to fetch (${denylist.size} denylisted)`);
 
@@ -83,6 +87,7 @@ async function main() {
     packuments,
     denylist,
     display,
+    yankList,
     registry: opts.registry,
   });
   let parsed;

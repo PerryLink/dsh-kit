@@ -1,0 +1,60 @@
+name: upstream-dsh-watcher
+
+on:
+  schedule:
+    # Check upstream deepseek-ai/deepseek-harness releases every 6 hours (for 24-48h <0.4.0-0 response window)
+    - cron: '15 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  watch-upstream:
+    name: Check upstream DeepSeek Harness releases (<0.4.0-0 guard)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const { data: releases } = await github.rest.repos.listReleases({
+              owner: 'deepseek-ai',
+              repo: 'deepseek-harness',
+              per_page: 5,
+            });
+            const published = releases.filter((r) => !r.draft);
+            if (!published.length) {
+              core.info('No upstream releases found.');
+              return;
+            }
+            const latest = published[0];
+            const tag = latest.tag_name;
+            const isBreakingCeiling = /^dsh-v?0\.[4-9]|^v?0\.[4-9]|^dsh-v?[1-9]|^v?[1-9]/.test(tag);
+            const title = `[Upstream Watch] DeepSeek Harness ${tag} released${isBreakingCeiling ? ' (URGENT: exceeds <0.4.0-0 ceiling)' : ''}`;
+            const { data: existing } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'all',
+              labels: 'upstream-watch',
+              per_page: 30,
+            });
+            if (existing.some((issue) => issue.title.includes(tag))) {
+              core.info(`Tracking issue already exists for ${tag}.`);
+              return;
+            }
+            const body = [
+              `Upstream release detected: **${tag}** (${latest.published_at})`,
+              `Release URL: ${latest.html_url}`,
+              '',
+              isBreakingCeiling
+                ? '> **URGENT**: This release crosses the `<0.4.0-0` ceiling in `engines.dsh`. Run compatibility matrix checks on the 24 flagship repos and bump `engines.dsh` within 24–48h to avoid being hidden in the official plugin market.'
+                : 'Verify compatibility across the 24 official-ready flagship repos (`engines.dsh` & `dsh-test-drive` headless smoke test) and refresh `market/official-ready/index.json`.',
+            ].join('\n');
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title,
+              body,
+              labels: ['upstream-watch'],
+            });

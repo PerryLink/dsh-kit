@@ -75,6 +75,57 @@ export function readDisplay(file) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));
 }
 
+export function readYankList(file) {
+  const empty = { yankedPackages: new Set(), yankedVersions: new Map() };
+  if (!file || !fs.existsSync(file)) return empty;
+  const raw = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const yankedPackages = new Set(Array.isArray(raw?.yankedPackages) ? raw.yankedPackages.filter((n) => typeof n === 'string') : []);
+  const yankedVersions = new Map();
+  if (raw?.yankedVersions && typeof raw.yankedVersions === 'object') {
+    for (const [pkg, list] of Object.entries(raw.yankedVersions)) {
+      if (Array.isArray(list)) {
+        yankedVersions.set(pkg, new Set(list.filter((v) => typeof v === 'string')));
+      }
+    }
+  }
+  return { yankedPackages, yankedVersions };
+}
+
+export function applyYankList(plugin, yankList) {
+  if (!plugin || !yankList) return plugin;
+  if (yankList.yankedPackages?.has(plugin.name)) return null;
+  const blocked = yankList.yankedVersions?.get(plugin.name);
+  if (!blocked || blocked.size === 0) return plugin;
+  const remaining = plugin.versions.filter((v) => !blocked.has(v.version));
+  if (remaining.length === 0) return null;
+  const keptSet = new Set(remaining.map((v) => v.version));
+  const next = { ...plugin, versions: remaining };
+  if (plugin['dist-tags'] && typeof plugin['dist-tags'] === 'object') {
+    const filteredTags = Object.fromEntries(
+      Object.entries(plugin['dist-tags']).filter(([, ver]) => keptSet.has(ver)),
+    );
+    if (Object.keys(filteredTags).length) next['dist-tags'] = filteredTags;
+    else delete next['dist-tags'];
+  }
+  return next;
+}
+
+export function sanitizeKeywords(raw) {
+  if (!Array.isArray(raw)) return [];
+  const seen = new Set();
+  const out = [];
+  for (const item of raw) {
+    if (typeof item !== 'string') continue;
+    const trimmed = item.trim();
+    if (!trimmed) continue;
+    const key = trimmed.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(trimmed);
+  }
+  return out;
+}
+
 export function validDshRange(range) {
   if (typeof range !== 'string') return false;
   const text = range.trim();
@@ -164,7 +215,7 @@ export function pluginFromPackument(name, doc, { labels = [], display = {}, regi
   const author = typeof latest.author === 'string' ? latest.author : latest.author?.name;
   const homepage = httpURL(latest.homepage);
   const repository = normalizeURL(latest.repository);
-  const keywords = Array.isArray(latest.keywords) ? latest.keywords.filter((k) => typeof k === 'string') : [];
+  const keywords = sanitizeKeywords(latest.keywords);
   const icon = overlay.icon ?? monogramIcon(name);
   return {
     name,
@@ -179,7 +230,7 @@ export function pluginFromPackument(name, doc, { labels = [], display = {}, regi
   };
 }
 
-export function buildIndex({ specs, packuments, denylist, display = {}, registry = PUBLIC_REGISTRY }) {
+export function buildIndex({ specs, packuments, denylist, display = {}, yankList = null, registry = PUBLIC_REGISTRY }) {
   const plugins = [];
   const dropped = [];
   const labels = new Set();
@@ -190,9 +241,14 @@ export function buildIndex({ specs, packuments, denylist, display = {}, registry
       dropped.push({ name: spec.name, reason: 'not-found' });
       continue;
     }
-    const plugin = pluginFromPackument(spec.name, doc, { labels: spec.labels, display, registry });
-    if (!plugin) {
+    const rawPlugin = pluginFromPackument(spec.name, doc, { labels: spec.labels, display, registry });
+    if (!rawPlugin) {
       dropped.push({ name: spec.name, reason: dropReason(doc) });
+      continue;
+    }
+    const plugin = applyYankList(rawPlugin, yankList);
+    if (!plugin) {
+      dropped.push({ name: spec.name, reason: 'yanked' });
       continue;
     }
     for (const label of plugin.metadata.labels) labels.add(label);

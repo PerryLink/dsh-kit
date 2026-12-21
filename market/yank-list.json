@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-21T00:00:00Z",
+  "note": "Emergency Kill-Switch for Format 1 market indexes. Listed packages or specific versions are stripped before parseMarketIndex() validation; if all versions of a package are yanked, the package entry is removed cleanly so versions[] is never empty.",
+  "yankedPackages": [],
+  "yankedVersions": {},
+  "reasons": {}
+}
