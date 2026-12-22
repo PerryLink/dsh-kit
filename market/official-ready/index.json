@@ -140,6 +140,17 @@
       },
       "versions": [
         {
+          "version": "0.16.7",
+          "publishTimestamp": 1797853774,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.16.6",
           "publishTimestamp": 1797831925,
           "source": {
@@ -555,7 +566,7 @@
         "zh": "行业研究"
       },
       "description": {
-        "en": "Industry and company research domain pack for DeepSeek Harness: methodology skills (zh/en), an industry-chain model (industry_map), public-source tracking with bounded snapshots and RSS/URL support (industry_track), explicit source registration (industry_"
+        "en": "Industry and company research pack for DeepSeek Harness: zh/en methodology skills, industry-chain maps, bounded RSS/URL tracking, company cards, auditable reports, Web tool cards, and a read-only public-source service."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDE5MCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPklOPC90ZXh0Pjwvc3ZnPg==",
       "author": "dsh-industry-research contributors",
@@ -582,6 +593,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.42",
+          "publishTimestamp": 1797854970,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.3.41",
           "publishTimestamp": 1797738053,
@@ -866,7 +888,7 @@
         "zh": "可核验研究报告"
       },
       "description": {
-        "en": "Verifiable research-report engine for DeepSeek Harness: a content-addressed evidence ledger (claim — snapshot binding, tamper-evident), self-contained sealed reports with a manifest file list and per-claim verdicts, optional sessionQuery anchors, commands"
+        "en": "Verifiable research-report engine for DeepSeek Harness: content-addressed evidence ledger, tamper-evident sealed reports with per-claim verdicts, Ed25519 signatures, advisory review, and Web cards built on ctx.web and ctx.jobs."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDIgNjUlIDQyJSkiLz48dGV4dCB4PSIzMiIgeT0iNDEiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5SRTwvdGV4dD48L3N2Zz4=",
       "author": "dsh-research-report contributors",
@@ -894,6 +916,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.5.6",
+          "publishTimestamp": 1797856099,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.5.5",
           "publishTimestamp": 1797738474,
@@ -1310,7 +1343,7 @@
         "zh": "跨会话记忆"
       },
       "description": {
-        "en": "Bounded, layered, approval-gated, auditable cross-session memory for DeepSeek Harness — a capability seam (ctx.memory service + local SQLite provider + memory tool + frozen snapshot injection), not another memory warehouse"
+        "en": "Bounded, layered, approval-gated, auditable cross-session memory seam for DeepSeek Harness: ctx.memory service, local SQLite/JSON provider, memory tool, frozen snapshot injection, optional OpenAI embeddings, and MCP bridge."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDE2NSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk1FPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -1339,6 +1372,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.6.6",
+          "publishTimestamp": 1797855218,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.6.5",
           "publishTimestamp": 1797738226,
@@ -1667,7 +1711,7 @@
         "zh": "声明式权限规则"
       },
       "description": {
-        "en": "Declarative Claude Code-style permission rules plus a Codex-style process-level network policy for DeepSeek Harness: ordered allow/deny/ask rules with tool-name, argument (glob/regex), workspace-path, and network-target (domain/ip/port/scheme) matching on"
+        "en": "Declarative permission rules and process-level network policy for DeepSeek Harness: ordered allow/deny/ask tool & network matching, built-in local HTTP/CONNECT proxy for shell traffic, HMR rule reload, session-log audit, and a Settings rule editor."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDMzMyA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBFPC90ZXh0Pjwvc3ZnPg==",
       "author": "dsh-permission-rules contributors",
@@ -1697,6 +1741,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.10.4",
+          "publishTimestamp": 1797855759,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.10.3",
           "publishTimestamp": 1797738323,
@@ -2069,7 +2124,7 @@
         "zh": "MCP 管理台"
       },
       "description": {
-        "en": "MCP management console for the official DeepSeek Harness MCP client: /mcp command with health diagnostics, manager-native status and config.servers CRUD through official Settings, OAuth actions, a tool trial console over the official pipeline, credentials"
+        "en": "MCP management console for DeepSeek Harness: /mcp health diagnostics, native status and config.servers CRUD via Settings, OAuth actions, a tool trial console over the official pipeline, credentials-safe previews, connection history, and live stream."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDY5IDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+TUM8L3RleHQ+PC9zdmc+",
       "author": "PerryLink",
@@ -2080,17 +2135,15 @@
       "metadata": {
         "category": "voice",
         "keywords": [
-          "dsh",
           "dsh-plugin",
           "deepseek-harness",
-          "deepseek",
           "cordis",
-          "mcp",
           "mcp-client",
           "mcp-console",
-          "management",
+          "oauth",
+          "diagnostics",
           "observability",
-          "panel"
+          "management"
         ],
         "labels": [
           "mcp",
@@ -2099,6 +2152,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.7.7",
+          "publishTimestamp": 1797855189,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.7.6",
           "publishTimestamp": 1797745474,
@@ -2427,7 +2491,7 @@
         "zh": "公募基金研究"
       },
       "description": {
-        "en": "Research plugin for Chinese public mutual funds on DeepSeek Harness: searches funds, computes deterministic metrics, seals versioned Markdown reports with traceable numbers, compares aligned fund windows and common holdings, analyzes weighted portfolios, "
+        "en": "Chinese public mutual fund research plugin for DeepSeek Harness: fund search, deterministic metrics, sealed Markdown reports with traceable numbers, aligned comparison, weighted portfolio analysis, and Web cards."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDE0MyA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZVPC90ZXh0Pjwvc3ZnPg==",
       "author": "dsh-fund-research contributors",
@@ -2438,15 +2502,14 @@
       "metadata": {
         "category": "voice",
         "keywords": [
-          "dsh",
           "dsh-plugin",
           "deepseek-harness",
           "cordis",
-          "fund-research",
           "mutual-fund",
           "investment-research",
           "finance",
-          "research-report"
+          "research-report",
+          "公募基金"
         ],
         "labels": [
           "non-coding",
@@ -2455,6 +2518,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.6.3",
+          "publishTimestamp": 1797854516,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.6.2",
           "publishTimestamp": 1797737799,
@@ -2728,7 +2802,6 @@
       "metadata": {
         "category": "voice",
         "keywords": [
-          "dsh",
           "dsh-plugin",
           "deepseek-harness",
           "engineering-discipline",
@@ -2745,6 +2818,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.9.47",
+          "publishTimestamp": 1797854282,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.9.46",
           "publishTimestamp": 1797737255,
@@ -3073,7 +3157,7 @@
         "zh": "数据质量核查"
       },
       "description": {
-        "en": "Deterministic data profiling, cleaning, verification, quality contracts, and report readback for DeepSeek Harness: a ctx.dataQuality capability seam (Service Definition / local Provider / tool Consumers) with data_profile, data_clean, data_verify, and dat"
+        "en": "Deterministic data profiling, cleaning, verification, and quality gates for DeepSeek Harness: ctx.dataQuality service seam, data_profile/clean/verify/report tools, cross-plugin verifyCitations contract, durable reports, and Web tool cards."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDExMiA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkRBPC90ZXh0Pjwvc3ZnPg==",
       "author": "dsh-data-quality contributors",
@@ -3100,6 +3184,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.41",
+          "publishTimestamp": 1797854650,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.3.40",
           "publishTimestamp": 1797737035,
@@ -3263,7 +3358,7 @@
         "zh": "本地知识库"
       },
       "description": {
-        "en": "Local document knowledge base for DeepSeek Harness: library_add/remove/list, hybrid semantic+keyword library_search with diversity re-ranking, relevance filtering and lost-in-the-middle avoidance, citation-aware injection, library_cite_check and library_d"
+        "en": "Local document knowledge base for DeepSeek Harness: library_add/remove/list, hybrid semantic+keyword search with diversity re-ranking, citation-aware injection, cite-check, and diagnose — SQLite-backed index, local embedding, zero model downloads."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDEzNSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkxJPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -3274,18 +3369,15 @@
       "metadata": {
         "category": "voice",
         "keywords": [
-          "dsh",
           "dsh-plugin",
           "deepseek-harness",
-          "deepseek",
           "cordis",
           "rag",
           "knowledge-base",
           "retrieval",
           "embedding",
           "vector-search",
-          "citation-validation",
-          "document-library"
+          "citation-validation"
         ],
         "labels": [
           "memory",
@@ -3294,6 +3386,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.4.11",
+          "publishTimestamp": 1797855076,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.4.10",
           "publishTimestamp": 1797752922,
@@ -3578,7 +3681,6 @@
       "metadata": {
         "category": "engineering",
         "keywords": [
-          "dsh",
           "dsh-plugin",
           "deepseek-harness",
           "lsp",
@@ -3587,16 +3689,7 @@
           "formatting",
           "completion",
           "code-action",
-          "symbols",
-          "signature-help",
-          "inlay-hints",
-          "rename",
-          "refactor",
-          "ide",
-          "editor",
-          "vscode",
-          "acp",
-          "json-rpc"
+          "ide"
         ],
         "labels": [
           "dev",
@@ -3605,6 +3698,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.5.37",
+          "publishTimestamp": 1797855280,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.5.36",
           "publishTimestamp": 1797745513,
@@ -3910,10 +4014,9 @@
       "metadata": {
         "category": "engineering",
         "keywords": [
-          "dsh",
           "dsh-plugin",
           "deepseek-harness",
-          "github",
+          "cordis",
           "github-actions",
           "pull-request",
           "code-review",
@@ -3927,6 +4030,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.10.6",
+          "publishTimestamp": 1797854337,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.10.5",
           "publishTimestamp": 1797738964,
@@ -4057,7 +4171,7 @@
         "zh": "三态快照回滚"
       },
       "description": {
-        "en": "Unified DSH checkpoints: session + workspace + config three-state snapshots with one-shot rollback — /checkpoint and /rewind commands, a checkpoint tool, automatic interval snapshots, a Settings page timeline with pairwise diffs, and seed-replay session r"
+        "en": "Unified checkpoints for DeepSeek Harness: session, workspace, and config three-state snapshots with one-shot rollback via /checkpoint, /rewind, auto-interval snapshots, a Settings timeline with pairwise diffs, and official session-fork replay."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDIyOCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkNIPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -4069,17 +4183,14 @@
         "category": "engineering",
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
+          "cordis-plugin",
           "rewind",
           "checkpoint",
           "snapshot",
           "session-replay",
           "session-fork",
-          "config-restore",
-          "workspace-safety",
-          "undo",
-          "cordis-plugin"
+          "workspace-safety"
         ],
         "labels": [
           "dev",
@@ -4088,6 +4199,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.6.49",
+          "publishTimestamp": 1797854563,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.6.48",
           "publishTimestamp": 1797737211,
@@ -4423,6 +4545,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.22",
+          "publishTimestamp": 1797856211,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.3.21",
           "publishTimestamp": 1797738722,
@@ -4784,10 +4917,8 @@
       "metadata": {
         "category": "engineering",
         "keywords": [
-          "dsh",
           "dsh-plugin",
           "deepseek-harness",
-          "deepseek",
           "cordis",
           "ollama",
           "local-llm",
@@ -4803,6 +4934,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.44",
+          "publishTimestamp": 1797855161,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.43",
           "publishTimestamp": 1797738974,
@@ -5216,6 +5358,17 @@
       },
       "versions": [
         {
+          "version": "0.3.2",
+          "publishTimestamp": 1797854690,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.3.1",
           "publishTimestamp": 1797650293,
           "source": {
@@ -5263,6 +5416,17 @@
       },
       "versions": [
         {
+          "version": "0.2.2",
+          "publishTimestamp": 1797856142,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.1",
           "publishTimestamp": 1797650247,
           "source": {
@@ -5309,6 +5473,17 @@
       },
       "versions": [
         {
+          "version": "0.2.1",
+          "publishTimestamp": 1797856329,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.0",
           "publishTimestamp": 1797650300,
           "source": {
@@ -5339,8 +5514,16 @@
       "metadata": {
         "category": "vertical",
         "keywords": [
+          "dsh",
           "dsh-plugin",
-          "dsh-bundle"
+          "dsh-bundle",
+          "deepseek-harness",
+          "compliance",
+          "audit",
+          "checklist",
+          "tender",
+          "customs",
+          "hse"
         ],
         "labels": [
           "non-coding",
@@ -5349,6 +5532,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.19",
+          "publishTimestamp": 1797854228,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.18",
           "publishTimestamp": 1797736953,
@@ -5495,6 +5689,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.14",
+          "publishTimestamp": 1797854821,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.3.13",
           "publishTimestamp": 1797737067,
@@ -5721,6 +5926,17 @@
       },
       "versions": [
         {
+          "version": "0.2.3",
+          "publishTimestamp": 1797854601,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.2",
           "publishTimestamp": 1797650376,
           "source": {
@@ -5740,7 +5956,7 @@
         "zh": "工程资料核对"
       },
       "description": {
-        "en": "扫描施工项目资料目录，报告缺哪些规定资料、哪些像是过期版本、哪些文件是空的。"
+        "en": "Construction archive directory checker for DeepSeek Harness: verifies 12 required document categories by relative path and flags stale version duplicates or zero-byte files. Read-only, offline, filename-only inspection."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDkxIDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Q088L3RleHQ+PC9zdmc+",
       "author": "PerryLink",
@@ -5767,6 +5983,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.1.17",
+          "publishTimestamp": 1797854240,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.1.16",
           "publishTimestamp": 1797736950,
@@ -5886,7 +6113,7 @@
         "zh": "制裁名单预检"
       },
       "description": {
-        "en": "制裁/受限清单名称预检（用户提供清单；离线归一化匹配与误报复核提示，仅作名称筛查预检，不构成合规结论）"
+        "en": "Offline sanctions and restricted-list name pre-screening for DeepSeek Harness: deterministic normalization, alias matching, and false-positive review hints over user-supplied lists. Screening aid only — not legal or compliance advice."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDQwIDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U0E8L3RleHQ+PC9zdmc+",
       "author": "PerryLink",
@@ -5912,6 +6139,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1797856199,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.1.1",
           "publishTimestamp": 1797650306,
