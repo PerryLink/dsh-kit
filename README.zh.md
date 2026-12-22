@@ -132,6 +132,17 @@ npm run test:market    # offline generator fixtures
 
 客户端支持（包括 dsh-Go/dsh-TUI 的限制）、denylist 与展示 overlay 见 [`market/README.md`](market/README.md)。
 
+## 目录快照
+
+[`data/catalog.json`](data/catalog.json) 是供 [dsh-plugin-portal](https://github.com/PerryLink/dsh-plugin-portal) 渲染的搜索目录。该文件由脚本生成，切勿手工编辑：
+
+```sh
+node scripts/gen-catalog.mjs          # write dsh-kit/data/catalog.json + the portal copy
+node scripts/gen-catalog.mjs --check  # compare without writing (timestamp-only fields ignored)
+```
+
+生成器读取 [`data/family.json`](data/family.json) 并纳入所有 `active` 仓库；`frozen` / `retired` 以及外部条目保留在家族清单中。它会从各本地检出派生 `tools`、`readmeLines` 与 `updatedAt`，相对本仓库解析兄弟工作区路径，并在名册、工作区或某个检出缺失时按缺失路径报错。portal 的门禁会重新运行自洽性检查并断言两份副本完全一致。
+
 ## 反馈
 
 问题与功能请求：在对应的插件仓库里提，或者在[官方 DeepSeek Harness Discussions](https://github.com/deepseek-ai/deepseek-harness/discussions) 上讨论整个家族（类别 “Show Your Plugins!”）。
@@ -253,7 +264,12 @@ npm run test:market    # offline generator fixtures
 有两个表面仅存在于目录中，按名称安装，并刻意不在 `plugins.txt` / `family.txt` 中（因此 `install-all` 不会安装它们）：
 
 - **`dsh-translate` 0.3.2** —— 在你自己的模型路由上做整页 Web GUI 翻译；代码、路径、命令、标识符与产品名保持原样。`dsh plugin --profile <name> add dsh-translate`。
-- **19 包的研究套件** —— 引用、断言、数据集、基金、稿件、元分析与可复现性工具；见 [FAMILY.md §10](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md#10-research-suite-catalog-only-19)。
+- **研究套件** —— 13 个证据、引用、系统综述、稿件与报告包；`dsh plugin --profile <name> add dsh-research-pack`。
+
+
+## 信任套件（Trust Suite）
+
+[`suites/trust/`](suites/trust/README.md) 将审查与审计栈整合为单一安装入口：`dsh-auto-review`、`dsh-permission-rules`、`dsh-audit-log` 与 `dsh-review-inbox`。截至 2026-12-19，四者均已发布至 npm（`dsh-audit-log@0.3.1`、`dsh-review-inbox@0.2.1`），安装器现已统一使用 npm spec。新发布的 `dsh-fin-statement`、`dsh-insurance-claim`、`dsh-sanctions` 以及五个工作台目前暂在 95-spec 主线名册之外，后续名册修订时可按需纳入。首批精选清单见 [`market/official-ready/`](market/official-ready/README.md)。
 
 
 ## 兼容性覆盖

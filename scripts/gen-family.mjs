@@ -66,7 +66,7 @@ const INFRA_ZH = new Map([
   ['dsh-os-suite', 'OS 运维套件'],
 ])
 
-const INFRA = new Set(['dsh-kit', 'dsh-plugin-tools', 'dsh-family-catalog', 'dsh-catalog', 'dsh-plugin-portal', 'dsh-plugin-certification', 'dsh-certification', 'dsh-scaffold', 'dsh-plugin-guide', 'dsh-primer', 'dsh-clinic', 'dsh-codemod', 'dsh-security-pack', 'dsh-eval-pack', 'dsh-test-kit', 'dsh-community-bench', 'dsh-plugin-upgrade-015', 'dsh-plugin-upgrade-016', 'dsh-policy-ledger', 'dsh-cert-mcp', 'dsh-check-pack', 'dsh-plugin-dev', 'dsh-plugin-doctor', 'dsh-plugin-kit']);
+const INFRA = new Set(['dsh-kit', 'dsh-plugin-tools', 'dsh-family-catalog', 'dsh-catalog', 'dsh-plugin-portal', 'dsh-plugin-certification', 'dsh-certification', 'dsh-scaffold', 'dsh-plugin-guide', 'dsh-primer', 'dsh-clinic', 'dsh-codemod', 'dsh-security-pack', 'dsh-eval-pack', 'dsh-test-harness', 'dsh-community-bench', 'dsh-plugin-upgrade-015', 'dsh-plugin-upgrade-016', 'dsh-policy-ledger', 'dsh-cert-mcp', 'dsh-check-pack', 'dsh-plugin-dev', 'dsh-plugin-doctor', 'dsh-plugin-kit']);
 const WORKSPACE_DIRS = [
   { name: 'dsh-clinic', role: 'infra', note: 'doctor (workspace clone, no git)' },
   { name: 'dsh-codemod', role: 'infra', note: 'upgrade codemod (workspace clone, no git)' },

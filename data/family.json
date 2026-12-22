@@ -1222,12 +1222,12 @@
       }
     },
     {
-      "name": "dsh-claim-check",
-      "pkg": "@perrylink/dsh-claim-check",
+      "name": "dsh-claim-verify",
+      "pkg": "dsh-claim-verify",
       "kind": "plugin",
       "role": "plugin",
-      "repo": "https://github.com/PerryLink/dsh-claim-check",
-      "dir": "plugins/dsh-claim-check",
+      "repo": "https://github.com/PerryLink/dsh-claim-verify",
+      "dir": "plugins/dsh-claim-verify",
       "tier": "U",
       "status": "active",
       "group": "research",
@@ -1243,8 +1243,8 @@
       "stars": null,
       "displayName": "Claim Check",
       "displayNameZh": "断言支撑核对",
-      "npmName": "@perrylink/dsh-claim-check",
-      "localVersion": "0.1.18",
+      "npmName": "dsh-claim-verify",
+      "localVersion": "0.1.23",
       "git": {
         "branch": "main",
         "dirty": 0,
@@ -1265,9 +1265,9 @@
         "socialPreview": true
       },
       "npm": {
-        "name": "@perrylink/dsh-claim-check",
+        "name": "dsh-claim-verify",
         "published": true,
-        "latest": "0.1.18",
+        "latest": "0.1.23",
         "deprecated": false,
         "provenance": true,
         "license": "Apache-2.0",
@@ -7860,7 +7860,7 @@
     },
     {
       "name": "dsh-research-core",
-      "pkg": "@perrylink/dsh-research-core",
+      "pkg": "dsh-research-core",
       "kind": "plugin",
       "role": "plugin",
       "repo": "https://github.com/PerryLink/dsh-research-core",
@@ -7880,8 +7880,8 @@
       "stars": null,
       "displayName": "Research Core (REP v1)",
       "displayNameZh": "科研证据协议（REP v1）",
-      "npmName": "@perrylink/dsh-research-core",
-      "localVersion": "0.1.16",
+      "npmName": "dsh-research-core",
+      "localVersion": "0.1.18",
       "git": {
         "branch": "main",
         "dirty": 0,
@@ -7902,13 +7902,13 @@
         "socialPreview": true
       },
       "npm": {
-        "name": "@perrylink/dsh-research-core",
+        "name": "dsh-research-core",
         "published": true,
-        "latest": "0.1.16",
+        "latest": "0.1.20",
         "deprecated": false,
-        "provenance": true,
+        "provenance": false,
         "license": "Apache-2.0",
-        "drift": "sync"
+        "drift": "behind"
       }
     },
     {
@@ -8018,12 +8018,12 @@
       }
     },
     {
-      "name": "dsh-research-suite",
-      "pkg": "@perrylink/dsh-research-suite",
+      "name": "dsh-research-pack",
+      "pkg": "dsh-research-pack",
       "kind": "plugin",
       "role": "plugin",
-      "repo": "https://github.com/PerryLink/dsh-research-suite",
-      "dir": "plugins/dsh-research-suite",
+      "repo": "https://github.com/PerryLink/dsh-research-pack",
+      "dir": "plugins/dsh-research-pack",
       "tier": "U",
       "status": "active",
       "group": "research",
@@ -8039,8 +8039,8 @@
       "stars": null,
       "displayName": "Research Suite",
       "displayNameZh": "科研套件",
-      "npmName": "@perrylink/dsh-research-suite",
-      "localVersion": "0.1.17",
+      "npmName": "dsh-research-pack",
+      "localVersion": "0.1.27",
       "git": {
         "branch": "main",
         "dirty": 0,
@@ -8061,13 +8061,13 @@
         "socialPreview": true
       },
       "npm": {
-        "name": "@perrylink/dsh-research-suite",
+        "name": "dsh-research-pack",
         "published": true,
-        "latest": "0.1.0",
+        "latest": "0.1.27",
         "deprecated": false,
-        "provenance": false,
+        "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {
@@ -9845,12 +9845,12 @@
       }
     },
     {
-      "name": "dsh-test-kit",
-      "pkg": "@perrylink/dsh-test-kit",
+      "name": "dsh-test-harness",
+      "pkg": "dsh-test-harness",
       "kind": "infra",
       "role": "infra",
-      "repo": "https://github.com/PerryLink/dsh-test-kit",
-      "dir": "plugins/dsh-test-kit",
+      "repo": "https://github.com/PerryLink/dsh-test-harness",
+      "dir": "plugins/dsh-test-harness",
       "tier": "INF",
       "status": "active",
       "group": "developer-tools",
@@ -9866,8 +9866,8 @@
       "stars": null,
       "displayName": "Test Kit",
       "displayNameZh": "插件测试套件",
-      "npmName": "@perrylink/dsh-test-kit",
-      "localVersion": "0.1.10",
+      "npmName": "dsh-test-harness",
+      "localVersion": "0.1.14",
       "git": {
         "branch": "main",
         "dirty": 0,
@@ -9888,13 +9888,13 @@
         "socialPreview": true
       },
       "npm": {
-        "name": "@perrylink/dsh-test-kit",
+        "name": "dsh-test-harness",
         "published": true,
-        "latest": "0.1.0",
+        "latest": "0.1.14",
         "deprecated": false,
-        "provenance": false,
+        "provenance": true,
         "license": "Apache-2.0",
-        "drift": "ahead"
+        "drift": "sync"
       }
     },
     {

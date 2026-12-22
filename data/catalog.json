@@ -1591,9 +1591,9 @@
       "updatedAt": "2026-12-15T08:30:04+08:00"
     },
     {
-      "id": "dsh-test-kit",
-      "repo": "PerryLink/dsh-test-kit",
-      "npmName": "@perrylink/dsh-test-kit",
+      "id": "dsh-test-harness",
+      "repo": "PerryLink/dsh-test-harness",
+      "npmName": "dsh-test-harness",
       "displayName": {
         "zh": "插件测试套件",
         "en": "Test Kit"
@@ -1617,7 +1617,7 @@
         "Test Kit"
       ],
       "status": "active",
-      "install": "dsh plugin --profile web add @perrylink/dsh-test-kit",
+      "install": "dsh plugin --profile web add dsh-test-harness",
       "tools": 0,
       "readmeLines": 485,
       "updatedAt": "2026-12-14T00:24:44+08:00"
@@ -3652,9 +3652,9 @@
       "updatedAt": "2026-12-15T08:01:01+08:00"
     },
     {
-      "id": "dsh-claim-check",
-      "repo": "PerryLink/dsh-claim-check",
-      "npmName": "@perrylink/dsh-claim-check",
+      "id": "dsh-claim-verify",
+      "repo": "PerryLink/dsh-claim-verify",
+      "npmName": "dsh-claim-verify",
       "displayName": {
         "zh": "断言支撑核对",
         "en": "Claim Check"
@@ -3676,7 +3676,7 @@
         "Claim Check"
       ],
       "status": "active",
-      "install": "dsh plugin --profile web add @perrylink/dsh-claim-check",
+      "install": "dsh plugin --profile web add dsh-claim-verify",
       "tools": 6,
       "readmeLines": 325,
       "updatedAt": "2026-12-15T08:04:23+08:00"
@@ -4314,7 +4314,7 @@
     {
       "id": "dsh-research-core",
       "repo": "PerryLink/dsh-research-core",
-      "npmName": "@perrylink/dsh-research-core",
+      "npmName": "dsh-research-core",
       "displayName": {
         "zh": "科研证据协议（REP v1）",
         "en": "Research Core (REP v1)"
@@ -4336,7 +4336,7 @@
         "Research Core (REP v1)"
       ],
       "status": "active",
-      "install": "dsh plugin --profile web add @perrylink/dsh-research-core",
+      "install": "dsh plugin --profile web add dsh-research-core",
       "tools": 0,
       "readmeLines": 393,
       "updatedAt": "2026-12-15T08:16:22+08:00"
@@ -4403,9 +4403,9 @@
       "updatedAt": "2026-12-15T19:14:29+08:00"
     },
     {
-      "id": "dsh-research-suite",
-      "repo": "PerryLink/dsh-research-suite",
-      "npmName": "@perrylink/dsh-research-suite",
+      "id": "dsh-research-pack",
+      "repo": "PerryLink/dsh-research-pack",
+      "npmName": "dsh-research-pack",
       "displayName": {
         "zh": "科研套件",
         "en": "Research Suite"
@@ -4426,7 +4426,7 @@
         "Research Suite"
       ],
       "status": "active",
-      "install": "dsh plugin --profile web add @perrylink/dsh-research-suite",
+      "install": "dsh plugin --profile web add dsh-research-pack",
       "tools": 2,
       "readmeLines": 239,
       "updatedAt": "2026-12-15T08:26:25+08:00"

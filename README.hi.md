@@ -28,6 +28,23 @@
 *संरचना: family.txt + data/repos.json → plugins.txt → install-all → dsh plugin add → गेट। चित्र के लेबल असली फ़ाइल नाम, स्क्रिप्ट नाम और कमांड हैं, इसलिए एक ही चित्र पाँचों भाषाओं के लिए है।*
 
 
+## कार्य के अनुसार इंस्टॉल करें
+
+41-पैकेज स्टार्टर के बजाय एक पैक चुनें (प्रत्येक में 3-8 सदस्य):
+
+| पैक | सदस्य | इंस्टॉल |
+|---|---:|---|
+| Office & Documents | 8 | ./install-all.sh --pack office |
+| Legal & Contracts | 7 | ./install-all.sh --pack legal |
+| Finance & Reconciliation | 7 | ./install-all.sh --pack finance |
+| Tender & Bidding | 8 | ./install-all.sh --pack tender |
+| Research & Literature | 8 | ./install-all.sh --pack research |
+| Compliance Sampling | 8 | ./install-all.sh --pack compliance |
+| Foreign Trade & Customs | 8 | ./install-all.sh --pack foreign-trade |
+| Plugin Development | 8 | ./install-all.sh --pack dev |
+
+IDs सूचीबद्ध करने के लिए `./install-all.sh --list-packs` का उपयोग करें। डिफ़ॉल्ट और `--include-checkers` व्यवहार अपरिवर्तित है।
+
 ## त्वरित शुरुआत
 
 ![dsh-kit: node scripts/check-parity.mjs --json की ऐतिहासिक रिकॉर्डिंग (2026-11-21) — इसमें दिख रही गिनतियाँ अब पुरानी हैं; मौजूदा गिनतियाँ वही हैं जो गेट plugins.txt से छापता है](docs/assets/dsh-kit-demo.gif)
@@ -117,6 +134,17 @@ npm run test:market    # offline generator fixtures
 ```
 
 client समर्थन (dsh-Go/dsh-TUI की सीमाओं सहित), denylist और display overlay के लिए [`market/README.md`](market/README.md) देखें।
+
+## कैटलॉग स्नैपशॉट
+
+[`data/catalog.json`](data/catalog.json) [dsh-plugin-portal](https://github.com/PerryLink/dsh-plugin-portal) द्वारा रेंडर किया जाने वाला खोज कैटलॉग है। यह स्वचालित रूप से जनरेट होता है, कभी हाथ से संपादित न करें:
+
+```sh
+node scripts/gen-catalog.mjs          # write dsh-kit/data/catalog.json + the portal copy
+node scripts/gen-catalog.mjs --check  # compare without writing (timestamp-only fields ignored)
+```
+
+जनरेटर [`data/family.json`](data/family.json) को पढ़ता है और प्रत्येक `active` रिपॉज़िटरी को शामिल करता है; `frozen` / `retired` और बाहरी प्रविष्टियाँ परिवार की सूची में रहती हैं। यह प्रत्येक चेकआउट से `tools`, `readmeLines` और `updatedAt` निकालता है, इस रिपॉज़िटरी के सापेक्ष सहोदर वर्कस्पेस को हल करता है, और जब roster, वर्कस्पेस या कोई चेकआउट अनुपस्थित होता है तो लापता पथ के साथ विफल हो जाता है। पोर्टल का गेट आत्म-संगति जांच फिर से चलाता है और पुष्टि करता है कि दोनों प्रतियां समान हैं।
 
 ## फ़ीडबैक
 
@@ -241,8 +269,13 @@ issues और फ़ीचर अनुरोध संबंधित प्ल
 
 - **`dsh-translate` 0.3.2** — अपनी खुद की मॉडल रूट पर वेब-GUI का पूर्ण-पृष्ठ अनुवाद; कोड, पथ, कमांड,
   पहचानकर्ता और उत्पाद नाम ज्यों के त्यों रहते हैं। `dsh plugin --profile <name> add dsh-translate`।
-- **19-पैकेज research सूट** — citation, claim, dataset, grant, manuscript, meta-analysis और
-  reproducibility टूल; देखें [FAMILY.md §10](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md#10-research-suite-catalog-only-19)।
+- **रिसर्च सूट** — 13 साक्ष्य, उद्धरण, व्यवस्थित समीक्षा, पांडुलिपि और रिपोर्ट पैकेज;
+  `dsh plugin --profile <name> add dsh-research-pack`।
+
+
+## ट्रस्ट सूट (Trust Suite)
+
+[`suites/trust/`](suites/trust/README.md) समीक्षा-और-ऑडिट स्टैक को एक ही प्रवेश बिंदु के रूप में इंस्टॉल करता है: `dsh-auto-review`, `dsh-permission-rules`, `dsh-audit-log` और `dsh-review-inbox`। 2026-12-19 तक चारों npm पर उपलब्ध हैं (`dsh-audit-log@0.3.1`, `dsh-review-inbox@0.2.1`), और इंस्टॉलर अब npm specs का उपयोग करता है। नव-प्रकाशित `dsh-fin-statement`, `dsh-insurance-claim`, `dsh-sanctions` और पाँच वर्कबेंच अभी 95-spec मुख्यलाइन roster से बाहर हैं; उन्हें भविष्य के roster संशोधन में जोड़ा जा सकता है। चयनित प्रथम-चरण सूची के लिए [`market/official-ready/`](market/official-ready/README.md) देखें।
 
 
 ## संगतता कवरेज

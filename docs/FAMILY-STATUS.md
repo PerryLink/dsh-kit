@@ -10,10 +10,10 @@
 | family entries | 193 |
 | external repos (excluded) | 5 |
 | npm published | 173 |
-| npm provenance | 164 |
+| npm provenance | 166 |
 | unpublished | 19 |
 | local behind npm | 3 |
-| local ahead of npm | 107 |
+| local ahead of npm | 105 |
 | craft: >1000-line logic files | 28 |
 
 ### By tier
@@ -47,8 +47,8 @@
 
 | value | count |
 |---|---:|
-| ahead | 107 |
-| sync | 63 |
+| ahead | 105 |
+| sync | 65 |
 | none | 19 |
 | behind | 3 |
 | no-npm | 1 |
@@ -182,7 +182,6 @@
 - dsh-railway-window
 - dsh-rep-mcp
 - dsh-repair-order-qc
-- dsh-research-suite
 - dsh-review-reply-check
 - dsh-rfq-compare
 - dsh-rulefile-check
@@ -199,7 +198,6 @@
 - dsh-tender-extract
 - dsh-tender-matrix
 - dsh-tender-requirements
-- dsh-test-kit
 - dsh-travel-recon
 - dsh-warranty-calc
 

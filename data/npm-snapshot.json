@@ -119,13 +119,6 @@
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "@perrylink/dsh-claim-check": {
-      "exists": true,
-      "latest": "0.1.18",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
     "dsh-checkpoint-rewind": {
       "exists": true,
       "latest": "0.6.45",
@@ -982,11 +975,11 @@
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "@perrylink/dsh-research-core": {
+    "dsh-research-core": {
       "exists": true,
-      "latest": "0.1.16",
+      "latest": "0.1.20",
       "deprecated": false,
-      "provenance": true,
+      "provenance": false,
       "license": "Apache-2.0"
     },
     "dsh-qms-capa": {
@@ -994,13 +987,6 @@
       "latest": "0.2.2",
       "deprecated": false,
       "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "@perrylink/dsh-research-suite": {
-      "exists": true,
-      "latest": "0.1.0",
-      "deprecated": false,
-      "provenance": false,
       "license": "Apache-2.0"
     },
     "dsh-research-skills": {
@@ -1233,13 +1219,6 @@
       "provenance": false,
       "license": "Apache-2.0"
     },
-    "@perrylink/dsh-test-kit": {
-      "exists": true,
-      "latest": "0.1.0",
-      "deprecated": false,
-      "provenance": false,
-      "license": "Apache-2.0"
-    },
     "dsh-test-drive": {
       "exists": true,
       "latest": "0.3.37",
@@ -1285,6 +1264,27 @@
     "dsh-payroll-audit": {
       "exists": true,
       "latest": "0.1.6",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-claim-verify": {
+      "exists": true,
+      "latest": "0.1.23",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-test-harness": {
+      "exists": true,
+      "latest": "0.1.14",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-research-pack": {
+      "exists": true,
+      "latest": "0.1.27",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"

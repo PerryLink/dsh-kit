@@ -28,6 +28,23 @@
 *Estrutura: family.txt + data/repos.json → plugins.txt → install-all → dsh plugin add → portão. Os rótulos do diagrama são nomes reais de arquivo, de script e de comando, então uma única imagem serve aos cinco idiomas.*
 
 
+## Instalar por tarefa
+
+Escolha um pacote em vez do conjunto inicial de 41 pacotes (3-8 membros cada):
+
+| Pacote | Membros | Instalação |
+|---|---:|---|
+| Office & Documents | 8 | ./install-all.sh --pack office |
+| Legal & Contracts | 7 | ./install-all.sh --pack legal |
+| Finance & Reconciliation | 7 | ./install-all.sh --pack finance |
+| Tender & Bidding | 8 | ./install-all.sh --pack tender |
+| Research & Literature | 8 | ./install-all.sh --pack research |
+| Compliance Sampling | 8 | ./install-all.sh --pack compliance |
+| Foreign Trade & Customs | 8 | ./install-all.sh --pack foreign-trade |
+| Plugin Development | 8 | ./install-all.sh --pack dev |
+
+Use `./install-all.sh --list-packs` para listar os IDs. O comportamento padrão e o de `--include-checkers` permanecem inalterados.
+
 ## Início rápido
 
 ![dsh-kit: gravação histórica (2026-11-21) de node scripts/check-parity.mjs --json — as contagens exibidas já estão desatualizadas; as atuais são as que o portão imprime a partir de plugins.txt](docs/assets/dsh-kit-demo.gif)
@@ -117,6 +134,17 @@ npm run test:market    # offline generator fixtures
 ```
 
 Veja [`market/README.md`](market/README.md) para o suporte a clientes (incluindo os limites de dsh-Go/dsh-TUI), a denylist e a camada de exibição.
+
+## Instantâneo do catálogo
+
+[`data/catalog.json`](data/catalog.json) é o catálogo de pesquisa renderizado por [dsh-plugin-portal](https://github.com/PerryLink/dsh-plugin-portal). Ele é gerado automaticamente e nunca editado à mão:
+
+```sh
+node scripts/gen-catalog.mjs          # write dsh-kit/data/catalog.json + the portal copy
+node scripts/gen-catalog.mjs --check  # compare without writing (timestamp-only fields ignored)
+```
+
+O gerador lê [`data/family.json`](data/family.json) e inclui todo repositório `active`; entradas `frozen` / `retired` e externas permanecem no inventário da família. Ele deriva `tools`, `readmeLines` e `updatedAt` de cada checkout local, resolve o workspace irmão relativo a este repositório e falha informando o caminho ausente quando o roster, o workspace ou um checkout está faltando. O portão do portal reexecuta as verificações de autoconsistência e confirma que ambas as cópias são idênticas.
 
 ## Feedback
 
@@ -241,8 +269,13 @@ Duas superfícies são apenas de catálogo, são instaladas pelo nome e ficam de
 
 - **`dsh-translate` 0.3.2** — tradução de página inteira na GUI web sobre a sua própria rota de modelo; código, caminhos, comandos,
   identificadores e nomes de produto permanecem como estão. `dsh plugin --profile <name> add dsh-translate`.
-- **A suíte de pesquisa de 19 pacotes** — ferramentas de citação, afirmação, dataset, financiamento, manuscrito, meta-análise e
-  reprodutibilidade; veja [FAMILY.md §10](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md#10-research-suite-catalog-only-19).
+- **A suíte de pesquisa** — 13 pacotes de evidências, citações, revisão sistemática, manuscritos e relatórios;
+  `dsh plugin --profile <name> add dsh-research-pack`.
+
+
+## Suíte de confiança (Trust Suite)
+
+[`suites/trust/`](suites/trust/README.md) instala a pilha de revisão e auditoria como um único ponto de entrada: `dsh-auto-review`, `dsh-permission-rules`, `dsh-audit-log` e `dsh-review-inbox`. Todos os quatro estão no npm em 2026-12-19 (`dsh-audit-log@0.3.1`, `dsh-review-inbox@0.2.1`), e o instalador agora usa specs do npm. Os recém-publicados `dsh-fin-statement`, `dsh-insurance-claim`, `dsh-sanctions` e os cinco workbenches permanecem fora do roster principal de 95 specs por enquanto; eles podem ser adicionados em uma revisão futura do roster. Para uma lista selecionada de primeira onda, veja [`market/official-ready/`](market/official-ready/README.md).
 
 
 ## Cobertura de compatibilidade

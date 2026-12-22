@@ -28,6 +28,23 @@
 *Estructura: family.txt + data/repos.json → plugins.txt → install-all → dsh plugin add → compuerta. Las etiquetas del diagrama son nombres reales de archivo, de script y de comando, por eso una sola imagen sirve para los cinco idiomas.*
 
 
+## Instalar por tarea
+
+Elige un pack en lugar del conjunto inicial de 41 paquetes (3-8 miembros cada uno):
+
+| Pack | Miembros | Instalación |
+|---|---:|---|
+| Office & Documents | 8 | ./install-all.sh --pack office |
+| Legal & Contracts | 7 | ./install-all.sh --pack legal |
+| Finance & Reconciliation | 7 | ./install-all.sh --pack finance |
+| Tender & Bidding | 8 | ./install-all.sh --pack tender |
+| Research & Literature | 8 | ./install-all.sh --pack research |
+| Compliance Sampling | 8 | ./install-all.sh --pack compliance |
+| Foreign Trade & Customs | 8 | ./install-all.sh --pack foreign-trade |
+| Plugin Development | 8 | ./install-all.sh --pack dev |
+
+Usa `./install-all.sh --list-packs` para listar los identificadores. El comportamiento predeterminado y de `--include-checkers` no cambia.
+
 ## Inicio rápido
 
 ![dsh-kit: grabación histórica (2026-11-21) de node scripts/check-parity.mjs --json — las cifras que muestra ya están desactualizadas; las actuales son las que imprime la compuerta desde plugins.txt](docs/assets/dsh-kit-demo.gif)
@@ -117,6 +134,17 @@ npm run test:market    # offline generator fixtures
 ```
 
 Ver [`market/README.md`](market/README.md) para el soporte de clientes (incluidos los límites de dsh-Go/dsh-TUI), la lista de bloqueo y la capa de visualización.
+
+## Instantánea del catálogo
+
+[`data/catalog.json`](data/catalog.json) es el catálogo de búsqueda renderizado por [dsh-plugin-portal](https://github.com/PerryLink/dsh-plugin-portal). Se genera automáticamente y nunca debe editarse a mano:
+
+```sh
+node scripts/gen-catalog.mjs          # write dsh-kit/data/catalog.json + the portal copy
+node scripts/gen-catalog.mjs --check  # compare without writing (timestamp-only fields ignored)
+```
+
+El generador lee [`data/family.json`](data/family.json) e incluye cada repositorio `active`; los elementos `frozen` / `retired` y las entradas externas permanecen en el inventario de la familia. Deriva `tools`, `readmeLines` y `updatedAt` de cada copia local, resuelve el espacio de trabajo hermano relativo a este repositorio y falla indicando la ruta ausente cuando falta el roster, el espacio de trabajo o una copia local. La compuerta del portal vuelve a ejecutar las comprobaciones de autoconsistencia y verifica que ambas copias sean idénticas.
 
 ## Comentarios
 
@@ -241,8 +269,13 @@ Dos superficies son solo de catálogo, se instalan por nombre y están deliberad
 
 - **`dsh-translate` 0.3.2** — traducción de página completa en la GUI web sobre tu propia ruta de modelo; el código, las rutas, los comandos,
   los identificadores y los nombres de producto se mantienen tal cual. `dsh plugin --profile <name> add dsh-translate`.
-- **La suite de investigación de 19 paquetes** — herramientas de citas, afirmaciones, datasets, subvenciones, manuscritos, metaanálisis y
-  reproducibilidad; ver [FAMILY.md §10](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md#10-research-suite-catalog-only-19).
+- **La suite de investigación** — 13 paquetes de evidencia, citas, revisión sistemática, manuscritos e informes;
+  `dsh plugin --profile <name> add dsh-research-pack`.
+
+
+## Suite de confianza (Trust Suite)
+
+[`suites/trust/`](suites/trust/README.md) instala la pila de revisión y auditoría como un único punto de entrada: `dsh-auto-review`, `dsh-permission-rules`, `dsh-audit-log` y `dsh-review-inbox`. Los cuatro están en npm a fecha 2026-12-19 (`dsh-audit-log@0.3.1`, `dsh-review-inbox@0.2.1`), y el instalador ahora usa specs de npm. Los recién publicados `dsh-fin-statement`, `dsh-insurance-claim`, `dsh-sanctions` y los cinco bancos de trabajo quedan por ahora fuera del roster principal de 95 specs; podrán añadirse en una futura revisión del roster. Para ver una lista seleccionada de primera ola, consulta [`market/official-ready/`](market/official-ready/README.md).
 
 
 ## Cobertura de compatibilidad

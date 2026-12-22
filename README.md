@@ -273,7 +273,7 @@ Two surfaces are catalog-only, installed by name and deliberately absent from `p
 - **`dsh-translate` 0.3.2** — full-page web-GUI translation on your own model route; code, paths, commands,
   identifiers and product names stay verbatim. `dsh plugin --profile <name> add dsh-translate`.
 - **The research suite** — 13 evidence, citation, systematic-review, manuscript and report packages;
-  `dsh plugin --profile <name> add dsh-research-suite-plugin`.
+  `dsh plugin --profile <name> add dsh-research-pack`.
 
 
 ## Trust Suite
