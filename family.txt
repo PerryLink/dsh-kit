@@ -1,6 +1,6 @@
-# Full-family install roster — 117 packages. Full group index: https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md
-# Generated from dsh-plugins/family.json installScope; do not hand-edit specs.
-# 39 mainline default + 53 mainline opt-in + 10 catalog-only + 15 domain plugins.
+# Full-family install roster — 119 packages. Full group index: https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md
+# Generated from dsh-plugins/family.json installScope (+ 2026-12-23 v2 compliance additions).
+# 39 mainline default + 53 mainline opt-in + 10 catalog-only + 17 domain plugins.
 # Excluded: 2 domain suites (their members are listed), 3 retired, 3 infrastructure.
 #
 # 2026-12-09: five npm-deprecated names replaced by their current packages —
@@ -118,7 +118,7 @@ dsh-safety-ledger-check
 dsh-table-ingest
 dsh-tender-requirements
 
-# ── domain (15) ──
+# ── domain (17) ──
 dsh-ap-three-way
 dsh-bankrec
 dsh-docx-redline
@@ -130,7 +130,9 @@ dsh-hs-candidate
 dsh-ifc-qto
 dsh-legal-clause
 dsh-legal-intake
+dsh-patent-fto
 dsh-pim-lint
 dsh-policy-ledger
 dsh-qms-capa
+dsh-std-diff
 dsh-travel-recon
