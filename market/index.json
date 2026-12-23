@@ -57,7 +57,7 @@
         "en": "Aqua Input Check"
       },
       "description": {
-        "en": "水产养殖投入品记录核对（按投入品用量、休药期与起捕间隔核对记录自洽，仅提示差异，不作出定性结论）"
+        "en": "水产养殖投入品记录自洽核对插件：按用量、休药期与起捕间隔逐条核对记录并标注复核差异。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDE2MCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkFRPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -81,6 +81,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.30",
+          "publishTimestamp": 1797959567,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.29",
           "publishTimestamp": 1797855922,
@@ -265,7 +276,7 @@
         "en": "Archive Check"
       },
       "description": {
-        "en": "档案归档完整性与保管期限核对（依据《档案法》及配套规定，仅提示差异，不作出定性结论）"
+        "en": "档案归档完整性与保管期限核对插件：依据《档案法》及配套规定核对著录、档号、件号与期限表并标注差异。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDEyOSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkFSPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -288,6 +299,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.28",
+          "publishTimestamp": 1797959194,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.27",
           "publishTimestamp": 1797855959,
@@ -483,7 +505,7 @@
         "en": "Bid CA Precheck"
       },
       "description": {
-        "en": "投标文件符合性预检（按招标文件逐条核对响应情况，仅提示差异，不作出定性结论）"
+        "en": "投标文件符合性响应台账预检插件：按招标要求逐条核对台账响应、条款号唯一性与佐证记录并标注差异。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDE1MiA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJJPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -507,6 +529,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.27",
+          "publishTimestamp": 1797959460,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.26",
           "publishTimestamp": 1797854486,
@@ -702,7 +735,7 @@
         "en": "Bid Qual Check"
       },
       "description": {
-        "en": "投标人资格条件核对（按资格条件与证明材料核对逐条响应，仅提示差异，不作出定性结论）"
+        "en": "投标人资格条件核对表检查插件：按资格条件、投标人情况与证明材料逐条核对闭环并标注差异。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDIzMCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJJPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -726,6 +759,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.26",
+          "publishTimestamp": 1797959651,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.25",
           "publishTimestamp": 1797855947,
@@ -921,7 +965,7 @@
         "en": "Contract Stance"
       },
       "description": {
-        "en": "合同条款立场台账核对（按立场、风险等级与退让底线核对台账自洽，仅提示差异，不作出定性结论）"
+        "en": "合同条款立场台账核对插件：按立场、风险等级与退让底线逐条核对台账自洽并标注复核差异。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDE5MSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkNPPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -945,6 +989,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.25",
+          "publishTimestamp": 1797959897,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.24",
           "publishTimestamp": 1797855943,
@@ -1129,7 +1184,7 @@
         "en": "Customs Doc Check"
       },
       "description": {
-        "en": "报关单证一致性核对（按公开的报关单填制规范核对单证间字段一致性，仅提示差异，不作出定性结论）"
+        "en": "报关单证一致性核对插件：按公开报关单填制规范核对单证间字段一致性并标注复核差异。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDE3MiA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkNVPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -1153,6 +1208,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.26",
+          "publishTimestamp": 1797959505,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.25",
           "publishTimestamp": 1797854592,
@@ -1326,7 +1392,7 @@
         "en": "Demurrage Ledger"
       },
       "description": {
-        "en": "滞箱费台账核对（按免箱期与费率核对超期天数与金额的自洽性，仅提示差异，不作出定性结论）"
+        "en": "滞箱费台账核对插件：按免箱期、起算与还箱日期及费率核对超期天数与金额自洽性并输出逐行复核差异。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDI5MiA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkRFPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -1350,6 +1416,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.25",
+          "publishTimestamp": 1797959947,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.24",
           "publishTimestamp": 1797855773,
@@ -1523,7 +1600,7 @@
         "en": "Drill Script Check"
       },
       "description": {
-        "en": "应急演练脚本核对（按阶段、响应分级、指挥与资源要素核对脚本齐备，仅提示差异，不作出定性结论）"
+        "en": "应急演练脚本核对插件：按演练阶段、响应分级、指挥人、资源清单与时长合计核对脚本齐备性并定位逐行差异。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDE5NiA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkRSPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -1547,6 +1624,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.24",
+          "publishTimestamp": 1797959833,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.23",
           "publishTimestamp": 1797855957,
@@ -1720,7 +1808,7 @@
         "en": "Eia Guide Check"
       },
       "description": {
-        "en": "环评导则适用性核对（按要素、导则名称与执行标准核对台账自洽，仅提示差异，不作出定性结论）"
+        "en": "环评导则适用性核对插件：按评价要素、导则名称与编号、评价方法及执行标准核对台账可追溯性并定位逐行差异。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDEzOSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkVJPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -1744,6 +1832,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.26",
+          "publishTimestamp": 1797959558,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.25",
           "publishTimestamp": 1797855699,
@@ -1917,7 +2016,7 @@
         "en": "Emergency Plan"
       },
       "description": {
-        "en": "应急预案要素齐备性与条款级页码定位（依据 GB/T 29639-2020 等公开文件，仅提示差异，不作出定性结论）"
+        "en": "应急预案要素齐备性与条款级页码定位插件：依据 GB/T 29639-2020 与应急预案管理办法核对三类预案要素并定位差异。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDEwNSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkVNPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -1941,6 +2040,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.24",
+          "publishTimestamp": 1797959952,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.23",
           "publishTimestamp": 1797855750,
@@ -2103,7 +2213,7 @@
         "en": "Essay Rubric Check"
       },
       "description": {
-        "en": "作文量表评分核对（按评分项、原文定位与分值算术核对评分自洽，仅提示差异，不作出定性结论）"
+        "en": "作文量表评分核对插件：按评分项齐备性、分值上限、总分算术合计与原文定位核对评分表自洽性并定位差异。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDEwMCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkVTPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -2127,6 +2237,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.24",
+          "publishTimestamp": 1797959527,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.23",
           "publishTimestamp": 1797855694,
@@ -2300,7 +2421,7 @@
         "en": "Evidence Check"
       },
       "description": {
-        "en": "证据清单齐备性核对（按待证事实与证据要素核对清单自洽，仅提示差异，不作出定性结论）"
+        "en": "证据清单齐备性核对插件：按待证事实、来源、形式、取得与提交日期及编号唯一性核对清单自洽并定位差异。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDk0IDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RVY8L3RleHQ+PC9zdmc+",
       "author": "PerryLink",
@@ -2323,6 +2444,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.28",
+          "publishTimestamp": 1797959664,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.27",
           "publishTimestamp": 1797855939,
@@ -2518,7 +2650,7 @@
         "en": "Export Ctl Check"
       },
       "description": {
-        "en": "出口管制物项核对（按管制清单、最终用途与许可证核对台账齐备，仅提示差异，不作出定性结论）"
+        "en": "出口管制物项台账核对插件：按受控声明、出口许可证号、发证日期、最终用途与目的地核对台账闭环并定位差异。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDI4OSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkVYPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -2542,6 +2674,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.27",
+          "publishTimestamp": 1797959640,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.26",
           "publishTimestamp": 1797855927,
@@ -2737,7 +2880,7 @@
         "en": "Fmea Table Check"
       },
       "description": {
-        "en": "FMEA 分析表要素齐备性与风险顺序数一致性核对（按公开的 FMEA 方法标准核对表内自洽，仅提示差异，不作出定性结论）"
+        "en": "FMEA 分析表要素齐备性与 RPN 一致性核对插件：按分析链、严重度/频度/探测度、RPN 乘积与措施闭环定位表内差异。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDE0NyA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZNPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -2761,6 +2904,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.24",
+          "publishTimestamp": 1797959654,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.23",
           "publishTimestamp": 1797856046,
@@ -2934,7 +3088,7 @@
         "en": "Forecast Penalty"
       },
       "description": {
-        "en": "预测准确率考核核对（按准确率、门槛与考核单价核对考核费用的算术自洽，仅提示差异，不作出定性结论）"
+        "en": "预测准确率考核台账核对插件：按预测值、实际值、准确率定义式、考核基数与单价核对费用算术自洽并定位差异。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDM0NyA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZPPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -2958,6 +3112,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.25",
+          "publishTimestamp": 1797959955,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.24",
           "publishTimestamp": 1797855996,
@@ -3131,7 +3296,7 @@
         "en": "Gongwen Flow Check"
       },
       "description": {
-        "en": "公文流转与办理时限核对（按公开的公文处理规范核对环节完整性与时限，仅提示差异，不作出定性结论）"
+        "en": "公文流转与办理时限核对插件：按承办人、收办日期先后、办理期限、状态口径与文号唯一性核对台账齐备并定位差异。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDMzMSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkdPPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -3155,6 +3320,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.26",
+          "publishTimestamp": 1797959168,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.25",
           "publishTimestamp": 1797856109,
@@ -3328,7 +3504,7 @@
         "en": "Gongwen Word Check"
       },
       "description": {
-        "en": "公文格式要素核对（按公开的党政机关公文格式标准核对版头与主体要素，仅提示差异，不作出定性结论）"
+        "en": "DeepSeek Harness 纯本地只读公文台账核查插件，按 GB/T 9704-2012 与公文处理条例核对发文字号、成文日期、文种、主送机关、标题长度与占位符并输出差异清单"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDM0MyA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkdPPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -3343,7 +3519,8 @@
           "dsh-plugin",
           "cordis",
           "gongwen",
-          "word"
+          "document-check",
+          "gbt9704"
         ],
         "labels": [
           "mainline-opt-in",
@@ -3352,6 +3529,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.9",
+          "publishTimestamp": 1797959559,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.3.8",
           "publishTimestamp": 1797855744,
@@ -3580,7 +3768,7 @@
         "en": "Guard Plan QC"
       },
       "description": {
-        "en": "劳动保护与安全防护用品配置表核对（按公开的配备标准核对品名规格与配置数量，仅提示差异，不作出定性结论）"
+        "en": "DeepSeek Harness 纯本地只读劳动防护用品配置表核查插件，按 GB 39800.1—2020 核对品名规格、配置数量、人均基数、发放期间与有效期并输出差异清单"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDEzMCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkdVPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -3594,8 +3782,9 @@
           "dsh",
           "dsh-plugin",
           "cordis",
-          "guard",
-          "plan"
+          "ppe-check",
+          "safety-compliance",
+          "guard-plan"
         ],
         "labels": [
           "mainline-opt-in",
@@ -3604,6 +3793,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.25",
+          "publishTimestamp": 1797959318,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.24",
           "publishTimestamp": 1797855987,
@@ -3777,7 +3977,7 @@
         "en": "Hazchem Check"
       },
       "description": {
-        "en": "危险化学品临界量与重大危险源辨识核对（按储存量与临界量核对台账自洽，仅提示差异，不作出定性结论）"
+        "en": "DeepSeek Harness 纯本地只读危险化学品台账核查插件，按 GB 18218—2018 核对储存量、临界量、重大危险源判定自洽、SDS 编号与 CAS 唯一性并输出差异清单"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDYxIDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+SEE8L3RleHQ+PC9zdmc+",
       "author": "PerryLink",
@@ -3791,7 +3991,9 @@
           "dsh",
           "dsh-plugin",
           "cordis",
-          "hazchem"
+          "hazchem",
+          "gb18218",
+          "safety-check"
         ],
         "labels": [
           "mainline-opt-in",
@@ -3800,6 +4002,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.28",
+          "publishTimestamp": 1797959750,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.27",
           "publishTimestamp": 1797856094,
@@ -3984,7 +4197,7 @@
         "en": "Hazplan Check"
       },
       "description": {
-        "en": "HAZOP 分析表要素齐备性与偏差推导一致性核对（依据公开的危险与可操作性分析标准，仅提示差异，不作出定性结论）"
+        "en": "DeepSeek Harness 纯本地只读 HAZOP 分析表核查插件，按危险与可操作性分析标准核对节点、引导词、工艺参数、偏差推导一致性与风险档位并输出差异清单"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDEyOSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkhBPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -3998,6 +4211,8 @@
           "dsh",
           "dsh-plugin",
           "cordis",
+          "hazop",
+          "process-safety",
           "hazplan"
         ],
         "labels": [
@@ -4007,6 +4222,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.26",
+          "publishTimestamp": 1797959197,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.25",
           "publishTimestamp": 1797856041,
@@ -4191,7 +4417,7 @@
         "en": "Hidden Risk Map"
       },
       "description": {
-        "en": "安全隐患台账→《工贸企业重大事故隐患判定标准》（应急管理部令第10号）条款映射提示（仅提示差异，不作出定性结论）"
+        "en": "DeepSeek Harness 纯本地只读安全隐患台账核查插件，将隐患描述逐行映射至《工贸企业重大事故隐患判定标准》（应急管理部令第10号）候选条款并列明未映射与缺项"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDM1NyA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkhJPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -4205,9 +4431,9 @@
           "dsh",
           "dsh-plugin",
           "cordis",
-          "hidden",
-          "risk",
-          "map"
+          "hidden-risk",
+          "hazard-mapping",
+          "safety-check"
         ],
         "labels": [
           "mainline-opt-in",
@@ -4216,6 +4442,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.25",
+          "publishTimestamp": 1797959468,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.24",
           "publishTimestamp": 1797855819,
@@ -4389,7 +4626,7 @@
         "en": "HS Classify"
       },
       "description": {
-        "en": "商品归类层级一致性核对（按章、品目、子目与商品编号的层级关系核对自洽，仅提示差异，不作出定性结论）"
+        "en": "DeepSeek Harness 纯本地只读商品归类台账核查插件，核对 10 位商品编号、章/品目/子目前缀层级、归类依据、税则版本、项号唯一性与占位符并输出差异清单"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDIxOCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkhTPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -4403,7 +4640,9 @@
           "dsh",
           "dsh-plugin",
           "cordis",
-          "classify"
+          "hs-code",
+          "customs-classify",
+          "tariff-check"
         ],
         "labels": [
           "mainline-opt-in",
@@ -4412,6 +4651,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.26",
+          "publishTimestamp": 1797959669,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.25",
           "publishTimestamp": 1797856012,
@@ -4607,7 +4857,7 @@
         "en": "Icd Rule Check"
       },
       "description": {
-        "en": "ICD 合并编码与星剑号配对提示（依据 GB/T 14396-2016 与公开的 ICD 使用说明，仅提示差异，不作出定性结论）"
+        "en": "DeepSeek Harness 纯本地只读病案编码核查插件，按 GB/T 14396-2016 与病案首页规范核对 ICD-10、ICD-9-CM-3 形态、星剑号配对、重复编码与必填项并输出差异清单"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDYyIDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+SUM8L3RleHQ+PC9zdmc+",
       "author": "PerryLink",
@@ -4621,8 +4871,9 @@
           "dsh",
           "dsh-plugin",
           "cordis",
-          "icd",
-          "rule"
+          "icd-10",
+          "icd-9-cm-3",
+          "medical-coding"
         ],
         "labels": [
           "mainline-opt-in",
@@ -4631,6 +4882,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.28",
+          "publishTimestamp": 1797959217,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.27",
           "publishTimestamp": 1797855997,
@@ -4815,7 +5077,7 @@
         "en": "Lawcite Adapter"
       },
       "description": {
-        "en": "法条引用与文书要素核对（按名称、条号、原文与效力状态核对引用可核验性，仅提示差异，不作出定性结论）"
+        "en": "DeepSeek Harness 纯本地只读法条引用清单核查插件，核对法律名称、中文条号格式、引用原文抄录、效力状态口径、引用位置、文书表头与编号唯一性并输出差异清单"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDYzIDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+TEE8L3RleHQ+PC9zdmc+",
       "author": "PerryLink",
@@ -4829,7 +5091,9 @@
           "dsh",
           "dsh-plugin",
           "cordis",
-          "lawcite"
+          "lawcite",
+          "legal-citation",
+          "document-check"
         ],
         "labels": [
           "mainline-opt-in",
@@ -4838,6 +5102,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.28",
+          "publishTimestamp": 1797959881,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.27",
           "publishTimestamp": 1797855775,
@@ -5022,7 +5297,7 @@
         "en": "LC Doc Check"
       },
       "description": {
-        "en": "信用证单据条款核对（按单据种类、份数、期限与不符点核对交单自洽，仅提示差异，不作出定性结论）"
+        "en": "DeepSeek Harness 纯本地只读信用证交单核对表插件，核对单据种类、信用证要求、提交情况、交单与装运期限、不符点口径、表头要素与币制格式并输出差异清单"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDg5IDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+TEM8L3RleHQ+PC9zdmc+",
       "author": "PerryLink",
@@ -5036,7 +5311,9 @@
           "dsh",
           "dsh-plugin",
           "cordis",
-          "doc"
+          "letter-of-credit",
+          "ucp600",
+          "trade-finance"
         ],
         "labels": [
           "mainline-opt-in",
@@ -5045,6 +5322,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.25",
+          "publishTimestamp": 1797959856,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.24",
           "publishTimestamp": 1797855287,
@@ -5229,7 +5517,7 @@
         "en": "Learning Gap Check"
       },
       "description": {
-        "en": "能力差距与培养计划核对（按能力等级差、培养措施与完成期限核对台账闭环，仅提示差异，不作出定性结论）"
+        "en": "面向培训与人力资源的 DeepSeek Harness 纯本地核查插件：按规则库核对能力差距与培养计划台账的等级差算术、培养措施、责任人与完成期限闭环，输出逐行复核差异清单。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDU0IDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+TEU8L3RleHQ+PC9zdmc+",
       "author": "PerryLink",
@@ -5240,11 +5528,13 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
-          "cordis",
-          "learning",
-          "gap"
+          "learning-gap",
+          "competency",
+          "training-plan",
+          "hr-audit",
+          "checker",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -5253,6 +5543,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.24",
+          "publishTimestamp": 1797959580,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.23",
           "publishTimestamp": 1797856008,
@@ -5426,7 +5727,7 @@
         "en": "Medrec QC"
       },
       "description": {
-        "en": "病案首页形式质控与逻辑矛盾提示（依据国卫办医发〔2016〕24号等公开文件，仅提示差异，不作出定性结论）"
+        "en": "面向病案室与质控科的 DeepSeek Harness 纯本地核查插件：依据国卫办医发〔2016〕24号与卫医政发〔2011〕84号核对住院病案首页必填项、住院天数、诊断与手术编码形式及医师签名，输出逐行差异清单。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDI3MSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk1FPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -5437,10 +5738,13 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
-          "cordis",
-          "medrec"
+          "medical-record",
+          "healthcare-qc",
+          "icd-10",
+          "hospital-audit",
+          "checker",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -5449,6 +5753,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.27",
+          "publishTimestamp": 1797959705,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.26",
           "publishTimestamp": 1797856159,
@@ -5633,7 +5948,7 @@
         "en": "Nsfc Form Check"
       },
       "description": {
-        "en": "国家自然科学基金申请书形式审查与匿名化提示（依据《国家自然科学基金条例》与申请人导入的当年指南，仅提示差异，不作出定性结论）"
+        "en": "面向科研管理人员的 DeepSeek Harness 纯本地核查插件：按本机构名单与版本化规则库核对国家自然科学基金申请书正文身份线索、文档属性、篇幅限额、形式清单与涉密词，输出逐行复核差异清单。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDExMCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk5TPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -5644,11 +5959,13 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
-          "cordis",
           "nsfc",
-          "form"
+          "grant-proposal",
+          "anonymization",
+          "research-admin",
+          "checker",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -5657,6 +5974,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.26",
+          "publishTimestamp": 1797959736,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.25",
           "publishTimestamp": 1797856214,
@@ -5830,7 +6158,7 @@
         "en": "Nurse Record Check"
       },
       "description": {
-        "en": "护理记录时限、签名与评估表完整性校验（依据《病历书写基本规范》等公开文件，仅提示差异，不作出定性结论）"
+        "en": "面向护理部与护士长的 DeepSeek Harness 纯本地核查插件：依据《病历书写基本规范》等公开文件核对住院护理记录、医嘱与风险评估表的时限、签名与留存完整性，输出逐条复核差异清单。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDk2IDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+TlU8L3RleHQ+PC9zdmc+",
       "author": "PerryLink",
@@ -5841,11 +6169,13 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
-          "cordis",
-          "nurse",
-          "record"
+          "nursing-record",
+          "healthcare-qc",
+          "clinical-audit",
+          "medical-documentation",
+          "checker",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -5854,6 +6184,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.27",
+          "publishTimestamp": 1797960043,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.26",
           "publishTimestamp": 1797856209,
@@ -6049,7 +6390,7 @@
         "en": "Origin Rvc Check"
       },
       "description": {
-        "en": "原产地区域价值成分核对（按 RVC 定义式与门槛核对原产地判定自洽，仅提示差异，不作出定性结论）"
+        "en": "面向原产地证申领与关务人员的 DeepSeek Harness 纯本地核查插件：按扣减法定义式与自定义协定口径核对原产地判定台账的 RVC 算术、原产国、标准词表、料件唯一性与供应商声明有效期，输出逐行差异清单。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDQ3IDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+T1I8L3RleHQ+PC9zdmc+",
       "author": "PerryLink",
@@ -6060,11 +6401,13 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
-          "cordis",
-          "origin",
-          "rvc"
+          "rules-of-origin",
+          "rvc",
+          "fta-compliance",
+          "customs-audit",
+          "checker",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -6073,6 +6416,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.27",
+          "publishTimestamp": 1797959621,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.26",
           "publishTimestamp": 1797856221,
@@ -6257,7 +6611,7 @@
         "en": "Ota Review Check"
       },
       "description": {
-        "en": "在线点评回复台账核对（按回复时限、问题分类与整改状态核对台账闭环，仅提示差异，不作出定性结论）"
+        "en": "面向酒店与门店运营、客服的 DeepSeek Harness 纯本地核查插件：按版本化规则库核对在线点评回复台账的内容/评分齐备性、回复日期与回复人、回复期限、问题分类口径及点评编号唯一性，输出逐行复核差异清单。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDEyOCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk9UPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -6268,11 +6622,13 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
-          "cordis",
-          "ota",
-          "review"
+          "ota-review",
+          "hospitality-ops",
+          "customer-service",
+          "sla-audit",
+          "checker",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -6281,6 +6637,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.26",
+          "publishTimestamp": 1797959482,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.25",
           "publishTimestamp": 1797856313,
@@ -6465,7 +6832,7 @@
         "en": "Paper Doc Adapter"
       },
       "description": {
-        "en": "试卷解析结构核对（按题型、答案、分值与 yotta 标识核对试卷结构自洽，仅提示差异，不作出定性结论）"
+        "en": "面向教研、命题与阅卷管理的 DeepSeek Harness 纯本地核查插件：依据规则库核对试卷解析结果的题号题干齐备性、答案解析、分值合计与总分自洽、题型口径、难度区间、题目标识唯一性及占位符残留，输出逐行差异清单。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDI1MyA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBBPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -6476,11 +6843,13 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
-          "cordis",
-          "paper",
-          "doc"
+          "exam-paper",
+          "question-bank",
+          "education-qa",
+          "metadata-audit",
+          "checker",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -6489,6 +6858,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.24",
+          "publishTimestamp": 1797959825,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.23",
           "publishTimestamp": 1797856238,
@@ -6662,7 +7042,7 @@
         "en": "Permit Report Check"
       },
       "description": {
-        "en": "行政许可办理核对（按申请材料、法定时限与决定记录核对台账闭环，仅提示差异，不作出定性结论）"
+        "en": "面向行政审批窗口与合规岗的 DeepSeek Harness 纯本地核查插件：按版本化规则库核对行政许可办理台账的申请材料提交记录、受理与决定日期先后、承诺办结日、结果口径、许可证号及重复登记，输出逐行复核差异清单。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDg1IDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UEU8L3RleHQ+PC9zdmc+",
       "author": "PerryLink",
@@ -6673,11 +7053,13 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
-          "cordis",
-          "permit",
-          "report"
+          "administrative-permit",
+          "gov-compliance",
+          "approval-ledger",
+          "deadline-audit",
+          "checker",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -6686,6 +7068,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.28",
+          "publishTimestamp": 1797959817,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.27",
           "publishTimestamp": 1797856184,
@@ -6859,7 +7252,7 @@
         "en": "Pipeline Check"
       },
       "description": {
-        "en": "项目全流程文件链条核对（按环节先后与金额口径核对链条自洽，仅提示差异，不作出定性结论）"
+        "en": "面向项目管理与投资合规人员的 DeepSeek Harness 纯本地核查插件：按规则库核对项目全流程文件链条台账的项目表头、环节文件齐备性、自定义环节顺序、批复与签署日期先后、编号唯一性及金额可解析性，输出逐行差异清单。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDQ5IDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UEk8L3RleHQ+PC9zdmc+",
       "author": "PerryLink",
@@ -6870,10 +7263,13 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
-          "cordis",
-          "pipeline"
+          "project-pipeline",
+          "document-chain",
+          "investment-audit",
+          "stage-order",
+          "checker",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -6882,6 +7278,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.23",
+          "publishTimestamp": 1797959487,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.22",
           "publishTimestamp": 1797856158,
@@ -7044,7 +7451,7 @@
         "en": "Pleading Draft"
       },
       "description": {
-        "en": "起诉状要素齐备性核对（按诉请、事实、证据、法条四要素核对文书齐备，仅提示差异，不作出定性结论）"
+        "en": "面向律师与法务人员的 DeepSeek Harness 纯本地核查插件：依据《民事诉讼法》核对起诉状要素核对表的事实依据、证据指向、法律依据、金额与履行期限配对、原被告表头、要素序号唯一性及占位符残留，输出逐行差异清单。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDMzNCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBMPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -7055,11 +7462,13 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
-          "cordis",
           "pleading",
-          "draft"
+          "litigation",
+          "civil-procedure",
+          "legal-audit",
+          "checker",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -7068,6 +7477,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.25",
+          "publishTimestamp": 1797959967,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.24",
           "publishTimestamp": 1797856072,
@@ -7252,7 +7672,7 @@
         "en": "Policy Brief Draft"
       },
       "description": {
-        "en": "政策专报要素核对（按观点、依据、出处与建议核对专报齐备，仅提示差异，不作出定性结论）"
+        "en": "DeepSeek Harness 政策专报要素离线核对插件，按观点、依据、出处、数据时效与实施主体检查专报结构齐备性"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDQ3IDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UE88L3RleHQ+PC9zdmc+",
       "author": "PerryLink",
@@ -7263,12 +7683,12 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
           "cordis",
-          "policy",
-          "brief",
-          "draft"
+          "policy-brief",
+          "document-check",
+          "compliance",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -7277,6 +7697,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.26",
+          "publishTimestamp": 1797959703,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.25",
           "publishTimestamp": 1797856215,
@@ -7450,7 +7881,7 @@
         "en": "Power Loss Split"
       },
       "description": {
-        "en": "线损电量拆分与考核表核对（依据公开的线损计算口径，仅提示差异，不作出定性结论）"
+        "en": "DeepSeek Harness 线损电量拆分与考核表离线核对插件，复核供售电量平衡、线损率计算、计量点加总与三相不平衡度"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDMyNCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBPPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -7461,12 +7892,12 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
           "cordis",
-          "power",
-          "loss",
-          "split"
+          "power-grid",
+          "line-loss",
+          "metering",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -7475,6 +7906,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.13",
+          "publishTimestamp": 1797960004,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.3.12",
           "publishTimestamp": 1797856269,
@@ -7659,7 +8101,7 @@
         "en": "Power Ticket Check"
       },
       "description": {
-        "en": "电力工作票要素齐备性与签发许可顺序核对（依据现行电力安全工作规程，仅提示差异，不作出定性结论）"
+        "en": "DeepSeek Harness 电力工作票离线核对插件，依据 GB 26860—2011 校验票种、签发许可终结时序、安全技术措施与互斥角色"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDE2MyA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBPPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -7670,11 +8112,12 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
           "cordis",
-          "power",
-          "ticket"
+          "power-ticket",
+          "electrical-safety",
+          "gb-26860",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -7683,6 +8126,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.24",
+          "publishTimestamp": 1797959642,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.23",
           "publishTimestamp": 1797856199,
@@ -7845,7 +8299,7 @@
         "en": "Ppap Check"
       },
       "description": {
-        "en": "PPAP 提交要素齐备性核对（按公开的 PPAP 手册与提交等级核对要素齐备与版本填写，仅提示差异，不作出定性结论）"
+        "en": "DeepSeek Harness PPAP 提交要素离线核对插件，按清单要求核查提交日期、受控文件版本、表头编号与模板占位符"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDI2MiA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBQPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -7856,10 +8310,12 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
           "cordis",
-          "ppap"
+          "ppap",
+          "automotive-quality",
+          "apqp",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -7868,6 +8324,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.25",
+          "publishTimestamp": 1797959496,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.24",
           "publishTimestamp": 1797856259,
@@ -8041,7 +8508,7 @@
         "en": "Protest Deadline"
       },
       "description": {
-        "en": "质疑与投诉期限核对（按公开的政府采购质疑投诉规定核对期限与台账自洽，仅提示差异，不作出定性结论）"
+        "en": "DeepSeek Harness 政府采购质疑与投诉期限离线核对插件，依据财政部令第 94 号校验质疑、答复与投诉日期顺序及台账自洽"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDE4IDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UFI8L3RleHQ+PC9zdmc+",
       "author": "PerryLink",
@@ -8052,11 +8519,12 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
           "cordis",
-          "protest",
-          "deadline"
+          "government-procurement",
+          "protest-deadline",
+          "compliance",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -8065,6 +8533,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.25",
+          "publishTimestamp": 1797959725,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.24",
           "publishTimestamp": 1797856244,
@@ -8238,7 +8717,7 @@
         "en": "Railway Window"
       },
       "description": {
-        "en": "铁路施工天窗台账核对（按时间窗、时长算术与命令号核对台账自洽，仅提示差异，不作出定性结论）"
+        "en": "DeepSeek Harness 铁路施工天窗台账离线核对插件，校验作业内容与命令号、起止时序、时长算术、天窗编号唯一性与表头元数据"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDI5MiA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlJBPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -8249,11 +8728,12 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
           "cordis",
-          "railway",
-          "window"
+          "railway-window",
+          "construction-schedule",
+          "ledger-check",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -8262,6 +8742,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.23",
+          "publishTimestamp": 1797959776,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.22",
           "publishTimestamp": 1797856169,
@@ -8424,7 +8915,7 @@
         "en": "Repair Order QC"
       },
       "description": {
-        "en": "维修工单结算核对（按项目金额、配件工时合计与结算总额核对算术自洽，仅提示差异，不作出定性结论）"
+        "en": "DeepSeek Harness 机动车维修工单离线核对插件，依据《机动车维修管理规定》校验明细乘积、合计总额、进出厂日期与工单唯一性"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDEwOSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlJFPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -8435,11 +8926,12 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
           "cordis",
-          "repair",
-          "order"
+          "repair-order",
+          "automotive-maintenance",
+          "settlement-qc",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -8448,6 +8940,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.26",
+          "publishTimestamp": 1797960019,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.25",
           "publishTimestamp": 1797855376,
@@ -8621,7 +9124,7 @@
         "en": "Review Reply Check"
       },
       "description": {
-        "en": "审稿意见逐条回应覆盖核对（按意见与回应一一对应核对覆盖完整性，仅提示差异，不作出定性结论）"
+        "en": "DeepSeek Harness 审稿意见逐条回应离线核对插件，核查意见抄录、作者回应、修改位置留痕、返修期限与序号唯一性"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDIxMiA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlJFPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -8632,11 +9135,12 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
           "cordis",
-          "review",
-          "reply"
+          "peer-review",
+          "review-reply",
+          "academic-publishing",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -8645,6 +9149,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.24",
+          "publishTimestamp": 1797959523,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.23",
           "publishTimestamp": 1797856190,
@@ -8807,7 +9322,7 @@
         "en": "Rulefile Check"
       },
       "description": {
-        "en": "规则库文件自检核对（按条款引用纪律与效力上限核对规则库自身合规，仅提示差异，不作出定性结论）"
+        "en": "DeepSeek Harness 规则库文件离线自检插件，核查规则编号唯一性、依据字段、摘录长度、来源链接、定级上限与库头声明"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDIxNSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlJVPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -8818,10 +9333,12 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
           "cordis",
-          "rulefile"
+          "rulefile",
+          "citation-check",
+          "yaml-linter",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -8830,6 +9347,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.24",
+          "publishTimestamp": 1797959898,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.23",
           "publishTimestamp": 1797856178,
@@ -8992,7 +9520,7 @@
         "en": "Safety Brief Check"
       },
       "description": {
-        "en": "安全技术交底记录要素齐备性与签字闭环核对（依据公开的安全生产法规与检查标准，仅提示差异，不作出定性结论）"
+        "en": "DeepSeek Harness 安全技术交底记录离线核对插件，依据国务院令第 393 号、GB 50870 与 JGJ 59 校验签字闭环、交底日期与工种覆盖"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDE3NCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNBPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -9003,11 +9531,12 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
           "cordis",
-          "safety",
-          "brief"
+          "safety-briefing",
+          "construction-safety",
+          "compliance",
+          "offline"
         ],
         "labels": [
           "mainline-opt-in",
@@ -9016,6 +9545,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.24",
+          "publishTimestamp": 1797959749,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.23",
           "publishTimestamp": 1797856060,
@@ -9178,7 +9718,7 @@
         "en": "Site Log Check"
       },
       "description": {
-        "en": "监理日志跨日连续性与旁站覆盖提示（依据 GB/T 50319-2013 等公开文件，仅提示差异，不作出定性结论）"
+        "en": "核对工程监理日志跨日连续性与旁站监理记录覆盖情况，依据 GB/T 50319-2013 等公开文件输出带条款出处的结构化差异清单。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDIwNSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNJPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -9192,8 +9732,9 @@
           "dsh",
           "dsh-plugin",
           "cordis",
-          "site",
-          "log"
+          "site-log",
+          "supervision",
+          "construction"
         ],
         "labels": [
           "mainline-opt-in",
@@ -9202,6 +9743,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.15",
+          "publishTimestamp": 1797960087,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.3.14",
           "publishTimestamp": 1797856228,
@@ -9408,7 +9960,7 @@
         "en": "Soe Decision Check"
       },
       "description": {
-        "en": "三重一大决策台账核对（按前置研究、会议审议与决议记录核对程序留痕，仅提示差异，不作出定性结论）"
+        "en": "核对「三重一大」决策台账的前置研究、会议审议、决议与表决记录留痕，按版本化规则库输出可定位的结构化差异清单。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDE5OSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNPPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -9423,7 +9975,8 @@
           "dsh-plugin",
           "cordis",
           "soe",
-          "decision"
+          "decision",
+          "governance"
         ],
         "labels": [
           "mainline-opt-in",
@@ -9432,6 +9985,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.29",
+          "publishTimestamp": 1797960097,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.28",
           "publishTimestamp": 1797856251,
@@ -9660,7 +10224,7 @@
         "en": "Soilwater Check"
       },
       "description": {
-        "en": "土壤与地下水监测台账核对（按点位、监测项目、限值与超标判定核对台账自洽，仅提示差异，不作出定性结论）"
+        "en": "核对土壤与地下水监测台账的点位、监测项目、数值格式、采样日期与超标判定算术自洽性，输出可定位的结构化差异清单。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDc5IDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U088L3RleHQ+PC9zdmc+",
       "author": "PerryLink",
@@ -9674,7 +10238,9 @@
           "dsh",
           "dsh-plugin",
           "cordis",
-          "soilwater"
+          "soilwater",
+          "environmental-monitoring",
+          "ledger"
         ],
         "labels": [
           "mainline-opt-in",
@@ -9683,6 +10249,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.23",
+          "publishTimestamp": 1797960030,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.22",
           "publishTimestamp": 1797856214,
@@ -9845,7 +10422,7 @@
         "en": "Sop Sync Check"
       },
       "description": {
-        "en": "作业规程与 FMEA／控制计划一致性核对（按编号与版本核对三份文件是否同步，仅提示差异，不作出定性结论）"
+        "en": "核对作业规程台账与所引 PFMEA、控制计划的版本号、工艺参数公差与工序号一致性，按版本化规则库输出可定位的结构化差异清单。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDIzNSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNPPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -9860,7 +10437,8 @@
           "dsh-plugin",
           "cordis",
           "sop",
-          "sync"
+          "pfmea",
+          "control-plan"
         ],
         "labels": [
           "mainline-opt-in",
@@ -9869,6 +10447,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.23",
+          "publishTimestamp": 1797960053,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.22",
           "publishTimestamp": 1797856175,
@@ -10031,7 +10620,7 @@
         "en": "Spc Gbt Adapter"
       },
       "description": {
-        "en": "控制图常数与过程能力指数核对（按 GB/T 17989.2—2020 的常规控制图常数表核对控制限与 Cp/Cpk 的自洽性，仅提示差异，不作出定性结论）"
+        "en": "依据 GB/T 17989.2—2020 常规控制图常数表核对控制图台账的控制限、中心线与 Cp/Cpk 定义式算术自洽性，输出可定位的结构化差异清单。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDIzMiA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNQPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -10046,7 +10635,8 @@
           "dsh-plugin",
           "cordis",
           "spc",
-          "gbt"
+          "control-chart",
+          "quality"
         ],
         "labels": [
           "mainline-opt-in",
@@ -10055,6 +10645,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.24",
+          "publishTimestamp": 1797959981,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.23",
           "publishTimestamp": 1797856192,
@@ -10217,7 +10818,7 @@
         "en": "Tender Extract"
       },
       "description": {
-        "en": "招标文件条款摘录核对（按出处与原文逐字核对摘录完整性，仅提示差异，不作出定性结论）"
+        "en": "核对招标文件条款摘录表的出处、原文、提炼要求字面关联、类别、序号唯一性与模板占位符，输出可定位的结构化差异清单。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDIxMiA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRFPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -10232,7 +10833,8 @@
           "dsh-plugin",
           "cordis",
           "tender",
-          "extract"
+          "extract",
+          "procurement"
         ],
         "labels": [
           "mainline-opt-in",
@@ -10241,6 +10843,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.27",
+          "publishTimestamp": 1797959821,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.26",
           "publishTimestamp": 1797856155,
@@ -10436,7 +11049,7 @@
         "en": "Tender Matrix"
       },
       "description": {
-        "en": "评标因素评分矩阵核对（按分值上限与合计核对矩阵自洽，仅提示差异，不作出定性结论）"
+        "en": "核对评标因素评分矩阵的项目表头、单项分值上限、分值合计、评分依据、序号唯一性与模板占位符，输出可定位的结构化差异清单。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDE0IDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+VEU8L3RleHQ+PC9zdmc+",
       "author": "PerryLink",
@@ -10451,7 +11064,8 @@
           "dsh-plugin",
           "cordis",
           "tender",
-          "matrix"
+          "matrix",
+          "procurement"
         ],
         "labels": [
           "mainline-opt-in",
@@ -10460,6 +11074,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.30",
+          "publishTimestamp": 1797959892,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.29",
           "publishTimestamp": 1797856236,
@@ -10677,7 +11302,7 @@
         "en": "Warranty Calc"
       },
       "description": {
-        "en": "质保期与索赔金额核对（按质保期月数与里程、索赔金额算式核对自洽，仅提示差异，不作出定性结论）"
+        "en": "核对质保索赔台账的索赔单号、质保期截止日窗口、里程上限、配件金额算式与日期先后自洽性，输出可定位的结构化差异清单。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDI5MCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPldBPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -10692,6 +11317,7 @@
           "dsh-plugin",
           "cordis",
           "warranty",
+          "claim",
           "calc"
         ],
         "labels": [
@@ -10701,6 +11327,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.25",
+          "publishTimestamp": 1797959723,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.24",
           "publishTimestamp": 1797855852,
@@ -10913,6 +11550,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.16.8",
+          "publishTimestamp": 1797957471,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.16.7",
           "publishTimestamp": 1797853774,
@@ -11367,6 +12015,17 @@
       },
       "versions": [
         {
+          "version": "0.2.34",
+          "publishTimestamp": 1797960107,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.33",
           "publishTimestamp": 1797855987,
           "source": {
@@ -11677,6 +12336,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.4.39",
+          "publishTimestamp": 1797959493,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0"
+          }
+        },
         {
           "version": "0.4.38",
           "publishTimestamp": 1797854499,
@@ -11998,6 +12668,17 @@
       },
       "versions": [
         {
+          "version": "0.2.26",
+          "publishTimestamp": 1797960061,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.25",
           "publishTimestamp": 1797855221,
           "source": {
@@ -12262,6 +12943,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.6.50",
+          "publishTimestamp": 1797959948,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.6.49",
           "publishTimestamp": 1797854563,
@@ -12603,6 +13295,17 @@
       },
       "versions": [
         {
+          "version": "0.4.32",
+          "publishTimestamp": 1797959440,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.4.31",
           "publishTimestamp": 1797854558,
           "source": {
@@ -12840,10 +13543,8 @@
       },
       "metadata": {
         "keywords": [
-          "dsh",
           "dsh-plugin",
           "deepseek-harness",
-          "deepseek",
           "cordis",
           "computer-use",
           "windows-automation",
@@ -12857,6 +13558,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.45",
+          "publishTimestamp": 1797959468,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.3.44",
           "publishTimestamp": 1797854570,
@@ -13208,6 +13920,17 @@
       },
       "versions": [
         {
+          "version": "0.2.10",
+          "publishTimestamp": 1797959548,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.9",
           "publishTimestamp": 1797855138,
           "source": {
@@ -13347,7 +14070,6 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
           "web-gui",
           "composer",
@@ -13355,10 +14077,7 @@
           "keyboard-shortcuts",
           "terminal",
           "compaction",
-          "sliding-context",
-          "context-window",
-          "typescript",
-          "ui"
+          "context-window"
         ],
         "labels": [
           "mainline-default"
@@ -13366,6 +14085,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.8.34",
+          "publishTimestamp": 1797959520,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.8.33",
           "publishTimestamp": 1797854761,
@@ -13637,7 +14367,6 @@
       },
       "metadata": {
         "keywords": [
-          "dsh",
           "dsh-plugin",
           "deepseek-harness",
           "cordis",
@@ -13652,6 +14381,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.42",
+          "publishTimestamp": 1797959677,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.3.41",
           "publishTimestamp": 1797854650,
@@ -13853,6 +14593,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.5.5",
+          "publishTimestamp": 1797959775,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0"
+          }
+        },
         {
           "version": "0.5.4",
           "publishTimestamp": 1797854753,
@@ -14194,6 +14945,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.9.48",
+          "publishTimestamp": 1797959474,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.9.47",
           "publishTimestamp": 1797854282,
@@ -14561,6 +15323,17 @@
       },
       "versions": [
         {
+          "version": "0.2.39",
+          "publishTimestamp": 1797959562,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.3-alpha.4 <0.3.0-0 || >=0.3.0-0 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.38",
           "publishTimestamp": 1797854831,
           "source": {
@@ -14835,6 +15608,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.44",
+          "publishTimestamp": 1797959525,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.43",
           "publishTimestamp": 1797855124,
@@ -15144,6 +15928,17 @@
       },
       "versions": [
         {
+          "version": "0.6.4",
+          "publishTimestamp": 1797959909,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.6.3",
           "publishTimestamp": 1797854516,
           "source": {
@@ -15440,6 +16235,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.43",
+          "publishTimestamp": 1797959529,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.3.42",
           "publishTimestamp": 1797854970,
@@ -15759,6 +16565,17 @@
       },
       "versions": [
         {
+          "version": "0.1.24",
+          "publishTimestamp": 1797959427,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.1.23",
           "publishTimestamp": 1797854962,
           "source": {
@@ -15913,6 +16730,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.4.12",
+          "publishTimestamp": 1797959887,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.4.11",
           "publishTimestamp": 1797855076,
@@ -16223,6 +17051,17 @@
       },
       "versions": [
         {
+          "version": "0.2.45",
+          "publishTimestamp": 1797959812,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.44",
           "publishTimestamp": 1797855161,
           "source": {
@@ -16531,6 +17370,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.5.38",
+          "publishTimestamp": 1797959709,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.5.37",
           "publishTimestamp": 1797855280,
@@ -16862,6 +17712,17 @@
       },
       "versions": [
         {
+          "version": "0.2.41",
+          "publishTimestamp": 1797959953,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.40",
           "publishTimestamp": 1797855201,
           "source": {
@@ -17170,6 +18031,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.7.8",
+          "publishTimestamp": 1797959666,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.7.7",
           "publishTimestamp": 1797855189,
@@ -17536,6 +18408,17 @@
       },
       "versions": [
         {
+          "version": "0.6.7",
+          "publishTimestamp": 1797959601,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.6.6",
           "publishTimestamp": 1797855218,
           "source": {
@@ -17900,6 +18783,17 @@
       },
       "versions": [
         {
+          "version": "0.2.44",
+          "publishTimestamp": 1797959811,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.43",
           "publishTimestamp": 1797855339,
           "source": {
@@ -18193,11 +19087,11 @@
       "metadata": {
         "keywords": [
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
           "output-style",
           "output-styles",
-          "claude-code"
+          "claude-code",
+          "system-prompt"
         ],
         "labels": [
           "mainline-default"
@@ -18205,6 +19099,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.8.16",
+          "publishTimestamp": 1797959916,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.8.15",
           "publishTimestamp": 1797855927,
@@ -18439,6 +19344,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.10.5",
+          "publishTimestamp": 1797960046,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.10.4",
           "publishTimestamp": 1797855759,
@@ -18845,6 +19761,17 @@
       },
       "versions": [
         {
+          "version": "0.1.20",
+          "publishTimestamp": 1797959787,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.1.19",
           "publishTimestamp": 1797856109,
           "source": {
@@ -18996,25 +19923,29 @@
         "keywords": [
           "dsh",
           "dsh-plugin",
-          "dsh-plugin-development",
-          "dsh-skill",
-          "deepseek",
           "deepseek-harness",
           "cordis",
-          "plugin-development",
           "agent-skill",
-          "agent-skills",
           "knowledge-base",
-          "documentation",
-          "cli",
           "scaffold",
           "checker",
-          "typescript"
+          "cli"
         ],
         "labels": [],
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.5.4",
+          "publishTimestamp": 1797959740,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.5.3",
           "publishTimestamp": 1797856255,
@@ -19168,12 +20099,10 @@
           "dsh",
           "dsh-plugin",
           "deepseek-harness",
-          "deepseek",
           "cordis",
           "plugin-upgrade",
           "migration",
           "skill",
-          "version-card",
           "scanner",
           "client-slots"
         ],
@@ -19183,6 +20112,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "3.0.9",
+          "publishTimestamp": 1797959516,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "3.0.8",
           "publishTimestamp": 1797854621,
@@ -19321,6 +20261,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.1.38",
+          "publishTimestamp": 1797959784,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.4.0-0"
+          }
+        },
         {
           "version": "0.1.37",
           "publishTimestamp": 1797856102,
@@ -19619,6 +20570,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.5.7",
+          "publishTimestamp": 1797959832,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.5.6",
           "publishTimestamp": 1797856099,
@@ -20058,7 +21020,6 @@
           "dsh",
           "dsh-plugin",
           "deepseek-harness",
-          "deepseek",
           "cordis",
           "plugin-scoring",
           "quality-score",
@@ -20071,6 +21032,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.42",
+          "publishTimestamp": 1797959764,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.41",
           "publishTimestamp": 1797856287,
@@ -20342,16 +21314,14 @@
       },
       "metadata": {
         "keywords": [
-          "dsh",
           "dsh-plugin",
           "deepseek-harness",
-          "deepseek",
           "cordis",
           "session-sync",
-          "session",
           "git",
           "sync",
-          "cross-device"
+          "cross-device",
+          "age"
         ],
         "labels": [
           "mainline-default"
@@ -20359,6 +21329,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.23",
+          "publishTimestamp": 1797959811,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.3.22",
           "publishTimestamp": 1797856211,
@@ -20729,17 +21710,13 @@
       },
       "metadata": {
         "keywords": [
-          "dsh",
           "dsh-plugin",
           "deepseek-harness",
-          "deepseek",
           "cordis",
           "voice",
           "speech",
           "tts",
           "stt",
-          "speech-to-text",
-          "text-to-speech",
           "microphone"
         ],
         "labels": [
@@ -20748,6 +21725,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.44",
+          "publishTimestamp": 1797959977,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.3.43",
           "publishTimestamp": 1797856443,
@@ -21044,7 +22032,6 @@
           "dsh",
           "dsh-plugin",
           "deepseek-harness",
-          "deepseek",
           "cordis",
           "plugin-testing",
           "install-smoke",
@@ -21057,6 +22044,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.41",
+          "publishTimestamp": 1797959817,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.3.40",
           "publishTimestamp": 1797856284,
@@ -21241,7 +22239,7 @@
         "en": "Param Repair"
       },
       "description": {
-        "en": "Vendor parameter mapping and deterministic JSON repair for DeepSeek Harness: /translate maps LLM params across 11 vendors, and the tools/post-execute layer plus fix_json repair broken JSON output without fabricating data."
+        "en": "Vendor parameter mapping and deterministic JSON repair for DeepSeek Harness: /translate maps 13 canonical LLM params across 11 vendors, and the tools/post-execute layer plus fix_json repair malformed JSON outputs with schema validation."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDMzIDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UEE8L3RleHQ+PC9zdmc+",
       "author": "PerryLink",
@@ -21251,10 +22249,8 @@
       },
       "metadata": {
         "keywords": [
-          "dsh",
           "dsh-plugin",
           "deepseek-harness",
-          "deepseek",
           "cordis",
           "json-repair",
           "schema-validation",
@@ -21268,6 +22264,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "1.0.16",
+          "publishTimestamp": 1797959699,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "1.0.15",
           "publishTimestamp": 1797856215,
@@ -21436,6 +22443,17 @@
       },
       "versions": [
         {
+          "version": "0.2.20",
+          "publishTimestamp": 1797959404,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.19",
           "publishTimestamp": 1797854228,
           "source": {
@@ -21586,6 +22604,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.10.7",
+          "publishTimestamp": 1797959588,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.10.6",
           "publishTimestamp": 1797854337,
@@ -21740,17 +22769,11 @@
           "dsh-plugin",
           "deepseek-harness",
           "cordis",
-          "plugin",
           "doctor",
           "lint",
           "verification",
-          "plugin-development",
-          "quality",
-          "插件",
-          "核验",
-          "质量",
-          "工具",
-          "smoke-test"
+          "smoke-test",
+          "插件核验"
         ],
         "labels": [
           "mainline-default"
@@ -21758,6 +22781,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.8.12",
+          "publishTimestamp": 1797959470,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.8.11",
           "publishTimestamp": 1797855755,
@@ -21995,15 +23029,12 @@
       },
       "metadata": {
         "keywords": [
-          "dsh",
           "dsh-plugin",
           "deepseek-harness",
-          "deepseek",
           "cordis",
           "ticktick",
           "dida365",
           "todo",
-          "task",
           "mcp",
           "widget"
         ],
@@ -22013,6 +23044,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.17",
+          "publishTimestamp": 1797959449,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.16",
           "publishTimestamp": 1797855069,
@@ -22120,7 +23162,7 @@
         "en": "Plugin Guide"
       },
       "description": {
-        "en": "A practical guide to DSH plugin and extension quality: ENTRY checks, FLOW checks, BOOST guidance, host-version deltas, and composition evidence. Community guide; not official, not a certification, not a ranking."
+        "en": "Practical community guide and on-demand agent skill for DeepSeek Harness plugin quality: ENTRY checks, FLOW user journeys, BOOST patterns, host-version deltas, and composition evidence."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDMxMCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBMPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -22138,8 +23180,6 @@
           "standards",
           "checklist",
           "guide",
-          "agent-preset",
-          "upgrade",
           "documentation"
         ],
         "labels": [
@@ -22148,6 +23188,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.6.8",
+          "publishTimestamp": 1797959895,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.6.7",
           "publishTimestamp": 1797856083,
@@ -22466,15 +23517,12 @@
           "dsh",
           "dsh-plugin",
           "deepseek-harness",
-          "deepseek",
           "cordis",
-          "perrylink",
           "provider",
           "seam",
           "approval",
           "sanitize",
-          "pricing",
-          "judge"
+          "scaffold"
         ],
         "labels": [
           "mainline-default"
@@ -22482,6 +23530,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.10",
+          "publishTimestamp": 1797959925,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.9",
           "publishTimestamp": 1797856229,
@@ -22600,7 +23659,7 @@
         "en": "Bid Health Check"
       },
       "description": {
-        "en": "读 RequirementsPack 与投标文件，报告哪些要求看起来有响应、哪些没有、哪些根本定位不到。"
+        "en": "读取 RequirementsPack 与投标文件 .docx，按词面定位逐条标注有响应、弱匹配与未定位条款。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDIxMSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJJPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -22625,6 +23684,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.1.17",
+          "publishTimestamp": 1797959729,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.1.16",
           "publishTimestamp": 1797854229,
@@ -22778,6 +23848,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.16",
+          "publishTimestamp": 1797959500,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.15",
           "publishTimestamp": 1797856057,
@@ -22933,6 +24014,17 @@
       },
       "versions": [
         {
+          "version": "0.1.18",
+          "publishTimestamp": 1797959318,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.1.17",
           "publishTimestamp": 1797854240,
           "source": {
@@ -23087,6 +24179,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.1.18",
+          "publishTimestamp": 1797959599,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.1.17",
           "publishTimestamp": 1797855943,
@@ -23253,6 +24356,17 @@
       },
       "versions": [
         {
+          "version": "0.1.19",
+          "publishTimestamp": 1797959996,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.1.18",
           "publishTimestamp": 1797855932,
           "source": {
@@ -23392,7 +24506,7 @@
         "en": "Payroll Audit"
       },
       "description": {
-        "en": "按已核实的社保/公积金/个税参数核对工资表，逐条给出差异与依据，不代申报。"
+        "en": "按已公开的社保、公积金与个税参数逐行核对工资表，输出差异金额、条款引文、未核验项与参数缺口报告。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDI2MyA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBBPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -23415,6 +24529,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.1.17",
+          "publishTimestamp": 1797959949,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.1.16",
           "publishTimestamp": 1797856204,
@@ -23544,7 +24669,7 @@
         "en": "Safety Ledger Check"
       },
       "description": {
-        "en": "核对施工安全资格台账：三级教育与学时、培训档案四要素、特种作业证书、有效期、工种匹配、六个月实习期。"
+        "en": "核对施工安全资格台账：三级教育与学时、培训档案四要素、特种作业证书、有效期、工种匹配与六个月实习期。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDI5OSA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNBPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -23569,6 +24694,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.1.16",
+          "publishTimestamp": 1797959794,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.1.15",
           "publishTimestamp": 1797856078,
@@ -23713,6 +24849,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.18",
+          "publishTimestamp": 1797959879,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.17",
           "publishTimestamp": 1797855769,
@@ -23890,6 +25037,17 @@
       },
       "versions": [
         {
+          "version": "0.2.19",
+          "publishTimestamp": 1797960051,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.18",
           "publishTimestamp": 1797856090,
           "source": {
@@ -24065,6 +25223,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.15",
+          "publishTimestamp": 1797959635,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.14",
           "publishTimestamp": 1797854456,
@@ -24308,6 +25477,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1797959651,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.13",
           "publishTimestamp": 1797856345,
@@ -24574,6 +25754,17 @@
       },
       "versions": [
         {
+          "version": "0.2.14",
+          "publishTimestamp": 1797959846,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.13",
           "publishTimestamp": 1797854943,
           "source": {
@@ -24805,6 +25996,17 @@
       },
       "versions": [
         {
+          "version": "0.3.15",
+          "publishTimestamp": 1797959341,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.3.14",
           "publishTimestamp": 1797854821,
           "source": {
@@ -25010,7 +26212,7 @@
         "en": "Eval Pack"
       },
       "description": {
-        "en": "Public/synthetic eval-pack lint and deterministic JSON grader; not a validated benchmark."
+        "en": "Local deterministic eval-pack linter and exact JSON equality grader for DeepSeek Harness: validates pack schemas, grades cases, summarizes pass rates, and computes unbiased pass@k."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDEzNCA2NSUgNDIlKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkVWPC90ZXh0Pjwvc3ZnPg==",
       "author": "PerryLink",
@@ -25034,6 +26236,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.15",
+          "publishTimestamp": 1797959249,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.14",
           "publishTimestamp": 1797854879,
@@ -25277,6 +26490,17 @@
       },
       "versions": [
         {
+          "version": "0.2.14",
+          "publishTimestamp": 1797959411,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.13",
           "publishTimestamp": 1797854990,
           "source": {
@@ -25507,6 +26731,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.13",
+          "publishTimestamp": 1797959775,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.12",
           "publishTimestamp": 1797854253,
@@ -25750,6 +26985,17 @@
       },
       "versions": [
         {
+          "version": "0.2.14",
+          "publishTimestamp": 1797959783,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.13",
           "publishTimestamp": 1797854209,
           "source": {
@@ -25980,6 +27226,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.13",
+          "publishTimestamp": 1797960027,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.12",
           "publishTimestamp": 1797855177,
@@ -26223,6 +27480,17 @@
       },
       "versions": [
         {
+          "version": "0.2.14",
+          "publishTimestamp": 1797959842,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.13",
           "publishTimestamp": 1797855050,
           "source": {
@@ -26465,6 +27733,17 @@
       },
       "versions": [
         {
+          "version": "0.2.15",
+          "publishTimestamp": 1797959571,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.14",
           "publishTimestamp": 1797855071,
           "source": {
@@ -26695,6 +27974,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.15",
+          "publishTimestamp": 1797959807,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.14",
           "publishTimestamp": 1797856227,
@@ -26939,6 +28229,17 @@
       },
       "versions": [
         {
+          "version": "0.3.13",
+          "publishTimestamp": 1797959538,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.3.12",
           "publishTimestamp": 1797856181,
           "source": {
@@ -27182,6 +28483,17 @@
       },
       "versions": [
         {
+          "version": "0.2.13",
+          "publishTimestamp": 1797959702,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.12",
           "publishTimestamp": 1797856219,
           "source": {
@@ -27412,6 +28724,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1797959951,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.13",
           "publishTimestamp": 1797856378,
