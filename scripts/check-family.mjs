@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Validate the 117-package family install roster.
+// Validate the 119-package family install roster.
 // The full roster lives in family.txt; install-family.* must read it, not
 // hard-code a package list.
 import { readFileSync } from 'node:fs'
@@ -18,7 +18,7 @@ for (const raw of lines) {
   if (line.startsWith('#')) { comment.push(line); continue }
   specs.push(line.replace(/\s+#.*$/, '').trim())
 }
-const expected = 117
+const expected = 119
 if (specs.length !== expected) failures.push(`family.txt has ${specs.length} specs, expected ${expected}`)
 if (new Set(specs).size !== specs.length) failures.push('family.txt has duplicate specs')
 const retired = ['dsh-background-agents', 'dsh-session-pin', 'dsh-team-rooms']

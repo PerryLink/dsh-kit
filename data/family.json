@@ -6,26 +6,26 @@
   "workspace": "/mnt/d/Projects/dsh/plugins",
   "npmSnapshot": "2026-12-15T12:03:19.142Z",
   "counts": {
-    "entries": 193,
+    "entries": 195,
     "external": 5,
     "byKind": {
-      "plugin": 172,
+      "plugin": 174,
       "infra": 20,
       "registry": 1
     },
     "byTier": {
       "U": 86,
-      "DOM": 62,
+      "DOM": 64,
       "UI": 24,
       "INF": 21
     },
     "byStatus": {
-      "active": 182,
+      "active": 184,
       "frozen": 8,
       "retired": 3
     },
     "byInstallScope": {
-      "domain": 15,
+      "domain": 17,
       "mainline-opt-in": 54,
       "none": 68,
       "mainline-default": 43,
@@ -45,6 +45,7 @@
       "dsh-insurance-claim",
       "dsh-next-suite",
       "dsh-os-suite",
+      "dsh-patent-fto",
       "dsh-plugin-certification",
       "dsh-plugin-ci",
       "dsh-plugin-upgrade-016",
@@ -53,11 +54,12 @@
       "dsh-review-lenses",
       "dsh-sanctions",
       "dsh-security-pack",
-      "dsh-skill-pack-security"
+      "dsh-skill-pack-security",
+      "dsh-std-diff"
     ],
     "drift": {
       "ahead": 107,
-      "none": 19,
+      "none": 21,
       "sync": 63,
       "behind": 3,
       "no-npm": 1
@@ -6081,6 +6083,55 @@
       }
     },
     {
+      "name": "dsh-patent-fto",
+      "pkg": "dsh-patent-fto",
+      "kind": "plugin",
+      "role": "plugin",
+      "repo": "https://github.com/PerryLink/dsh-patent-fto",
+      "dir": "plugins/dsh-patent-fto",
+      "tier": "DOM",
+      "status": "active",
+      "group": "legal",
+      "categories": [
+        "legal"
+      ],
+      "installScope": "domain",
+      "install": {
+        "pluginsTxt": false,
+        "pluginsDomainTxt": true,
+        "familyScope": "domain"
+      },
+      "stars": null,
+      "displayName": "Patent FTO",
+      "displayNameZh": "专利 FTO 初筛",
+      "npmName": "dsh-patent-fto",
+      "localVersion": "0.1.0",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "26f8be0",
+        "lastCommit": "2026-12-23T20:14:01+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": false,
+        "typecheck": false,
+        "test": true,
+        "coverage": false,
+        "check": true,
+        "ciWorkflows": 1,
+        "readmeLanguages": 2,
+        "locales": 2,
+        "bigCodeFiles": 0,
+        "socialPreview": false
+      },
+      "npm": {
+        "name": "dsh-patent-fto",
+        "published": false,
+        "drift": "none"
+      }
+    },
+    {
       "name": "dsh-payroll-audit",
       "pkg": "dsh-payroll-audit",
       "kind": "plugin",
@@ -9418,6 +9469,55 @@
         "provenance": true,
         "license": "Apache-2.0",
         "drift": "sync"
+      }
+    },
+    {
+      "name": "dsh-std-diff",
+      "pkg": "dsh-std-diff",
+      "kind": "plugin",
+      "role": "plugin",
+      "repo": "https://github.com/PerryLink/dsh-std-diff",
+      "dir": "plugins/dsh-std-diff",
+      "tier": "DOM",
+      "status": "active",
+      "group": "legal",
+      "categories": [
+        "legal"
+      ],
+      "installScope": "domain",
+      "install": {
+        "pluginsTxt": false,
+        "pluginsDomainTxt": true,
+        "familyScope": "domain"
+      },
+      "stars": null,
+      "displayName": "Standards Diff",
+      "displayNameZh": "标准差异对照",
+      "npmName": "dsh-std-diff",
+      "localVersion": "0.1.0",
+      "git": {
+        "branch": "main",
+        "dirty": 0,
+        "head": "7c02857",
+        "lastCommit": "2026-12-23T20:37:25+08:00"
+      },
+      "craft": {
+        "agents": false,
+        "lint": false,
+        "typecheck": false,
+        "test": true,
+        "coverage": false,
+        "check": true,
+        "ciWorkflows": 1,
+        "readmeLanguages": 2,
+        "locales": 2,
+        "bigCodeFiles": 0,
+        "socialPreview": false
+      },
+      "npm": {
+        "name": "dsh-std-diff",
+        "published": false,
+        "drift": "none"
       }
     },
     {
