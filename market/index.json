@@ -11551,6 +11551,17 @@
       },
       "versions": [
         {
+          "version": "0.17.0",
+          "publishTimestamp": 1798107231,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.5.0-0"
+          }
+        },
+        {
           "version": "0.16.8",
           "publishTimestamp": 1797957471,
           "source": {
@@ -12014,6 +12025,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1798107172,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.5.0-0"
+          }
+        },
         {
           "version": "0.2.34",
           "publishTimestamp": 1797960107,
@@ -14946,6 +14968,17 @@
       },
       "versions": [
         {
+          "version": "0.10.0",
+          "publishTimestamp": 1798107107,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.5.0-0"
+          }
+        },
+        {
           "version": "0.9.48",
           "publishTimestamp": 1797959474,
           "source": {
@@ -16235,6 +16268,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.44",
+          "publishTimestamp": 1798107298,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.5.0-0"
+          }
+        },
         {
           "version": "0.3.43",
           "publishTimestamp": 1797959529,
@@ -17712,6 +17756,17 @@
       },
       "versions": [
         {
+          "version": "0.3.0",
+          "publishTimestamp": 1798028719,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.41",
           "publishTimestamp": 1797959953,
           "source": {
@@ -18031,6 +18086,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.7.9",
+          "publishTimestamp": 1798107221,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.5.0-0"
+          }
+        },
         {
           "version": "0.7.8",
           "publishTimestamp": 1797959666,
@@ -18407,6 +18473,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.6.8",
+          "publishTimestamp": 1798107173,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.5.0-0"
+          }
+        },
         {
           "version": "0.6.7",
           "publishTimestamp": 1797959601,
@@ -19345,6 +19422,17 @@
       },
       "versions": [
         {
+          "version": "0.10.6",
+          "publishTimestamp": 1798107412,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.5.0-0"
+          }
+        },
+        {
           "version": "0.10.5",
           "publishTimestamp": 1797960046,
           "source": {
@@ -19936,6 +20024,17 @@
       },
       "versions": [
         {
+          "version": "0.6.0",
+          "publishTimestamp": 1798107447,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.5.0-0"
+          }
+        },
+        {
           "version": "0.5.4",
           "publishTimestamp": 1797959740,
           "source": {
@@ -20261,6 +20360,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1798107159,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.5.0-0"
+          }
+        },
         {
           "version": "0.1.38",
           "publishTimestamp": 1797959784,
@@ -21329,6 +21439,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.4.0",
+          "publishTimestamp": 1798107197,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.5.0-0"
+          }
+        },
         {
           "version": "0.3.23",
           "publishTimestamp": 1797959811,
@@ -22782,6 +22903,17 @@
       },
       "versions": [
         {
+          "version": "0.9.0",
+          "publishTimestamp": 1798107248,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.5.0-0"
+          }
+        },
+        {
           "version": "0.8.12",
           "publishTimestamp": 1797959470,
           "source": {
@@ -23188,6 +23320,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.6.9",
+          "publishTimestamp": 1798107339,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.5.0-0"
+          }
+        },
         {
           "version": "0.6.8",
           "publishTimestamp": 1797959895,
@@ -27480,6 +27623,17 @@
       },
       "versions": [
         {
+          "version": "0.3.0",
+          "publishTimestamp": 1798028646,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.2.14",
           "publishTimestamp": 1797959842,
           "source": {
@@ -27939,6 +28093,50 @@
           },
           "engines": {
             "dsh": ">=0.2.1-rc.3 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-patent-fto",
+      "title": {
+        "en": "Patent Fto"
+      },
+      "description": {
+        "en": "Offline-first BYOD Patent and FTO preliminary technical feature comparison matrix, CN 3-type patent routing, Art. 19 confidentiality gate, and examiner X/Y citation snowballing for DeepSeek Harness."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDI0IDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UEE8L3RleHQ+PC9zdmc+",
+      "author": "PerryLink",
+      "homepage": "https://github.com/PerryLink/dsh-patent-fto",
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-patent-fto"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "cordis",
+          "patent",
+          "fto",
+          "prior-art",
+          "compliance",
+          "offline"
+        ],
+        "labels": [
+          "domain"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798033124,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
           }
         }
       ]
@@ -28689,6 +28887,50 @@
           },
           "engines": {
             "dsh": ">=0.2.1-rc.3 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-std-diff",
+      "title": {
+        "en": "Std Diff"
+      },
+      "description": {
+        "en": "Offline-first BYOD Chinese standards (GB, GB/T, T/) clause parser, modal-verb and unit diff engine, and multi-standard comparison matrix for DeepSeek Harness."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iaHNsKDQzIDY1JSA0MiUpIi8+PHRleHQgeD0iMzIiIHk9IjQxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U1Q8L3RleHQ+PC9zdmc+",
+      "author": "PerryLink",
+      "homepage": "https://github.com/PerryLink/dsh-std-diff",
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-std-diff"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "cordis",
+          "standards",
+          "gb-t",
+          "diff",
+          "compliance",
+          "offline"
+        ],
+        "labels": [
+          "domain"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798033377,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0"
           }
         }
       ]
