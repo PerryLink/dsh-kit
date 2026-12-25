@@ -6,13 +6,20 @@
   "engines": {
     "node": ">=24.9.0 <25"
   },
+  "exports": {
+    "./tabular": "./tabular/index.mjs",
+    "./package.json": "./package.json"
+  },
   "scripts": {
     "build:market": "node scripts/build-market-index.mjs",
     "check:market": "node scripts/market-check.mjs",
     "test:market": "node --test scripts/market.test.mjs",
     "build:official-ready": "node scripts/build-official-ready-index.mjs",
     "check:official-ready": "node scripts/build-official-ready-index.mjs --check",
-    "test:official-ready": "node --test scripts/official-ready.test.mjs"
+    "test:official-ready": "node --test scripts/official-ready.test.mjs",
+    "check:dsh04-node22": "node scripts/check-dsh04-and-node22.mjs",
+    "test:dsh04-node22": "node --test scripts/check-dsh04-and-node22.test.mjs",
+    "test:tabular": "node --test tabular/tabular.test.mjs"
   },
   "devDependencies": {
     "@deepseek-ai/dsh-plugin-market-index": "0.2.2-rc.1",

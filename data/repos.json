@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-04",
+  "updatedAt": "2026-12-25",
   "note": "Registry of the @perrylink dsh plugin ecosystem (99 plugin repos + this kit). Star counts re-read on 2026-10-19; `status` re-derived on 2026-10-31. `status` is the maintenance state: active, frozen (no new features, only real breakages fixed), retired (npm-deprecated). The roster rule is the same one plugins.txt uses: `dsh.bundle.patch` declared, published, and not retired.",
   "repos": [
     {
@@ -782,6 +782,30 @@
       "name": "dsh-warranty-calc",
       "github": "https://github.com/PerryLink/dsh-warranty-calc",
       "group": "质量",
+      "role": "plugin",
+      "star": 0,
+      "status": "active"
+    },
+    {
+      "name": "dsh-preclaim",
+      "github": "https://github.com/Phocinae/dsh-evidence",
+      "group": "安全",
+      "role": "plugin",
+      "star": 0,
+      "status": "active"
+    },
+    {
+      "name": "dsh-batch-triage",
+      "github": "https://github.com/Phocinae/dsh-batch-triage",
+      "group": "质量",
+      "role": "plugin",
+      "star": 0,
+      "status": "active"
+    },
+    {
+      "name": "dsh-context-verdict",
+      "github": "https://github.com/Phocinae/dsh-context-verdict",
+      "group": "会话",
       "role": "plugin",
       "star": 0,
       "status": "active"
