@@ -4,7 +4,7 @@
   "type": "module",
   "description": "Market index tooling for the PerryLink DSH plugin roster.",
   "engines": {
-    "node": ">=24.9.0 <25"
+    "node": ">=24.9.0 <25 || >=26.13.1"
   },
   "exports": {
     "./tabular": "./tabular/index.mjs",
