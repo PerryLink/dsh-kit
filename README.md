@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-kit-hero-en-dark.webp">
-  <img src="docs/assets/dsh-kit-hero-en-light.webp" width="100%" alt="dsh-kit: one-command installer for the family — plugins.txt holds 95 specs (87 active + 8 frozen), the roster is 98 repos with 6 retired excluded, both installers read the same list, and node scripts/check-parity.mjs pins README 87/8/95/98 and 9 sibling family tables to it">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-kit-hero-zh-dark.webp">
+  <img src="docs/assets/dsh-kit-hero-zh-light.webp" width="100%" alt="dsh-kit：家族的一条命令安装器 —— plugins.txt 记录 95 个 spec（87 active + 8 frozen），名册共 98 个仓库、6 个退役包被排除；两种安装器读同一份名单，node scripts/check-parity.mjs 把 README 的 87/8/95/98 与 9 张兄弟家族表钉在名单上">
 </picture>
 
 # dsh-kit
@@ -16,42 +16,42 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/PerryLink/dsh-kit/ci.yml?branch=main)](https://github.com/PerryLink/dsh-kit/actions)
 
-**One-command starter pack for the actively maintained PerryLink DeepSeek Harness plugins, plus frozen ones kept installable.**
+**为积极维护的 PerryLink DeepSeek Harness 插件准备的一条命令安装包，同时把冻结插件保留为可安装。**
 
-[dsh-kit](https://github.com/PerryLink/dsh-kit) is the installer and mainline roster of [PerryLink's full DSH plugin family](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md) — three-level standards and checks, guides, the developer toolchain, runtime plugins, the 53-checker compliance suite, domain operations, catalogs, and the separate Phocinae decision line. Each plugin ships with a complete `dsh.bundle` manifest, five-language docs, CI, and npm publishing.
+[dsh-kit](https://github.com/PerryLink/dsh-kit) 是 [PerryLink 全家桶 DSH 插件家族](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md) 的安装器与主线名册——三级标准与检查、指南、开发者工具链、运行时插件、53 项检查器的合规套件、领域运营、目录，以及独立的 Phocinae 决策线。每个插件都带完整的 `dsh.bundle` manifest、五语文档、CI 与 npm 发布。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-kit-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-kit-flow-v5-light.svg" width="100%" alt="Structure diagram for dsh-kit: family.txt (117 install specs) and data/repos.json (98 PerryLink repos) feed plugins.txt; install-all.sh and install-all.ps1 read that roster and call dsh plugin add; node scripts/check-parity.mjs gates 9 sibling family tables, the README numbers 87/8/95/98 and both installers, while npm run build:market writes market/index.json in DSH plugin-market format 1">
+  <img src="docs/assets/dsh-kit-flow-v5-light.svg" width="100%" alt="dsh-kit 结构图：family.txt（117 个安装 spec）与 data/repos.json（98 个 PerryLink 仓库）汇成 plugins.txt；install-all.sh 与 install-all.ps1 读取名册并调用 dsh plugin add；node scripts/check-parity.mjs 门禁 9 张兄弟家族表、README 的 87/8/95/98 与两种安装器，npm run build:market 写出 DSH plugin-market format 1 的 market/index.json">
 </picture>
 
-*Structure: family.txt + data/repos.json → plugins.txt → install-all → dsh plugin add → gate. Labels inside the diagram are real file names, script names and commands, so one picture serves all five languages.*
+*结构：family.txt + data/repos.json → plugins.txt → install-all → dsh plugin add → 门禁。图中的标注都是真实文件名、脚本名与命令，因此一张图能服务全部五种语言。*
 
 
-## Install by task
+## 按任务安装
 
-Pick one pack instead of the 41-package starter (3-8 members each):
+不必装 41 个起步包；按任务选一个精选包（每包 3-8 个成员）：
 
-| Pack | Members | Install |
+| 包 | 成员数 | 安装 |
 |---|---:|---|
-| Office & Documents | 8 | ./install-all.sh --pack office |
-| Legal & Contracts | 7 | ./install-all.sh --pack legal |
-| Finance & Reconciliation | 7 | ./install-all.sh --pack finance |
-| Tender & Bidding | 8 | ./install-all.sh --pack tender |
-| Research & Literature | 8 | ./install-all.sh --pack research |
-| Compliance Sampling | 8 | ./install-all.sh --pack compliance |
-| Foreign Trade & Customs | 8 | ./install-all.sh --pack foreign-trade |
-| Plugin Development | 8 | ./install-all.sh --pack dev |
+| 办公与文档 | 8 | ./install-all.sh --pack office |
+| 法务与合同 | 7 | ./install-all.sh --pack legal |
+| 财务与对账 | 7 | ./install-all.sh --pack finance |
+| 招投标 | 8 | ./install-all.sh --pack tender |
+| 科研与文献 | 8 | ./install-all.sh --pack research |
+| 合规抽查 | 8 | ./install-all.sh --pack compliance |
+| 外贸与关务 | 8 | ./install-all.sh --pack foreign-trade |
+| 插件开发 | 8 | ./install-all.sh --pack dev |
 
-Use `./install-all.sh --list-packs` to list ids. The default and `--include-checkers` behavior is unchanged.
+`./install-all.sh --list-packs` 可列出 id；默认与 `--include-checkers` 行为不变。
 
-## Quick start
+## 快速开始
 
-![dsh-kit: a historical terminal recording (2026-11-21) of node scripts/check-parity.mjs --json — the counts it shows have moved on; the current numbers are the ones the gate prints from plugins.txt](docs/assets/dsh-kit-demo.gif)
+![dsh-kit：node scripts/check-parity.mjs --json 的历史录像（2026-11-21）——画面中的计数已过期，当前数字以门禁从 plugins.txt 打印的结果为准](docs/assets/dsh-kit-demo.gif)
 
-*Animated: a historical recording of node scripts/check-parity.mjs --json from 2026-11-21. The roster has changed since; the current counts are whatever the gate prints from plugins.txt (real stdout; the human summary lines are printed before the JSON).*
+*动图：node scripts/check-parity.mjs --json 于 2026-11-21 的历史录像。名册此后已变化；当前数字以门禁从 plugins.txt 打印的结果为准（真实 stdout；人读摘要行印在 JSON 之前）。*
 
-Pick a profile (e.g. `web`), then install everything:
+选一个 profile（例如 `web`），然后安装全部：
 
 ```sh
 # Linux / macOS
@@ -61,7 +61,7 @@ Pick a profile (e.g. `web`), then install everything:
 .\install-all.ps1 -Profile web
 ```
 
-Or install individual plugins:
+或单独安装插件：
 
 ```sh
 dsh plugin --profile web add dsh-checkpoint-rewind   # /rewind equivalent
@@ -69,62 +69,59 @@ dsh plugin --profile web add dsh-permission-rules    # allow/deny/ask rules
 dsh plugin --profile web add dsh-output-styles       # outputStyles equivalent
 ```
 
-## What's inside (curated highlights — the installers cover 41 npm specs by default, plus 54 opt-in (95 total); the all-in-one 53-checker pack is opt-in)
+## 内容一览（精选亮点——安装器覆盖 41 个 npm spec，外加 54 个可选（共 95 个））
 
-Two of the highlights below are **retired** and one is **frozen**. They all stay listed, and stay
-installable, because people already run them: 🧊 **FROZEN** means no new features and only a real breakage gets fixed, 🚫 **RETIRED**
-means the host now does this natively and the package is retired (no new releases) — retired packages are **not** in
-`plugins.txt`, so a fresh install never pulls them in.
+下面亮点中有两个是**退役**、一个是**冻结**。它们仍被列出、仍可安装，因为已经有人在用：🧊 **FROZEN** 意味着不再新增功能、只修真正的故障，🚫 **RETIRED** 意味着宿主现在已原生实现该功能、包已退役（不再发布新版本）——退役包**不在** `plugins.txt` 中，因此全新安装永远不会把它们拉进来。
 
-### The Claude Code parity trio
+### Claude Code 对齐三件套
 
-| Plugin | One-liner |
+| 插件 | 一句话简介 |
 |---|---|
-| [dsh-checkpoint-rewind](https://github.com/PerryLink/dsh-checkpoint-rewind) | Git-first snapshots before every mutation, session forks, one-shot `/rewind` restore |
-| [dsh-permission-rules](https://github.com/PerryLink/dsh-permission-rules) | Declarative allow/deny/ask permission rules with audit, dry-run and hot reload |
-| [dsh-output-styles](https://github.com/PerryLink/dsh-output-styles) | Runtime-switchable model output styles with per-session persistence |
+| [dsh-checkpoint-rewind](https://github.com/PerryLink/dsh-checkpoint-rewind) | 每次变更前先做 Git 优先的快照，支持会话分叉、一键 `/rewind` 恢复 |
+| [dsh-permission-rules](https://github.com/PerryLink/dsh-permission-rules) | 声明式 allow/deny/ask 权限规则，带审计、dry-run 与热重载 |
+| [dsh-output-styles](https://github.com/PerryLink/dsh-output-styles) | 运行时可切换的模型输出风格，按会话持久化 |
 
-### Memory, agents & workflow
+### 记忆、agent 与工作流
 
-| Plugin | One-liner | Status |
+| 插件 | 一句话简介 | 状态 |
 |---|---|---|
-| [dsh-memento](https://github.com/PerryLink/dsh-memento) | Approval-gated cross-session memory: `ctx.memory` + SQLite + `memory` tool | |
-| [dsh-background-agents](https://github.com/PerryLink/dsh-background-agents) | Durable background child agents: sidebar progress, messaging, interrupt | 🚫 **RETIRED** — the host ships native continuable subagents |
-| [dsh-doublecheck](https://github.com/PerryLink/dsh-doublecheck) | Engineering-discipline guard: requirements grill, test gates, adversary review | |
-| [dsh-auto-review](https://github.com/PerryLink/dsh-auto-review) | Second-model auto-review on the approval chain, fail-closed | |
+| [dsh-memento](https://github.com/PerryLink/dsh-memento) | 经审批门禁的跨会话记忆：`ctx.memory` + SQLite + `memory` 工具 | |
+| [dsh-background-agents](https://github.com/PerryLink/dsh-background-agents) | 持久的后台子 agent：侧栏进度、消息传递、中断 | 🚫 **RETIRED** —— 宿主已内置原生可续接子 agent |
+| [dsh-doublecheck](https://github.com/PerryLink/dsh-doublecheck) | 工程纪律守卫：需求质询、测试门禁、对抗式评审 | |
+| [dsh-auto-review](https://github.com/PerryLink/dsh-auto-review) | 审批链上的第二模型自动审查，fail-closed | |
 
-### Developer & safety tools
+### 开发者与安全工具
 
-| Plugin | One-liner |
+| 插件 | 一句话简介 |
 |---|---|
-| [dsh-mcp-panel](https://github.com/PerryLink/dsh-mcp-panel) | Read-only MCP runtime panel: `/mcp` + Settings tab |
-| [dsh-lsp-actions](https://github.com/PerryLink/dsh-lsp-actions) | LSP diagnostics, formatting, completion, code actions, rename |
-| [dsh-github-bot](https://github.com/PerryLink/dsh-github-bot) | GitHub PR/issue integration; every write gated by human approval |
-| [dsh-security-pack](https://github.com/PerryLink/dsh-security-pack) | Security-audit skill pack: secret scan, dependency and supply-chain review |
+| [dsh-mcp-panel](https://github.com/PerryLink/dsh-mcp-panel) | 只读 MCP 运行时面板：`/mcp` + 设置页签 |
+| [dsh-lsp-actions](https://github.com/PerryLink/dsh-lsp-actions) | LSP 诊断、格式化、补全、代码操作、重命名 |
+| [dsh-github-bot](https://github.com/PerryLink/dsh-github-bot) | GitHub PR/issue 集成；每次写入都需人工审批 |
+| [dsh-security-pack](https://github.com/PerryLink/dsh-security-pack) | 安全审计技能包：密钥扫描、依赖与供应链审查 |
 
-### UX & migration
+### 体验与迁移
 
-| Plugin | One-liner | Status |
+| 插件 | 一句话简介 | 状态 |
 |---|---|---|
-| [dsh-session-pin](https://github.com/PerryLink/dsh-session-pin) | Pin sessions in the Web sidebar with durable ordering | 🚫 **RETIRED** — the host ships session pinning natively |
-| [dsh-composer-history](https://github.com/PerryLink/dsh-composer-history) | Terminal-style input history for the web composer: arrows, Ctrl+R | |
-| [dsh-primer](https://github.com/PerryLink/dsh-primer) | Plugin-development knowledge base as an on-demand agent skill | |
-| [dsh-claude-move](https://github.com/PerryLink/dsh-claude-move) | Migrate Claude Code sessions, memory, skills and CLAUDE.md into DSH | 🧊 FROZEN — see the repo README |
+| [dsh-session-pin](https://github.com/PerryLink/dsh-session-pin) | 在 Web 侧栏固定会话，并保持持久排序 | 🚫 **RETIRED** —— 宿主已原生提供会话固定 |
+| [dsh-composer-history](https://github.com/PerryLink/dsh-composer-history) | Web 输入框的终端式输入历史：方向键、Ctrl+R | |
+| [dsh-primer](https://github.com/PerryLink/dsh-primer) | 作为按需 agent 技能的插件开发知识库 | |
+| [dsh-claude-move](https://github.com/PerryLink/dsh-claude-move) | 把 Claude Code 的会话、记忆、技能与 CLAUDE.md 迁移进 DSH | 🧊 FROZEN — 见仓库 README |
 
-## Notes
+## 说明
 
-- The installed set is [`plugins.txt`](plugins.txt) — one npm spec per line, and the only place the roster is written down. Both installers read it, and `node scripts/check-parity.mjs` holds them and every count on this page to it.
-- **Retired packages are not in `plugins.txt`**, so a fresh install never pulls one in, and the gate fails if one is added back. The six retired names, and why, are listed in the file's own header comment.
-- **Frozen packages are in `plugins.txt`** and are installed; a trailing `# 🧊 FROZEN` comment on their line marks them, and both installers strip that comment before calling `dsh plugin add`.
-- Install scripts are **idempotent** — safe to re-run.
-- `dsh-security-pack` installs from npm.
-- Versions track the latest npm releases; pin a specific version per plugin if you need reproducibility.
-- Deprecated names are not installed: `dsh-background-agents`, `dsh-session-pin` and `dsh-team-rooms` (the host implements all three natively now), and `dsh-plugin-upgrade-015` plus its earlier name `dsh-plugin-upgrade-rc1` (superseded by `dsh-codemod`, which carries every corridor in one package). They stay on npm for anyone who already installed them.
-- License: Apache-2.0 (matching the plugin family).
+- 被安装的集合是 [`plugins.txt`](plugins.txt)——每行一个 npm spec，也是名册唯一被写下的地方。两个安装器都读它，`node scripts/check-parity.mjs` 把它们与页面上每一个计数都锁到它。
+- **退役包不在 `plugins.txt` 中**，因此全新安装永远不会拉入它们；若有人把它们加回去，门禁会失败。六个退役名称及其原因列在该文件自身的头部注释里。
+- **冻结包在 `plugins.txt` 中**且会被安装；其行尾的 `# 🧊 FROZEN` 注释用于标记，两个安装器在调用 `dsh plugin add` 前都会剥掉该注释。
+- 安装脚本是**幂等**的——可以安全地重复运行。
+- `dsh-security-pack` 从 npm 安装。
+- 版本跟随最新的 npm 发布；如果需要可复现性，请按插件锁定具体版本。
+- 已弃用名称不会被安装：`dsh-background-agents`、`dsh-session-pin` 与 `dsh-team-rooms`（宿主现已原生实现这三者），以及 `dsh-plugin-upgrade-015` 及其更早名称 `dsh-plugin-upgrade-rc1`（已被 `dsh-codemod` 取代，后者把每条走廊都装进一个包）。它们仍留在 npm 上，供已经安装过的人使用。
+- 许可证：Apache-2.0（与插件家族一致）。
 
-## Personal plugin index
+## 个人插件索引
 
-[`market/index.json`](market/index.json) is a [DSH plugin-market format 1](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/guide/plugin-market.md) index generated from this roster. It only lists PerryLink packages and is published at `https://perrylink.github.io/dsh-kit/index.json`; add it under **Plugins → Discover → Add index source** in DSH. It is independent from any official or community market and does not replace the installers.
+[`market/index.json`](market/index.json) 是由本名册生成的 [DSH plugin-market format 1](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/guide/plugin-market.md) 索引。它只列出 PerryLink 的包，发布在 `https://perrylink.github.io/dsh-kit/index.json`；在 DSH 的 **Plugins → Discover → Add index source** 下添加它。它独立于任何官方或社区市场，也不替代安装器。
 
 ```sh
 npm ci
@@ -133,59 +130,58 @@ npm run check:market   # offline format/coverage checks
 npm run test:market    # offline generator fixtures
 ```
 
-See [`market/README.md`](market/README.md) for client support (including dsh-Go/dsh-TUI limits), the denylist, and the display overlay.
+客户端支持（包括 dsh-Go/dsh-TUI 的限制）、denylist 与展示 overlay 见 [`market/README.md`](market/README.md)。
 
-## Catalog snapshot
+## 目录快照
 
-[`data/catalog.json`](data/catalog.json) is the search catalogue rendered by [dsh-plugin-portal](https://github.com/PerryLink/dsh-plugin-portal). It is generated, never hand-edited:
+[`data/catalog.json`](data/catalog.json) 是供 [dsh-plugin-portal](https://github.com/PerryLink/dsh-plugin-portal) 渲染的搜索目录。该文件由脚本生成，切勿手工编辑：
 
 ```sh
 node scripts/gen-catalog.mjs          # write dsh-kit/data/catalog.json + the portal copy
 node scripts/gen-catalog.mjs --check  # compare without writing (timestamp-only fields ignored)
 ```
 
-The generator reads [`data/family.json`](data/family.json) and includes every `active` repository; `frozen` / `retired` and external entries stay in the family inventory. It derives `tools`, `readmeLines` and `updatedAt` from each checkout, resolves the sibling workspace relative to this repo, and fails with the missing path when the roster, workspace or a checkout is absent. The portal's gate re-runs the self-consistency checks and asserts both copies are identical.
+生成器读取 [`data/family.json`](data/family.json) 并纳入所有 `active` 仓库；`frozen` / `retired` 以及外部条目保留在家族清单中。它会从各本地检出派生 `tools`、`readmeLines` 与 `updatedAt`，相对本仓库解析兄弟工作区路径，并在名册、工作区或某个检出缺失时按缺失路径报错。portal 的门禁会重新运行自洽性检查并断言两份副本完全一致。
 
-## Feedback
+## 反馈
 
-Issues and feature requests: open them on the individual plugin repo, or discuss the whole family on the [official DeepSeek Harness Discussions](https://github.com/deepseek-ai/deepseek-harness/discussions) (category "Show Your Plugins!").
+问题与功能请求：在对应的插件仓库里提，或者在[官方 DeepSeek Harness Discussions](https://github.com/deepseek-ai/deepseek-harness/discussions) 上讨论整个家族（类别 “Show Your Plugins!”）。
 
 
-## PerryLink DSH Plugin Family
+## PerryLink DSH 插件家族
 
-This project is part of the DeepSeek Harness plugin family from [PerryLink](https://github.com/PerryLink). The family has three layers — standards/guides, developer toolchain, runtime/domain plugins — plus the Phocinae decision line; the full group-by-group index is [FAMILY.md](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md). The install roster stays collapsed below so every README keeps a short first screen; expand it to see every row and its status.
+本项目是 [PerryLink](https://github.com/PerryLink) 的 DeepSeek Harness 插件家族的一部分。家族分三层——标准/指南、开发者工具链、运行时/领域插件——外加 Phocinae 决策线；逐组完整索引见 [FAMILY.md](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md)。安装名册默认折叠在下方，让每份 README 都保持简短首屏；展开即可看到每一行及其状态。
 
 <details>
-<summary>Expand all plugins</summary>
+<summary>展开全部插件</summary>
 
-| Plugin | Status |
+| 插件 | 状态 |
 |---|---|
 | **[dsh-aqua-input-check](https://github.com/PerryLink/dsh-aqua-input-check)** |  |
 | **[dsh-archive-check](https://github.com/PerryLink/dsh-archive-check)** |  |
 | **[dsh-auto-review](https://github.com/PerryLink/dsh-auto-review)** |  |
-| **[dsh-autotier](https://github.com/PerryLink/dsh-autotier)** | 🧊 FROZEN — see the repo README |
-| **[dsh-background-agents](https://github.com/PerryLink/dsh-background-agents)** | 🚫 RETIRED — see the repo README |
+| **[dsh-autotier](https://github.com/PerryLink/dsh-autotier)** | 🧊 已冻结 — 见仓库 README |
+| **[dsh-background-agents](https://github.com/PerryLink/dsh-background-agents)** | 🚫 已退役 — 见仓库 README |
 | **[dsh-bid-ca-precheck](https://github.com/PerryLink/dsh-bid-ca-precheck)** |  |
 | **[dsh-bid-qual-check](https://github.com/PerryLink/dsh-bid-qual-check)** |  |
-| **[dsh-budget](https://github.com/PerryLink/dsh-budget)** | 🧊 FROZEN — see the repo README |
-| **[dsh-catalog](https://github.com/PerryLink/dsh-catalog)** |  |
-| **[dsh-cert-mcp](https://github.com/PerryLink/dsh-cert-mcp)** | 🧊 FROZEN — see the repo README |
+| **[dsh-budget](https://github.com/PerryLink/dsh-budget)** | 🧊 已冻结 — 见仓库 README |
+| **[dsh-cert-mcp](https://github.com/PerryLink/dsh-cert-mcp)** | 🧊 已冻结 — 见仓库 README |
 | **[dsh-check-pack](https://github.com/PerryLink/dsh-check-pack)** |  |
 | **[dsh-checkpoint-rewind](https://github.com/PerryLink/dsh-checkpoint-rewind)** |  |
-| **[dsh-claude-move](https://github.com/PerryLink/dsh-claude-move)** | 🧊 FROZEN — see the repo README |
+| **[dsh-claude-move](https://github.com/PerryLink/dsh-claude-move)** | 🧊 已冻结 — 见仓库 README |
 | **[dsh-click](https://github.com/PerryLink/dsh-click)** |  |
 | **[dsh-clinic](https://github.com/PerryLink/dsh-clinic)** |  |
 | **[dsh-codemod](https://github.com/PerryLink/dsh-codemod)** |  |
-| **[dsh-community-bench](https://github.com/PerryLink/dsh-community-bench)** | 🧊 FROZEN — see the repo README |
+| **[dsh-community-bench](https://github.com/PerryLink/dsh-community-bench)** | 🧊 已冻结 — 见仓库 README |
 | **[dsh-composer-history](https://github.com/PerryLink/dsh-composer-history)** |  |
 | **[dsh-contract-stance](https://github.com/PerryLink/dsh-contract-stance)** |  |
 | **[dsh-customs-doc-check](https://github.com/PerryLink/dsh-customs-doc-check)** |  |
 | **[dsh-data-quality](https://github.com/PerryLink/dsh-data-quality)** |  |
-| **[dsh-defend](https://github.com/PerryLink/dsh-defend)** | 🧊 FROZEN — see the repo README |
+| **[dsh-defend](https://github.com/PerryLink/dsh-defend)** | 🧊 已冻结 — 见仓库 README |
 | **[dsh-demurrage-ledger](https://github.com/PerryLink/dsh-demurrage-ledger)** |  |
 | **[dsh-dida](https://github.com/PerryLink/dsh-dida)** |  |
 | **[dsh-doublecheck](https://github.com/PerryLink/dsh-doublecheck)** |  |
-| **[dsh-draw](https://github.com/PerryLink/dsh-draw)** | 🧊 FROZEN — see the repo README |
+| **[dsh-draw](https://github.com/PerryLink/dsh-draw)** | 🧊 已冻结 — 见仓库 README |
 | **[dsh-drill-script-check](https://github.com/PerryLink/dsh-drill-script-check)** |  |
 | **[dsh-eia-guide-check](https://github.com/PerryLink/dsh-eia-guide-check)** |  |
 | **[dsh-emergency-plan](https://github.com/PerryLink/dsh-emergency-plan)** |  |
@@ -231,8 +227,6 @@ This project is part of the DeepSeek Harness plugin family from [PerryLink](http
 | **[dsh-phone-inbox](https://github.com/PerryLink/dsh-phone-inbox)** |  |
 | **[dsh-pipeline-check](https://github.com/PerryLink/dsh-pipeline-check)** |  |
 | **[dsh-pleading-draft](https://github.com/PerryLink/dsh-pleading-draft)** |  |
-| **[dsh-plugin-certification](https://github.com/PerryLink/dsh-plugin-certification)** |  |
-| **[dsh-plugin-portal](https://github.com/PerryLink/dsh-plugin-portal)** |  |
 | **[dsh-policy-brief-draft](https://github.com/PerryLink/dsh-policy-brief-draft)** |  |
 | **[dsh-power-loss-split](https://github.com/PerryLink/dsh-power-loss-split)** |  |
 | **[dsh-power-ticket-check](https://github.com/PerryLink/dsh-power-ticket-check)** |  |
@@ -240,7 +234,7 @@ This project is part of the DeepSeek Harness plugin family from [PerryLink](http
 | **[dsh-primer](https://github.com/PerryLink/dsh-primer)** |  |
 | **[dsh-protest-deadline](https://github.com/PerryLink/dsh-protest-deadline)** |  |
 | **[dsh-railway-window](https://github.com/PerryLink/dsh-railway-window)** |  |
-| **[dsh-reach](https://github.com/PerryLink/dsh-reach)** | 🧊 FROZEN — see the repo README |
+| **[dsh-reach](https://github.com/PerryLink/dsh-reach)** | 🧊 已冻结 — 见仓库 README |
 | **[dsh-repair-order-qc](https://github.com/PerryLink/dsh-repair-order-qc)** |  |
 | **[dsh-research-report](https://github.com/PerryLink/dsh-research-report)** |  |
 | **[dsh-review-reply-check](https://github.com/PerryLink/dsh-review-reply-check)** |  |
@@ -249,7 +243,7 @@ This project is part of the DeepSeek Harness plugin family from [PerryLink](http
 | **[dsh-scaffold](https://github.com/PerryLink/dsh-scaffold)** |  |
 | **[dsh-score](https://github.com/PerryLink/dsh-score)** |  |
 | **[dsh-security-pack](https://github.com/PerryLink/dsh-security-pack)** |  |
-| **[dsh-session-pin](https://github.com/PerryLink/dsh-session-pin)** | 🚫 RETIRED — see the repo README |
+| **[dsh-session-pin](https://github.com/PerryLink/dsh-session-pin)** | 🚫 已退役 — 见仓库 README |
 | **[dsh-session-sync](https://github.com/PerryLink/dsh-session-sync)** |  |
 | **[dsh-site-log-check](https://github.com/PerryLink/dsh-site-log-check)** |  |
 | **[dsh-soe-decision-check](https://github.com/PerryLink/dsh-soe-decision-check)** |  |
@@ -257,7 +251,7 @@ This project is part of the DeepSeek Harness plugin family from [PerryLink](http
 | **[dsh-sop-sync-check](https://github.com/PerryLink/dsh-sop-sync-check)** |  |
 | **[dsh-spc-gbt-adapter](https://github.com/PerryLink/dsh-spc-gbt-adapter)** |  |
 | **[dsh-talk](https://github.com/PerryLink/dsh-talk)** |  |
-| **[dsh-team-rooms](https://github.com/PerryLink/dsh-team-rooms)** | 🚫 RETIRED — see the repo README |
+| **[dsh-team-rooms](https://github.com/PerryLink/dsh-team-rooms)** | 🚫 已退役 — 见仓库 README |
 | **[dsh-tender-extract](https://github.com/PerryLink/dsh-tender-extract)** |  |
 | **[dsh-tender-matrix](https://github.com/PerryLink/dsh-tender-matrix)** |  |
 | **[dsh-test-drive](https://github.com/PerryLink/dsh-test-drive)** |  |
@@ -265,24 +259,21 @@ This project is part of the DeepSeek Harness plugin family from [PerryLink](http
 
 </details>
 
-## Not in the install roster
+## 不在安装名册中
 
-Two surfaces are catalog-only, installed by name and deliberately absent from `plugins.txt` / `family.txt`
-(so `install-all` does not install them):
+有两个表面仅存在于目录中，按名称安装，并刻意不在 `plugins.txt` / `family.txt` 中（因此 `install-all` 不会安装它们）：
 
-- **`dsh-translate` 0.3.2** — full-page web-GUI translation on your own model route; code, paths, commands,
-  identifiers and product names stay verbatim. `dsh plugin --profile <name> add dsh-translate`.
-- **The research suite** — 13 evidence, citation, systematic-review, manuscript and report packages;
-  `dsh plugin --profile <name> add dsh-research-pack`.
+- **`dsh-translate` 0.3.2** —— 在你自己的模型路由上做整页 Web GUI 翻译；代码、路径、命令、标识符与产品名保持原样。`dsh plugin --profile <name> add dsh-translate`。
+- **研究套件** —— 13 个证据、引用、系统综述、稿件与报告包；`dsh plugin --profile <name> add dsh-research-pack`。
 
 
-## Trust Suite
+## 信任套件（Trust Suite）
 
-[`suites/trust/`](suites/trust/README.md) installs the review-and-audit stack as one entry point: `dsh-auto-review`, `dsh-permission-rules`, `dsh-audit-log` and `dsh-review-inbox`. All four are on npm as of 2026-12-19 (`dsh-audit-log@0.3.1`, `dsh-review-inbox@0.2.1`), and the installer now uses npm specs. Newly published `dsh-fin-statement`, `dsh-insurance-claim`, `dsh-sanctions` and the five workbenches are outside the 95-spec mainline roster for now; they can be added in a future roster revision. For a curated first-wave list, see [`market/official-ready/`](market/official-ready/README.md).
+[`suites/trust/`](suites/trust/README.md) 将审查与审计栈整合为单一安装入口：`dsh-auto-review`、`dsh-permission-rules`、`dsh-audit-log` 与 `dsh-review-inbox`。截至 2026-12-19，四者均已发布至 npm（`dsh-audit-log@0.3.1`、`dsh-review-inbox@0.2.1`），安装器现已统一使用 npm spec。新发布的 `dsh-fin-statement`、`dsh-insurance-claim`、`dsh-sanctions` 以及五个工作台目前暂在 95-spec 主线名册之外，后续名册修订时可按需纳入。首批精选清单见 [`market/official-ready/`](market/official-ready/README.md)。
 
 
-## Compatibility coverage
+## 兼容性覆盖
 
-[HCB](https://github.com/PerryLink/dsh-hcb) 0.15.0 records **143 rows — 129 checked + 14 tested** — the full 112-package family roster (34 mainline-default + 53 opt-in + 10 catalog-only + 15 domain) plus 31 external plugins — with **3 FLOW `manual`** and **gate 2 blocked · 31 review · 108 pilot · 2 `production-candidate`** (`dsh-auto-review` and `dsh-plugin-guide` are the two PCs; 14 rows passed a real G0–G3 boot on host 0.2.2-rc.3 and the other 129 rows are checked), checker **143/143 rows on `dsh-standards@1.7.0`**. CI can call `PerryLink/dsh-hcb-action@main`.
+[HCB](https://github.com/PerryLink/dsh-hcb) 0.15.0 记录 **143 行——129 项已检查 + 14 项已实测**——即完整的 112 包家族名册（34 个主线默认 + 53 个可选 + 10 个仅目录 + 15 个领域）加上 31 个外部插件——并记录 **3 条 FLOW `manual`** 与 **gate 2 受阻 · 31 条 review · 108 条 pilot · 2 条 `production-candidate`**（`dsh-auto-review` 与 `dsh-plugin-guide` 是仅有的两个 PC；14 行已在 host 0.2.2-rc.3 上通过真实 G0–G3 启动测试，其余 129 行为 checked），检查器**在 `dsh-standards@1.7.0` 上 143/143 行通过**。CI 可以调用 `PerryLink/dsh-hcb-action@main`。
 
-A separate runtime layer adds **166 rows / 1,131 evidence files** (83 rows at 0.3.0-rc.2 + 83 at 0.3.0-rc.3; runtime latestHost=0.3.0-rc.3); it does not relabel the 143-row declared matrix.
+另有一层运行时数据：**166 行 / 1,131 个证据文件**（0.3.0-rc.2 83 行 + 0.3.0-rc.3 83 行；runtime latestHost=0.3.0-rc.3），不改写 143 行声明矩阵。
