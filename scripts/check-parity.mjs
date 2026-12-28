@@ -173,9 +173,9 @@ let readme = read('README.md')
 // annotations disappeared), it never links to a third party, and the retirement
 // status it shows matches the roster: exactly the frozen and retired rows carry
 // one, and no active row does.
-const familyStart = readme.search(/^## PerryLink DSH Plugin Family$/m)
+const familyStart = readme.search(/^## PerryLink DSH (?:Plugin Family|插件家族)$/m)
 const familySection = familyStart === -1 ? '' : readme.slice(familyStart)
-const tableHeader = familySection.match(/^\| Plugin \| Status \|\s*$/m)
+const tableHeader = familySection.match(/^\| (?:Plugin \| Status|插件 \| 状态) \|\s*$/m)
 if (!tableHeader) failures.push('README.md: the family table header is not a recognized 2-column family table')
 const headerCells = tableHeader ? tableHeader[0].split('|').length - 2 : 0
 
@@ -214,7 +214,7 @@ for (const spec of frozen) {
 for (const repo of RETIRED.roster) {
   const status = statusOf.get(repo)
   if (!status) failures.push(`README.md family table: ${repo} is retired but its row carries no status`)
-  else if (!/RETIRED/.test(status)) failures.push(`README.md family table: ${repo} is retired but its status does not say RETIRED`)
+  else if (!/RETIRED|已退役/.test(status)) failures.push(`README.md family table: ${repo} is retired but its status does not say RETIRED`)
 }
 const marked = new Set([...frozen.map(repoOf), ...RETIRED.roster])
 for (const row of tableRows) {
