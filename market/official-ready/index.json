@@ -130,7 +130,11 @@
           "phocinae",
           "local-inference",
           "audit",
-          "fail-closed"
+          "fail-closed",
+          "dsh",
+          "perrylink",
+          "security",
+          "review"
         ],
         "labels": [
           "official-ready",
@@ -139,6 +143,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.17.4",
+          "publishTimestamp": 1798415819,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.5.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.17.1",
           "publishTimestamp": 1798203617,
@@ -617,7 +632,8 @@
           "industry-research",
           "company-research",
           "research",
-          "report"
+          "report",
+          "perrylink"
         ],
         "labels": [
           "non-coding",
@@ -626,6 +642,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.46",
+          "publishTimestamp": 1798390447,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.5.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.3.45",
           "publishTimestamp": 1798202373,
@@ -973,7 +1000,8 @@
           "evidence-ledger",
           "verifiable-report",
           "audit",
-          "citation-verification"
+          "citation-verification",
+          "perrylink"
         ],
         "labels": [
           "non-coding",
@@ -982,6 +1010,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.5.10",
+          "publishTimestamp": 1798392607,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.5.9",
           "publishTimestamp": 1798300553,
@@ -1864,7 +1903,10 @@
           "safety",
           "network",
           "network-policy",
-          "proxy"
+          "proxy",
+          "perrylink",
+          "security",
+          "permissions"
         ],
         "labels": [
           "official-ready",
@@ -1873,6 +1915,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.10.9",
+          "publishTimestamp": 1798416053,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.5.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.10.7",
           "publishTimestamp": 1798202787,
@@ -2308,7 +2361,9 @@
           "oauth",
           "diagnostics",
           "observability",
-          "management"
+          "management",
+          "dsh",
+          "perrylink"
         ],
         "labels": [
           "mcp",
@@ -2317,6 +2372,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.7.11",
+          "publishTimestamp": 1798391175,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.5.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.7.10",
           "publishTimestamp": 1798202430,
@@ -2707,7 +2773,9 @@
           "investment-research",
           "finance",
           "research-report",
-          "公募基金"
+          "公募基金",
+          "dsh",
+          "perrylink"
         ],
         "labels": [
           "non-coding",
@@ -2716,6 +2784,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.6.6",
+          "publishTimestamp": 1798390159,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.6.5",
           "publishTimestamp": 1798202141,
@@ -3029,7 +3108,11 @@
           "guard",
           "skill",
           "quality-gate",
-          "delivery-gate"
+          "delivery-gate",
+          "dsh",
+          "perrylink",
+          "verification",
+          "delivery"
         ],
         "labels": [
           "official-ready",
@@ -3038,6 +3121,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.10.2",
+          "publishTimestamp": 1798389152,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.5.0-0"
+          }
+        },
         {
           "version": "0.10.1",
           "publishTimestamp": 1798300522,
@@ -3427,7 +3521,9 @@
           "data-quality",
           "data-cleaning",
           "data-profiling",
-          "data-verification"
+          "data-verification",
+          "dsh",
+          "perrylink"
         ],
         "labels": [
           "non-coding",
@@ -3436,6 +3532,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.44",
+          "publishTimestamp": 1798388901,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.3.43",
           "publishTimestamp": 1798201812,
@@ -3651,7 +3758,9 @@
           "retrieval",
           "embedding",
           "vector-search",
-          "citation-validation"
+          "citation-validation",
+          "dsh",
+          "perrylink"
         ],
         "labels": [
           "memory",
@@ -3660,6 +3769,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.4.14",
+          "publishTimestamp": 1798390908,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.4.13",
           "publishTimestamp": 1798202423,
@@ -3985,7 +4105,9 @@
           "formatting",
           "completion",
           "code-action",
-          "ide"
+          "ide",
+          "dsh",
+          "perrylink"
         ],
         "labels": [
           "dev",
@@ -3994,6 +4116,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.5.41",
+          "publishTimestamp": 1798391143,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.5.40",
           "publishTimestamp": 1798261951,
@@ -4350,7 +4483,10 @@
           "pull-request",
           "code-review",
           "ci",
-          "issue-tracker"
+          "issue-tracker",
+          "dsh",
+          "perrylink",
+          "github"
         ],
         "labels": [
           "dev",
@@ -4359,6 +4495,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.10.10",
+          "publishTimestamp": 1798415800,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.10.8",
           "publishTimestamp": 1798202117,
@@ -4541,7 +4688,10 @@
           "snapshot",
           "session-replay",
           "session-fork",
-          "workspace-safety"
+          "workspace-safety",
+          "dsh",
+          "perrylink",
+          "git-safety"
         ],
         "labels": [
           "dev",
@@ -4550,6 +4700,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.6.53",
+          "publishTimestamp": 1798381497,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.6.52",
           "publishTimestamp": 1798262931,
@@ -4918,7 +5079,10 @@
           "git",
           "sync",
           "cross-device",
-          "age"
+          "age",
+          "dsh",
+          "perrylink",
+          "sessions"
         ],
         "labels": [
           "dev",
@@ -4927,6 +5091,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.4.4",
+          "publishTimestamp": 1798416177,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.5.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.4.2",
           "publishTimestamp": 1798263255,
@@ -5351,7 +5526,9 @@
           "local-models",
           "offline",
           "privacy",
-          "model-routing"
+          "model-routing",
+          "dsh",
+          "perrylink"
         ],
         "labels": [
           "local-first",
@@ -5360,6 +5537,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.48",
+          "publishTimestamp": 1798391272,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.2.47",
           "publishTimestamp": 1798263272,
@@ -5817,7 +6005,8 @@
           "hash-chain",
           "siem",
           "retention",
-          "compliance"
+          "compliance",
+          "perrylink"
         ],
         "labels": [
           "official-ready",
@@ -5826,6 +6015,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.7",
+          "publishTimestamp": 1798388234,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.3.5",
           "publishTimestamp": 1798263148,
@@ -5908,7 +6108,8 @@
           "auto-review",
           "permission-rules",
           "human-in-the-loop",
-          "exception-queue"
+          "exception-queue",
+          "perrylink"
         ],
         "labels": [
           "official-ready",
@@ -5917,6 +6118,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.5",
+          "publishTimestamp": 1798392620,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.2.4",
           "publishTimestamp": 1798202908,
@@ -6069,7 +6281,10 @@
           "checklist",
           "tender",
           "customs",
-          "hse"
+          "hse",
+          "perrylink",
+          "checkers",
+          "suite"
         ],
         "labels": [
           "non-coding",
@@ -6078,6 +6293,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.24",
+          "publishTimestamp": 1798381375,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.2.23",
           "publishTimestamp": 1798263034,
@@ -6268,6 +6494,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.3.17",
+          "publishTimestamp": 1798389266,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.3.16",
           "publishTimestamp": 1798201907,
@@ -6517,7 +6754,8 @@
           "accounting",
           "balance-sheet",
           "cash-flow",
-          "reconciliation"
+          "reconciliation",
+          "perrylink"
         ],
         "labels": [
           "non-coding",
@@ -6526,6 +6764,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.7",
+          "publishTimestamp": 1798415720,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.2.5",
           "publishTimestamp": 1798202128,
@@ -6597,7 +6846,9 @@
           "construction",
           "archive",
           "documents",
-          "completion"
+          "completion",
+          "perrylink",
+          "compliance"
         ],
         "labels": [
           "non-coding",
@@ -6606,6 +6857,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.1.21",
+          "publishTimestamp": 1798388679,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.1.19",
           "publishTimestamp": 1798201664,
@@ -6775,7 +7037,8 @@
           "sanctions",
           "screening",
           "name-matching",
-          "compliance"
+          "compliance",
+          "perrylink"
         ],
         "labels": [
           "non-coding",
@@ -6784,6 +7047,17 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.1.5",
+          "publishTimestamp": 1798392819,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.1.4",
           "publishTimestamp": 1798202997,
