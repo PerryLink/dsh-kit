@@ -1,5 +1,5 @@
 {
-  "name": "@perrylink/dsh-kit",
+  "name": "perrylink-dsh-kit",
   "private": true,
   "type": "module",
   "description": "Market index tooling for the PerryLink DSH plugin roster.",

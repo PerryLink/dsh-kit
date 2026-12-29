@@ -1625,7 +1625,7 @@
     {
       "id": "dsh-kit",
       "repo": "PerryLink/dsh-kit",
-      "npmName": "@perrylink/dsh-kit",
+      "npmName": "perrylink-dsh-kit",
       "displayName": {
         "zh": "插件工具包",
         "en": "Kit"
@@ -1642,7 +1642,7 @@
         "插件工具包"
       ],
       "status": "active",
-      "install": "dsh plugin --profile web add @perrylink/dsh-kit",
+      "install": "dsh plugin --profile web add perrylink-dsh-kit",
       "tools": 0,
       "readmeLines": 282,
       "updatedAt": "2026-12-15T19:51:53+08:00"
