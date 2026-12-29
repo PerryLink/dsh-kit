@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="dsh-kit workflow">
-<title>dsh-kit workflow</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="perrylink-dsh-kit workflow">
+<title>perrylink-dsh-kit workflow</title>
 <rect width="1200" height="360" rx="18" fill="#0d1117"/>
-<text x="60" y="58" fill="#f0f6fc" font-family="ui-sans-serif,system-ui,sans-serif" font-size="30" font-weight="700">dsh-kit</text>
+<text x="60" y="58" fill="#f0f6fc" font-family="ui-sans-serif,system-ui,sans-serif" font-size="30" font-weight="700">perrylink-dsh-kit</text>
 <text x="60" y="92" fill="#8b949e" font-family="ui-monospace,monospace" font-size="16">DeepSeek Harness plugin</text>
 <line x1="60" y1="118" x2="1140" y2="118" stroke="#30363d"/>
 <rect x="120" y="150" width="240" height="140" rx="14" fill="#161b22" stroke="#dc2626" stroke-width="2"/>

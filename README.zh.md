@@ -1,11 +1,11 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-kit-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-kit-hero-zh-light.webp" width="100%" alt="dsh-kit：家族的一条命令安装器 —— plugins.txt 记录 95 个 spec（87 active + 8 frozen），名册共 98 个仓库、6 个退役包被排除；两种安装器读同一份名单，node scripts/check-parity.mjs 把 README 的 87/8/95/98 与 9 张兄弟家族表钉在名单上">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/perrylink-dsh-kit-hero-zh-dark.webp">
+  <img src="docs/assets/perrylink-dsh-kit-hero-zh-light.webp" width="100%" alt="perrylink-dsh-kit：家族的一条命令安装器 —— plugins.txt 记录 95 个 spec（87 active + 8 frozen），名册共 98 个仓库、6 个退役包被排除；两种安装器读同一份名单，node scripts/check-parity.mjs 把 README 的 87/8/95/98 与 9 张兄弟家族表钉在名单上">
 </picture>
 
-# dsh-kit
+# perrylink-dsh-kit
 
 [English](README-en.md) · [简体中文](README-zh.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
@@ -18,11 +18,11 @@
 
 **为积极维护的 PerryLink DeepSeek Harness 插件准备的一条命令安装包，同时把冻结插件保留为可安装。**
 
-[dsh-kit](https://github.com/PerryLink/dsh-kit) 是 [PerryLink 全家桶 DSH 插件家族](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md) 的安装器与主线名册——三级标准与检查、指南、开发者工具链、运行时插件、53 项检查器的合规套件、领域运营、目录，以及独立的 Phocinae 决策线。每个插件都带完整的 `dsh.bundle` manifest、五语文档、CI 与 npm 发布。
+[perrylink-dsh-kit](https://github.com/PerryLink/dsh-kit) 是 [PerryLink 全家桶 DSH 插件家族](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md) 的安装器与主线名册——三级标准与检查、指南、开发者工具链、运行时插件、53 项检查器的合规套件、领域运营、目录，以及独立的 Phocinae 决策线。每个插件都带完整的 `dsh.bundle` manifest、五语文档、CI 与 npm 发布。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-kit-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-kit-flow-v5-light.svg" width="100%" alt="dsh-kit 结构图：family.txt（117 个安装 spec）与 data/repos.json（98 个 PerryLink 仓库）汇成 plugins.txt；install-all.sh 与 install-all.ps1 读取名册并调用 dsh plugin add；node scripts/check-parity.mjs 门禁 9 张兄弟家族表、README 的 87/8/95/98 与两种安装器，npm run build:market 写出 DSH plugin-market format 1 的 market/index.json">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/perrylink-dsh-kit-flow-v5-dark.svg">
+  <img src="docs/assets/perrylink-dsh-kit-flow-v5-light.svg" width="100%" alt="perrylink-dsh-kit 结构图：family.txt（117 个安装 spec）与 data/repos.json（98 个 PerryLink 仓库）汇成 plugins.txt；install-all.sh 与 install-all.ps1 读取名册并调用 dsh plugin add；node scripts/check-parity.mjs 门禁 9 张兄弟家族表、README 的 87/8/95/98 与两种安装器，npm run build:market 写出 DSH plugin-market format 1 的 market/index.json">
 </picture>
 
 *结构：family.txt + data/repos.json → plugins.txt → install-all → dsh plugin add → 门禁。图中的标注都是真实文件名、脚本名与命令，因此一张图能服务全部五种语言。*
@@ -47,7 +47,7 @@
 
 ## 快速开始
 
-![dsh-kit：node scripts/check-parity.mjs --json 的历史录像（2026-11-21）——画面中的计数已过期，当前数字以门禁从 plugins.txt 打印的结果为准](docs/assets/dsh-kit-demo.gif)
+![perrylink-dsh-kit：node scripts/check-parity.mjs --json 的历史录像（2026-11-21）——画面中的计数已过期，当前数字以门禁从 plugins.txt 打印的结果为准](docs/assets/perrylink-dsh-kit-demo.gif)
 
 *动图：node scripts/check-parity.mjs --json 于 2026-11-21 的历史录像。名册此后已变化；当前数字以门禁从 plugins.txt 打印的结果为准（真实 stdout；人读摘要行印在 JSON 之前）。*
 
@@ -137,7 +137,7 @@ npm run test:market    # offline generator fixtures
 [`data/catalog.json`](data/catalog.json) 是供 [dsh-plugin-portal](https://github.com/PerryLink/dsh-plugin-portal) 渲染的搜索目录。该文件由脚本生成，切勿手工编辑：
 
 ```sh
-node scripts/gen-catalog.mjs          # write dsh-kit/data/catalog.json + the portal copy
+node scripts/gen-catalog.mjs          # write perrylink-dsh-kit/data/catalog.json + the portal copy
 node scripts/gen-catalog.mjs --check  # compare without writing (timestamp-only fields ignored)
 ```
 

@@ -262,8 +262,8 @@ export function buildIndex({ specs, packuments, denylist, display = {}, yankList
     format: 1,
     title: { en: 'PerryLink personal DSH plugins', zh: 'PerryLink 个人 DSH 插件' },
     description: {
-      en: 'Personal collection of PerryLink DSH plugins, generated from the dsh-kit roster.',
-      zh: 'PerryLink 自己的 DSH 插件集合，由 dsh-kit 的名册生成。',
+      en: 'Personal collection of PerryLink DSH plugins, generated from the perrylink-dsh-kit roster.',
+      zh: 'PerryLink 自己的 DSH 插件集合，由 perrylink-dsh-kit 的名册生成。',
     },
     ...(Object.keys(declared).length ? { metadata: { labels: declared } } : {}),
     plugins,

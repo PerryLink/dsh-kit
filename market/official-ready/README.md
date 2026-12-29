@@ -1,6 +1,6 @@
 # Official-market candidates (14)
 
-Curated format-1 plugin index for the first-wave candidates in `dsh-kit`.
+Curated format-1 plugin index for the first-wave candidates in `perrylink-dsh-kit`.
 This is an independent community list, **not affiliated with DeepSeek**, not a
 safety certification, and not an official marketplace.
 

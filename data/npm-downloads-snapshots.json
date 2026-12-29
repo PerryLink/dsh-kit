@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "cohort": "dsh-kit/plugins.txt",
+  "cohort": "perrylink-dsh-kit/plugins.txt",
   "endpoint": "https://api.npmjs.org/downloads/point",
   "unit": "npm downloads per registry window; null = asked and not answered (never a zero)",
   "windows": {
@@ -11,7 +11,7 @@
     {
       "date": "2026-10-13",
       "capturedAt": "2026-10-13T14:19:07.184Z",
-      "cohort": "dsh-kit/plugins.txt",
+      "cohort": "perrylink-dsh-kit/plugins.txt",
       "cohortSize": 92,
       "frozenSize": 5,
       "cohortSha256": "68abd1bfffbca94c04364a3d20cfa1fee0f72a7b545df059167cd0a807a36ca3",
@@ -412,7 +412,7 @@
     {
       "date": "2026-10-14",
       "capturedAt": "2026-10-13T17:44:48.232Z",
-      "cohort": "dsh-kit/plugins.txt",
+      "cohort": "perrylink-dsh-kit/plugins.txt",
       "cohortSize": 92,
       "frozenSize": 5,
       "cohortSha256": "68abd1bfffbca94c04364a3d20cfa1fee0f72a7b545df059167cd0a807a36ca3",

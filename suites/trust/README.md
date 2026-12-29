@@ -11,7 +11,7 @@ reviewable and auditable:
 | `dsh-review-inbox` | human-exception queue for auto-review fallbacks and permission asks | npm / GitHub |
 
 All four packages are on npm as of 2026-12-19 (`dsh-audit-log@0.3.1`,
-`dsh-review-inbox@0.2.1`); the installer now uses npm specs. The dsh-kit
+`dsh-review-inbox@0.2.1`); the installer now uses npm specs. The perrylink-dsh-kit
 roster (`plugins.txt`) remains the 95-spec mainline for now; the newly
 published packages (`dsh-fin-statement`, `dsh-insurance-claim`, `dsh-sanctions`
 and the five workbenches) can be added in a future roster revision. The

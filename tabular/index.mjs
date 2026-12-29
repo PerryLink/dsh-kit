@@ -1,5 +1,5 @@
 /**
- * WP-09a: Shared GB18030 / UTF-8 tabular text decoder & RFC 4180 CSV parser (`dsh-kit/tabular`).
+ * WP-09a: Shared GB18030 / UTF-8 tabular text decoder & RFC 4180 CSV parser (`perrylink-dsh-kit/tabular`).
  * Zero external runtime dependencies; safe for Windows Chinese office exports (GB18030/GBK/UTF-8 BOM).
  */
 

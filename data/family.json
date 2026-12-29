@@ -1,7 +1,7 @@
 {
   "schema": "dsh-family/2",
   "generatedAt": "2026-12-15T12:03:19.147Z",
-  "generatedBy": "dsh-kit/scripts/gen-family.mjs",
+  "generatedBy": "perrylink-dsh-kit/scripts/gen-family.mjs",
   "note": "Full-family registry. Install rosters remain plugins.txt (mainline) and plugins-domain.txt (opt-in); data/repos.json remains the legacy curated roster view.",
   "workspace": "/mnt/d/Projects/dsh/plugins",
   "npmSnapshot": "2026-12-15T12:03:19.142Z",
@@ -4482,12 +4482,12 @@
       }
     },
     {
-      "name": "dsh-kit",
+      "name": "perrylink-dsh-kit",
       "pkg": null,
       "kind": "registry",
       "role": "infra",
       "repo": "https://github.com/PerryLink/dsh-kit",
-      "dir": "plugins/dsh-kit",
+      "dir": "plugins/perrylink-dsh-kit",
       "tier": "INF",
       "status": "active",
       "group": "生态",

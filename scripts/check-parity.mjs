@@ -234,7 +234,7 @@ for (const row of tableRows) {
 // that carries it) and compared, and every README's family blurb must state one of the
 // two documented scopes below and nothing else.
 //
-// A sibling checkout is optional on purpose. This repository's own CI holds dsh-kit
+// A sibling checkout is optional on purpose. This repository's own CI holds perrylink-dsh-kit
 // alone, and a gate that is red on every runner is not a gate, so an absent sibling is
 // reported as SKIP. `--require-family` turns that into a failure for a workspace job
 // that checks the family out side by side; `--family-root <dir>` (or
@@ -243,7 +243,7 @@ for (const row of tableRows) {
 // The two documented scopes, both derived from plugins.txt:
 //   default scope — what `install-all.sh` installs with no flag, plus the retired
 //     roster members; this is the scope the per-plugin READMEs state.
-//   full scope — every spec in plugins.txt, checkers included; dsh-kit states this.
+//   full scope — every spec in plugins.txt, checkers included; perrylink-dsh-kit states this.
 const SCOPES = {
   default: {
     active: defaultInstallCount - frozenCount,
@@ -287,7 +287,7 @@ const requireSibling = (rel, why) => {
 // `non-infra == rosterCount - 1`, and the statuses are compared over the non-infra
 // entries with the infra spec removed. It also carries a per-repo `status`, which is
 // what certification's markers and the portal's cards are rendered from.
-const KIT_ROSTER = 'dsh-kit/data/repos.json'
+const KIT_ROSTER = 'perrylink-dsh-kit/data/repos.json'
 let kitRoster = null
 const INFRA_SPECS = ['@perrylink/dsh-plugin-kit']
 if (requireSibling(KIT_ROSTER, 'the machine-readable family roster the siblings count')) {

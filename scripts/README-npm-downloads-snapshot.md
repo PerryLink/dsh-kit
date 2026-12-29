@@ -88,7 +88,7 @@ Consequences for reading the series:
 {
   "date": "2026-10-13",
   "capturedAt": "2026-10-13T14:22:31.004Z",
-  "cohort": "dsh-kit/plugins.txt",
+  "cohort": "perrylink-dsh-kit/plugins.txt",
   "cohortSize": 92,
   "frozenSize": 5,
   "cohortSha256": "68abd1bfffbc…",

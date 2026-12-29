@@ -1,6 +1,6 @@
 # Privacy
 
-`dsh-kit` is a local DeepSeek Harness maintenance/documentation surface.
+`perrylink-dsh-kit` is a local DeepSeek Harness maintenance/documentation surface.
 
 - It reads the repository files and configuration needed for its documented purpose.
 - It adds no telemetry, analytics, advertising or hosted account, and sends no data to PerryLink.

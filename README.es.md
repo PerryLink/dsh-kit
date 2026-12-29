@@ -1,11 +1,11 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-kit-hero-en-dark.webp">
-  <img src="docs/assets/dsh-kit-hero-en-light.webp" width="100%" alt="dsh-kit: instalador de un solo comando para la familia — plugins.txt contiene 95 specs (87 active + 8 frozen), el roster son 98 repositorios con 6 retirados excluidos, ambos instaladores leen la misma lista y node scripts/check-parity.mjs ancla a ella los números del README 87/8/95/98 y las 9 tablas hermanas de la familia">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/perrylink-dsh-kit-hero-en-dark.webp">
+  <img src="docs/assets/perrylink-dsh-kit-hero-en-light.webp" width="100%" alt="perrylink-dsh-kit: instalador de un solo comando para la familia — plugins.txt contiene 95 specs (87 active + 8 frozen), el roster son 98 repositorios con 6 retirados excluidos, ambos instaladores leen la misma lista y node scripts/check-parity.mjs ancla a ella los números del README 87/8/95/98 y las 9 tablas hermanas de la familia">
 </picture>
 
-# dsh-kit
+# perrylink-dsh-kit
 
 [English](README-en.md) · [简体中文](README-zh.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
@@ -18,11 +18,11 @@
 
 **Pack de inicio de un solo comando para los plugins de PerryLink DeepSeek Harness que se mantienen activos, más los congelados que siguen siendo instalables.**
 
-[dsh-kit](https://github.com/PerryLink/dsh-kit) es el instalador y el roster de la línea principal de [la familia completa de plugins DSH de PerryLink](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md): estándares y comprobaciones de tres niveles, guías, la cadena de herramientas de desarrollo, plugins de runtime, la suite de cumplimiento de 53 comprobadores, operaciones de dominio, catálogos y la línea de decisión Phocinae, que va por separado. Cada plugin se entrega con un manifiesto `dsh.bundle` completo, documentación en cinco idiomas, CI y publicación en npm.
+[perrylink-dsh-kit](https://github.com/PerryLink/dsh-kit) es el instalador y el roster de la línea principal de [la familia completa de plugins DSH de PerryLink](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md): estándares y comprobaciones de tres niveles, guías, la cadena de herramientas de desarrollo, plugins de runtime, la suite de cumplimiento de 53 comprobadores, operaciones de dominio, catálogos y la línea de decisión Phocinae, que va por separado. Cada plugin se entrega con un manifiesto `dsh.bundle` completo, documentación en cinco idiomas, CI y publicación en npm.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-kit-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-kit-flow-v5-light.svg" width="100%" alt="Diagrama de estructura de dsh-kit: family.txt (117 specs de instalación) y data/repos.json (98 repositorios de PerryLink) alimentan plugins.txt; install-all.sh e install-all.ps1 leen ese roster y llaman a dsh plugin add; node scripts/check-parity.mjs comprueba 9 tablas hermanas de la familia, los números del README 87/8/95/98 y ambos instaladores, mientras npm run build:market escribe market/index.json en el formato 1 de DSH plugin-market">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/perrylink-dsh-kit-flow-v5-dark.svg">
+  <img src="docs/assets/perrylink-dsh-kit-flow-v5-light.svg" width="100%" alt="Diagrama de estructura de perrylink-dsh-kit: family.txt (117 specs de instalación) y data/repos.json (98 repositorios de PerryLink) alimentan plugins.txt; install-all.sh e install-all.ps1 leen ese roster y llaman a dsh plugin add; node scripts/check-parity.mjs comprueba 9 tablas hermanas de la familia, los números del README 87/8/95/98 y ambos instaladores, mientras npm run build:market escribe market/index.json en el formato 1 de DSH plugin-market">
 </picture>
 
 *Estructura: family.txt + data/repos.json → plugins.txt → install-all → dsh plugin add → compuerta. Las etiquetas del diagrama son nombres reales de archivo, de script y de comando, por eso una sola imagen sirve para los cinco idiomas.*
@@ -47,7 +47,7 @@ Usa `./install-all.sh --list-packs` para listar los identificadores. El comporta
 
 ## Inicio rápido
 
-![dsh-kit: grabación histórica (2026-11-21) de node scripts/check-parity.mjs --json — las cifras que muestra ya están desactualizadas; las actuales son las que imprime la compuerta desde plugins.txt](docs/assets/dsh-kit-demo.gif)
+![perrylink-dsh-kit: grabación histórica (2026-11-21) de node scripts/check-parity.mjs --json — las cifras que muestra ya están desactualizadas; las actuales son las que imprime la compuerta desde plugins.txt](docs/assets/perrylink-dsh-kit-demo.gif)
 
 *Animación: grabación histórica de node scripts/check-parity.mjs --json del 2026-11-21. El roster ha cambiado desde entonces; los recuentos actuales son los que imprime la compuerta desde plugins.txt (stdout real; las líneas de resumen para humanos se imprimen antes del JSON).*
 
@@ -140,7 +140,7 @@ Ver [`market/README.md`](market/README.md) para el soporte de clientes (incluido
 [`data/catalog.json`](data/catalog.json) es el catálogo de búsqueda renderizado por [dsh-plugin-portal](https://github.com/PerryLink/dsh-plugin-portal). Se genera automáticamente y nunca debe editarse a mano:
 
 ```sh
-node scripts/gen-catalog.mjs          # write dsh-kit/data/catalog.json + the portal copy
+node scripts/gen-catalog.mjs          # write perrylink-dsh-kit/data/catalog.json + the portal copy
 node scripts/gen-catalog.mjs --check  # compare without writing (timestamp-only fields ignored)
 ```
 

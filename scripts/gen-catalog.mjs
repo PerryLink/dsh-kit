@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Regenerate the searchable catalog snapshots consumed by dsh-kit and
+// Regenerate the searchable catalog snapshots consumed by perrylink-dsh-kit and
 // dsh-plugin-portal.
 //
 // Single input: the family roster (`data/family.json`). Every `active` entry is
@@ -20,10 +20,10 @@
 //
 // Defaults are resolved from this file's location, so the script runs from a
 // sibling checkout of the plugin workspace:
-//   family    <plugins>/dsh-kit/data/family.json
+//   family    <plugins>/perrylink-dsh-kit/data/family.json
 //   workspace <plugins>/..   (family.json `dir` values are `plugins/<repo>`
 //                            relative to it; override with --workspace)
-//   outputs   <plugins>/dsh-kit/data/catalog.json
+//   outputs   <plugins>/perrylink-dsh-kit/data/catalog.json
 //             <plugins>/dsh-plugin-portal/data/catalog.json
 //
 // `--check` recomputes without writing and compares the on-disk snapshots
@@ -82,7 +82,7 @@ const portalOut = resolve(overrides['portal-out'] ?? join(PLUGIN_ROOT, 'dsh-plug
 
 if (!existsSync(familyFile)) {
   fail(`family roster not found: ${familyFile}
-Pass --family <file>, or run inside the PerryLink plugin workspace where dsh-kit/data/family.json exists.`)
+Pass --family <file>, or run inside the PerryLink plugin workspace where perrylink-dsh-kit/data/family.json exists.`)
 }
 let family
 try {
@@ -337,7 +337,7 @@ const describeDrift = (file, expected, actual) => {
 if (flags.check) {
   const failures = []
   const targets = [
-    { label: 'dsh-kit', file: kitOut, optional: false },
+    { label: 'perrylink-dsh-kit', file: kitOut, optional: false },
     { label: 'dsh-plugin-portal', file: portalOut, optional: true },
   ]
   for (const target of targets) {
@@ -366,14 +366,14 @@ let wrote = 0
 const writeSnapshot = (label, file) => {
   const parent = dirname(file)
   if (!existsSync(parent)) {
-    console.log(`skip ${label}: ${parent} is not checked out (pass --${label === 'dsh-kit' ? 'kit' : 'portal'}-out to write it elsewhere)`)
+    console.log(`skip ${label}: ${parent} is not checked out (pass --${label === 'perrylink-dsh-kit' ? 'kit' : 'portal'}-out to write it elsewhere)`)
     return
   }
   writeFileSync(file, text)
   wrote += 1
   console.log(`wrote ${relative(process.cwd(), file) || file} (${plugins.length} entries)`)
 }
-writeSnapshot('dsh-kit', kitOut)
+writeSnapshot('perrylink-dsh-kit', kitOut)
 writeSnapshot('dsh-plugin-portal', portalOut)
 
 const groups = {}

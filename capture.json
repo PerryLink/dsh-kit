@@ -1,6 +1,6 @@
 {
   "schema": "dsh-capture/v1",
-  "repository": "dsh-kit",
+  "repository": "perrylink-dsh-kit",
   "storyboard": [
     "$ node scripts/check-parity.mjs --json"
   ],

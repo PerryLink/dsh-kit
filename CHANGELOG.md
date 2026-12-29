@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to `dsh-kit` are recorded here.
+All notable changes to `perrylink-dsh-kit` are recorded here.
 
 ## Unreleased
 

@@ -1,11 +1,11 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-kit-hero-en-dark.webp">
-  <img src="docs/assets/dsh-kit-hero-en-light.webp" width="100%" alt="dsh-kit: परिवार के लिए एक-कमांड इंस्टॉलर — plugins.txt में 95 specs (87 active + 8 frozen), roster में 98 रिपॉज़िटरी और 6 retired बाहर; दोनों इंस्टॉलर एक ही सूची पढ़ते हैं और node scripts/check-parity.mjs README के 87/8/95/98 तथा 9 सहोदर परिवार तालिकाओं को उसी सूची से बाँधता है">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/perrylink-dsh-kit-hero-en-dark.webp">
+  <img src="docs/assets/perrylink-dsh-kit-hero-en-light.webp" width="100%" alt="perrylink-dsh-kit: परिवार के लिए एक-कमांड इंस्टॉलर — plugins.txt में 95 specs (87 active + 8 frozen), roster में 98 रिपॉज़िटरी और 6 retired बाहर; दोनों इंस्टॉलर एक ही सूची पढ़ते हैं और node scripts/check-parity.mjs README के 87/8/95/98 तथा 9 सहोदर परिवार तालिकाओं को उसी सूची से बाँधता है">
 </picture>
 
-# dsh-kit
+# perrylink-dsh-kit
 
 [English](README-en.md) · [简体中文](README-zh.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
@@ -18,11 +18,11 @@
 
 **सक्रिय रूप से अनुरक्षित PerryLink DeepSeek Harness प्लगइन के लिए एक-कमांड स्टार्टर पैक, साथ में frozen प्लगइन जो इंस्टॉल योग्य बने रहते हैं।**
 
-[dsh-kit](https://github.com/PerryLink/dsh-kit) [PerryLink के पूरे DSH प्लगइन परिवार](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md) का इंस्टॉलर और मुख्य roster है — तीन-स्तरीय मानक और जाँचें, गाइड, डेवलपर टूलचेन, runtime प्लगइन, 53-चेकर compliance सूट, डोमेन ऑपरेशंस, कैटलॉग, और अलग Phocinae निर्णय लाइन। हर प्लगइन पूर्ण `dsh.bundle` मैनिफ़ेस्ट, पाँच-भाषा दस्तावेज़, CI और npm प्रकाशन के साथ आता है।
+[perrylink-dsh-kit](https://github.com/PerryLink/dsh-kit) [PerryLink के पूरे DSH प्लगइन परिवार](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md) का इंस्टॉलर और मुख्य roster है — तीन-स्तरीय मानक और जाँचें, गाइड, डेवलपर टूलचेन, runtime प्लगइन, 53-चेकर compliance सूट, डोमेन ऑपरेशंस, कैटलॉग, और अलग Phocinae निर्णय लाइन। हर प्लगइन पूर्ण `dsh.bundle` मैनिफ़ेस्ट, पाँच-भाषा दस्तावेज़, CI और npm प्रकाशन के साथ आता है।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-kit-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-kit-flow-v5-light.svg" width="100%" alt="dsh-kit का संरचना चित्र: family.txt (117 इंस्टॉल specs) और data/repos.json (98 PerryLink रिपॉज़िटरी) से plugins.txt बनता है; install-all.sh और install-all.ps1 वही roster पढ़कर dsh plugin add चलाते हैं; node scripts/check-parity.mjs 9 सहोदर परिवार तालिकाओं, README के 87/8/95/98 और दोनों इंस्टॉलरों को जाँचता है, जबकि npm run build:market market/index.json को DSH plugin-market format 1 में लिखता है">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/perrylink-dsh-kit-flow-v5-dark.svg">
+  <img src="docs/assets/perrylink-dsh-kit-flow-v5-light.svg" width="100%" alt="perrylink-dsh-kit का संरचना चित्र: family.txt (117 इंस्टॉल specs) और data/repos.json (98 PerryLink रिपॉज़िटरी) से plugins.txt बनता है; install-all.sh और install-all.ps1 वही roster पढ़कर dsh plugin add चलाते हैं; node scripts/check-parity.mjs 9 सहोदर परिवार तालिकाओं, README के 87/8/95/98 और दोनों इंस्टॉलरों को जाँचता है, जबकि npm run build:market market/index.json को DSH plugin-market format 1 में लिखता है">
 </picture>
 
 *संरचना: family.txt + data/repos.json → plugins.txt → install-all → dsh plugin add → गेट। चित्र के लेबल असली फ़ाइल नाम, स्क्रिप्ट नाम और कमांड हैं, इसलिए एक ही चित्र पाँचों भाषाओं के लिए है।*
@@ -47,7 +47,7 @@ IDs सूचीबद्ध करने के लिए `./install-all.sh --l
 
 ## त्वरित शुरुआत
 
-![dsh-kit: node scripts/check-parity.mjs --json की ऐतिहासिक रिकॉर्डिंग (2026-11-21) — इसमें दिख रही गिनतियाँ अब पुरानी हैं; मौजूदा गिनतियाँ वही हैं जो गेट plugins.txt से छापता है](docs/assets/dsh-kit-demo.gif)
+![perrylink-dsh-kit: node scripts/check-parity.mjs --json की ऐतिहासिक रिकॉर्डिंग (2026-11-21) — इसमें दिख रही गिनतियाँ अब पुरानी हैं; मौजूदा गिनतियाँ वही हैं जो गेट plugins.txt से छापता है](docs/assets/perrylink-dsh-kit-demo.gif)
 
 *एनिमेशन: 2026-11-21 को node scripts/check-parity.mjs --json की ऐतिहासिक रिकॉर्डिंग। roster तब से बदल चुका है; मौजूदा गिनतियाँ वही हैं जो गेट plugins.txt से छापता है (असली stdout; मनुष्य के लिए सारांश पंक्तियाँ JSON से पहले छपती हैं)।*
 
@@ -140,7 +140,7 @@ client समर्थन (dsh-Go/dsh-TUI की सीमाओं सहित
 [`data/catalog.json`](data/catalog.json) [dsh-plugin-portal](https://github.com/PerryLink/dsh-plugin-portal) द्वारा रेंडर किया जाने वाला खोज कैटलॉग है। यह स्वचालित रूप से जनरेट होता है, कभी हाथ से संपादित न करें:
 
 ```sh
-node scripts/gen-catalog.mjs          # write dsh-kit/data/catalog.json + the portal copy
+node scripts/gen-catalog.mjs          # write perrylink-dsh-kit/data/catalog.json + the portal copy
 node scripts/gen-catalog.mjs --check  # compare without writing (timestamp-only fields ignored)
 ```
 

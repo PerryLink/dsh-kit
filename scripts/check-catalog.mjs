@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 const ROOT='/mnt/d/Projects/dsh/plugins'
-const catalog=JSON.parse(readFileSync(ROOT+'/dsh-kit/data/catalog.json','utf8'))
+const catalog=JSON.parse(readFileSync(ROOT+'/perrylink-dsh-kit/data/catalog.json','utf8'))
 const errors=[]
 if(catalog.schema!=='dsh-catalog/1') errors.push('schema')
 if(!Array.isArray(catalog.plugins)||catalog.plugins.length<170) errors.push('count')

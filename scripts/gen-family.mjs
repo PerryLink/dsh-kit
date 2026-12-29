@@ -50,7 +50,7 @@ const INFRA_ZH = new Map([
   ['dsh-github-bot', 'GitHub 机器人'],
   ['dsh-install-audit', '安装审计'],
   ['dsh-install-ledger', '安装台账'],
-  ['dsh-kit', '插件工具包'],
+  ['perrylink-dsh-kit', '插件工具包'],
   ['dsh-plugin-certification', '插件认证'],
   ['dsh-plugin-ci', '插件 CI'],
   ['dsh-plugin-portal', '插件门户'],
@@ -66,7 +66,7 @@ const INFRA_ZH = new Map([
   ['dsh-os-suite', 'OS 运维套件'],
 ])
 
-const INFRA = new Set(['dsh-kit', 'dsh-plugin-tools', 'dsh-family-catalog', 'dsh-catalog', 'dsh-plugin-portal', 'dsh-plugin-certification', 'dsh-certification', 'dsh-scaffold', 'dsh-plugin-guide', 'dsh-primer', 'dsh-clinic', 'dsh-codemod', 'dsh-security-pack', 'dsh-eval-pack', 'dsh-test-harness', 'dsh-community-bench', 'dsh-plugin-upgrade-015', 'dsh-plugin-upgrade-016', 'dsh-policy-ledger', 'dsh-cert-mcp', 'dsh-check-pack', 'dsh-plugin-dev', 'dsh-plugin-doctor', 'dsh-plugin-kit']);
+const INFRA = new Set(['perrylink-dsh-kit', 'dsh-plugin-tools', 'dsh-family-catalog', 'dsh-catalog', 'dsh-plugin-portal', 'dsh-plugin-certification', 'dsh-certification', 'dsh-scaffold', 'dsh-plugin-guide', 'dsh-primer', 'dsh-clinic', 'dsh-codemod', 'dsh-security-pack', 'dsh-eval-pack', 'dsh-test-harness', 'dsh-community-bench', 'dsh-plugin-upgrade-015', 'dsh-plugin-upgrade-016', 'dsh-policy-ledger', 'dsh-cert-mcp', 'dsh-check-pack', 'dsh-plugin-dev', 'dsh-plugin-doctor', 'dsh-plugin-kit']);
 const WORKSPACE_DIRS = [
   { name: 'dsh-clinic', role: 'infra', note: 'doctor (workspace clone, no git)' },
   { name: 'dsh-codemod', role: 'infra', note: 'upgrade codemod (workspace clone, no git)' },
@@ -193,8 +193,8 @@ for (const w of WORKSPACE_DIRS) {
   repos.push({ name: w.name, pkg: pkg.name || w.name, kind: 'workspace', role: w.role, repo: 'https://github.com/PerryLink/' + w.name, dir: 'plugins/' + w.name, tier: INFRA.has(w.name) ? 'INF' : 'U', status: 'active', group: '', categories: [], installScope: scope.get(w.name) || 'none', stars: null, displayName: '', displayNameZh: INFRA_ZH.get(w.name) || '', npmName: pkg.name || w.name, localVersion: pkg.version || '', git: null, craft: null, note: w.note });
   seen.add(w.name);
 }
-if (!seen.has('dsh-kit')) {
-  repos.push({ name: 'dsh-kit', pkg: null, kind: 'registry', role: 'infra', repo: 'https://github.com/PerryLink/dsh-kit', dir: 'plugins/dsh-kit', tier: 'INF', status: 'active', group: '生态', categories: [], installScope: 'none', stars: curatedByName.get('dsh-kit')?.star ?? null, displayName: '', displayNameZh: INFRA_ZH.get('dsh-kit') || '', npmName: null, localVersion: '', git: null, craft: null });
+if (!seen.has('perrylink-dsh-kit')) {
+  repos.push({ name: 'perrylink-dsh-kit', pkg: null, kind: 'registry', role: 'infra', repo: 'https://github.com/PerryLink/dsh-kit', dir: 'plugins/perrylink-dsh-kit', tier: 'INF', status: 'active', group: '生态', categories: [], installScope: 'none', stars: curatedByName.get('perrylink-dsh-kit')?.star ?? null, displayName: '', displayNameZh: INFRA_ZH.get('perrylink-dsh-kit') || '', npmName: null, localVersion: '', git: null, craft: null });
 }
 // curated roster entries with no local checkout (e.g. dsh-community-bench)
 for (const r of curated.repos) {
@@ -235,7 +235,7 @@ const by = (key) => family.reduce((acc, r) => { const v = typeof key === 'functi
 const doc = {
   schema: 'dsh-family/2',
   generatedAt: new Date().toISOString(),
-  generatedBy: 'dsh-kit/scripts/gen-family.mjs',
+  generatedBy: 'perrylink-dsh-kit/scripts/gen-family.mjs',
   note: 'Full-family registry. Install rosters remain plugins.txt (mainline) and plugins-domain.txt (opt-in); data/repos.json remains the legacy curated roster view.',
   workspace: WORKSPACE,
   npmSnapshot: snapshot.fetchedAt,

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Build market/index.json (DSH plugin market format 1) from the dsh-kit roster.
+// Build market/index.json (DSH plugin market format 1) from the perrylink-dsh-kit roster.
 // The roster is the only input: plugins.txt first, then family-only entries.
 import fs from 'node:fs';
 import path from 'node:path';

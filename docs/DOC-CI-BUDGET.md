@@ -6,7 +6,7 @@
 
 1. **根目录一页**：`plugins/README.md` + `catalog.json` 生成；只放：一句话、安装命令、兼容 badge、精选包入口、完整目录链接。
 2. **仓内 README ≤120 行**：Quick start、配置、工具/命令表、安全边界、License。
-3. **兼容性单点**：`dsh-kit/data/compat.json`（engines + peer + CI 结果）生成；README 只嵌 badge，不再每仓维护 50–100 行兼容矩阵。
+3. **兼容性单点**：`perrylink-dsh-kit/data/compat.json`（engines + peer + CI 结果）生成；README 只嵌 badge，不再每仓维护 50–100 行兼容矩阵。
 4. **语言**：默认中文主 README + 英文摘要；只有 8–10 个旗舰仓保留完整英/西/葡/印译文。
 
 ## 量化目标

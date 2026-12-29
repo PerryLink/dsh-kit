@@ -1,6 +1,6 @@
 # Personal plugin market
 
-This directory is a **DSH plugin-market format 1** index generated from the dsh-kit roster. It only lists PerryLink's own packages; it is not an official or community marketplace and does not replace `install-all`.
+This directory is a **DSH plugin-market format 1** index generated from the perrylink-dsh-kit roster. It only lists PerryLink's own packages; it is not an official or community marketplace and does not replace `install-all`.
 
 - Index URL: <https://perrylink.github.io/dsh-kit/index.json>
 - Input: `plugins.txt` first, then family-only entries from `family.txt`

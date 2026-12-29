@@ -165,7 +165,7 @@ function parseRoster() {
   for (const spec of specs) if (!SPEC.test(spec)) throw new Error(`plugins.txt: "${spec}" is not a valid npm spec`)
   const duplicates = specs.filter((spec, i) => specs.indexOf(spec) !== i)
   if (duplicates.length) throw new Error(`plugins.txt lists duplicates: ${[...new Set(duplicates)].join(', ')}`)
-  return { specs, frozen, cohort: 'dsh-kit/plugins.txt' }
+  return { specs, frozen, cohort: 'perrylink-dsh-kit/plugins.txt' }
 }
 
 /** Audit-only cohort: a JSON array of names, or an object whose keys are names (e.g. a download cache). */
@@ -286,7 +286,7 @@ function loadDocument(path) {
   if (!existsSync(path)) {
     return {
       schema: 1,
-      cohort: 'dsh-kit/plugins.txt',
+      cohort: 'perrylink-dsh-kit/plugins.txt',
       endpoint: DEFAULT_ENDPOINT,
       unit: 'npm downloads per registry window; null = asked and not answered (never a zero)',
       windows: { week: 'last 7 complete UTC days', month: 'last 30 complete UTC days' },
@@ -328,7 +328,7 @@ async function main() {
   // reads `totals.month` can mistake one for a monthly reading.
   const windowSet = args.range ? [{ key: 'range', path: args.range }] : DEFAULT_WINDOWS
 
-  console.log(`dsh-kit npm download snapshot — ${date}`)
+  console.log(`perrylink-dsh-kit npm download snapshot — ${date}`)
   console.log(`cohort: ${cohort} — ${specs.length} specs${frozen.length ? ` (${frozen.length} frozen)` : ''}  sha256 ${sha256(specs.join('\n')).slice(0, 12)}…`)
 
   const packages = {}
