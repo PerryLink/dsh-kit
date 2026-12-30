@@ -117,6 +117,7 @@ dsh plugin --profile web add dsh-output-styles       # outputStyles equivalent
 - `dsh-security-pack` 从 npm 安装。
 - 版本跟随最新的 npm 发布；如果需要可复现性，请按插件锁定具体版本。
 - 已弃用名称不会被安装：`dsh-background-agents`、`dsh-session-pin` 与 `dsh-team-rooms`（宿主现已原生实现这三者），以及 `dsh-plugin-upgrade-015` 及其更早名称 `dsh-plugin-upgrade-rc1`（已被 `dsh-codemod` 取代，后者把每条走廊都装进一个包）。它们仍留在 npm 上，供已经安装过的人使用。
+- 运行时基线：适配 DeepSeek Harness `0.4.0-rc.1` 与 `0.4.1-alpha.1`（PTC 默认模式），Node `^24.22.3 || >=26.13.1`。
 - 许可证：Apache-2.0（与插件家族一致）。
 
 ## 个人插件索引
