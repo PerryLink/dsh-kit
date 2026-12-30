@@ -6294,6 +6294,39 @@
       },
       "versions": [
         {
+          "version": "0.2.27",
+          "publishTimestamp": 1798554635,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
+        {
+          "version": "0.2.26",
+          "publishTimestamp": 1798542390,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
+        {
+          "version": "0.2.25",
+          "publishTimestamp": 1798513744,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
+        {
           "version": "0.2.24",
           "publishTimestamp": 1798381375,
           "source": {
