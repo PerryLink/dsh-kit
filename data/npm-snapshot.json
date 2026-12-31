@@ -1,95 +1,189 @@
 {
-  "fetchedAt": "2026-12-15T12:03:19.142Z",
+  "fetchedAt": "2026-12-30T17:46:17.112Z",
   "registry": "https://registry.npmjs.org",
   "entries": {
-    "dsh-aqua-input-check": {
+    "dsh-advisory-feed": {
+      "exists": true,
+      "latest": "0.1.3",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-ab-stat": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-action-ledger": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-acp-a2a": {
+      "exists": true,
+      "latest": "0.1.0",
+      "deprecated": false,
+      "provenance": false,
+      "license": "Apache-2.0"
+    },
+    "dsh-agent-graft": {
+      "exists": true,
+      "latest": "0.2.0",
+      "deprecated": false,
+      "provenance": false,
+      "license": "Apache-2.0"
+    },
+    "dsh-ad-lint": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-academic-workbench": {
+      "exists": true,
+      "latest": "0.1.7",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-ap-three-way": {
       "exists": true,
       "latest": "0.2.17",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-auto-review": {
+    "dsh-api-lab": {
       "exists": true,
-      "latest": "0.15.13",
+      "latest": "0.2.0",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-ar-collection": {
+    "dsh-aqua-input-check": {
       "exists": true,
-      "latest": "0.2.3",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-audit-log": {
-      "exists": false,
-      "status": 404
-    },
-    "dsh-attendance-check": {
-      "exists": true,
-      "latest": "0.2.2",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-background-agents": {
-      "exists": true,
-      "latest": "0.10.3",
-      "deprecated": false,
-      "provenance": false,
-      "license": "Apache-2.0"
-    },
-    "dsh-bid-health-check": {
-      "exists": true,
-      "latest": "0.1.6",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-bankrec": {
-      "exists": true,
-      "latest": "0.2.2",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-bid-qual-check": {
-      "exists": true,
-      "latest": "0.2.15",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-archive-check": {
-      "exists": true,
-      "latest": "0.2.14",
+      "latest": "0.2.33",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
     "dsh-ar-aging": {
       "exists": true,
-      "latest": "0.2.3",
+      "latest": "0.2.18",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-family-catalog": {
+    "dsh-ar-collection": {
+      "exists": true,
+      "latest": "0.2.18",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-archive-check": {
+      "exists": true,
+      "latest": "0.2.29",
+      "deprecated": false,
+      "provenance": false,
+      "license": "Apache-2.0"
+    },
+    "dsh-artifact-bus": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-arb-mvp": {
+      "exists": true,
+      "latest": "0.1.3-mvp",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-attendance-check": {
+      "exists": true,
+      "latest": "0.2.17",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-score-index": {
       "exists": false,
       "status": 404
     },
-    "dsh-cert-mcp": {
+    "dsh-auto-review": {
       "exists": true,
-      "latest": "0.2.22",
+      "latest": "0.17.4",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-autotier": {
+    "dsh-audit-log": {
       "exists": true,
-      "latest": "0.2.31",
+      "latest": "0.3.7",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-bi-canvas": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-bankrec": {
+      "exists": true,
+      "latest": "0.2.16",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-bid-health-check": {
+      "exists": true,
+      "latest": "0.1.20",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-bid-ca-precheck": {
+      "exists": true,
+      "latest": "0.2.30",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-avbrief": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-browserbox": {
+      "exists": true,
+      "latest": "0.2.0",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-cal": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-biz-intel": {
+      "exists": true,
+      "latest": "0.1.2",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
@@ -98,419 +192,600 @@
       "exists": false,
       "status": 404
     },
-    "dsh-check-pack": {
-      "exists": true,
-      "latest": "0.2.14",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
     "dsh-canteen-retention-check": {
       "exists": true,
-      "latest": "0.2.5",
+      "latest": "0.2.19",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-bid-ca-precheck": {
+    "dsh-bill-audit": {
       "exists": true,
-      "latest": "0.2.16",
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-chartforge": {
+      "exists": true,
+      "latest": "0.1.3",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-bid-qual-check": {
+      "exists": true,
+      "latest": "0.2.29",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
     "dsh-checkpoint-rewind": {
       "exists": true,
-      "latest": "0.6.45",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-click": {
-      "exists": true,
-      "latest": "0.3.41",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-clinic": {
-      "exists": true,
-      "latest": "0.8.2",
-      "deprecated": false,
-      "provenance": false,
-      "license": "Apache-2.0"
-    },
-    "dsh-budget": {
-      "exists": true,
-      "latest": "0.4.35",
+      "latest": "0.6.53",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
     "dsh-cite-verify": {
       "exists": true,
-      "latest": "0.2.13",
+      "latest": "0.2.21",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-community-bench": {
+    "dsh-check-pack": {
       "exists": true,
-      "latest": "0.2.6",
+      "latest": "0.2.27",
+      "deprecated": false,
+      "provenance": false,
+      "license": "Apache-2.0"
+    },
+    "dsh-claude-move": {
+      "exists": true,
+      "latest": "0.4.36",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-click": {
+      "exists": true,
+      "latest": "0.3.48",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-claim-verify": {
+      "exists": true,
+      "latest": "0.1.27",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-clinic": {
+      "exists": true,
+      "latest": "0.9.3",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
     "dsh-codemod": {
       "exists": true,
-      "latest": "3.0.5",
+      "latest": "3.0.14",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-contract-renewal": {
+    "dsh-community-bench": {
       "exists": true,
-      "latest": "0.2.2",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-contract-stance": {
-      "exists": true,
-      "latest": "0.2.14",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-construction-doc-check": {
-      "exists": true,
-      "latest": "0.1.6",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-customs-doc-check": {
-      "exists": true,
-      "latest": "0.2.13",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-data-quality": {
-      "exists": true,
-      "latest": "0.3.36",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-dataset-card": {
-      "exists": true,
-      "latest": "0.1.12",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-decision-record": {
-      "exists": false,
-      "status": 404
-    },
-    "dsh-ap-three-way": {
-      "exists": true,
-      "latest": "0.2.3",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-demurrage-ledger": {
-      "exists": true,
-      "latest": "0.2.14",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-contract-suite": {
-      "exists": true,
-      "latest": "0.1.1",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-dida": {
-      "exists": true,
-      "latest": "0.2.13",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-docx-redline": {
-      "exists": true,
-      "latest": "0.2.2",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-doc-anchor": {
-      "exists": true,
-      "latest": "0.2.17",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-draw": {
-      "exists": true,
-      "latest": "0.2.36",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-drill-script-check": {
-      "exists": true,
-      "latest": "0.2.13",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-dmp": {
-      "exists": true,
-      "latest": "0.1.12",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-doublecheck": {
-      "exists": true,
-      "latest": "0.9.44",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-defend": {
-      "exists": true,
-      "latest": "0.4.3",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-einvoice": {
-      "exists": true,
-      "latest": "0.3.2",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-claude-move": {
-      "exists": true,
-      "latest": "0.4.27",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-emergency-plan": {
-      "exists": true,
-      "latest": "0.2.13",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-excel-reconcile": {
-      "exists": true,
-      "latest": "0.1.7",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-essay-rubric-check": {
-      "exists": true,
-      "latest": "0.2.13",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-export-ctl-check": {
-      "exists": true,
-      "latest": "0.2.16",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-famling": {
-      "exists": true,
-      "latest": "0.14.3",
-      "deprecated": false,
-      "provenance": false,
-      "license": "PolyForm-Noncommercial-1.0.0"
-    },
-    "dsh-fast": {
-      "exists": true,
-      "latest": "0.2.40",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-forecast-penalty": {
-      "exists": true,
-      "latest": "0.2.13",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-eia-guide-check": {
-      "exists": true,
-      "latest": "0.2.14",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-evidence-check": {
-      "exists": true,
-      "latest": "0.2.16",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-fin-statement": {
-      "exists": false,
-      "status": 404
-    },
-    "dsh-fmea-table-check": {
-      "exists": true,
-      "latest": "0.2.13",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-finops-suite": {
-      "exists": true,
-      "latest": "0.1.1",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-eval-pack": {
-      "exists": true,
-      "latest": "0.2.2",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-ghg": {
-      "exists": true,
-      "latest": "0.2.2",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-freight-audit": {
-      "exists": true,
-      "latest": "0.2.2",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-gongwen-flow-check": {
-      "exists": true,
-      "latest": "0.2.14",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-fund-research": {
-      "exists": true,
-      "latest": "0.5.13",
+      "latest": "0.2.11",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
     "dsh-composer-history": {
       "exists": true,
-      "latest": "0.8.30",
+      "latest": "0.8.36",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-github-bot": {
+    "dsh-construction-doc-check": {
       "exists": true,
-      "latest": "0.10.3",
+      "latest": "0.1.21",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "@perrylink/dsh-github": {
+    "dsh-contract-renewal": {
       "exists": true,
-      "latest": "0.7.37",
+      "latest": "0.2.17",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-hazchem-check": {
+    "dsh-contract-stance": {
+      "exists": true,
+      "latest": "0.2.28",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-cronkit": {
+      "exists": true,
+      "latest": "0.2.0",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-contract-suite": {
+      "exists": true,
+      "latest": "0.1.17",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-cua-industry-sop": {
+      "exists": true,
+      "latest": "0.2.9",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-customs-doc-check": {
+      "exists": true,
+      "latest": "0.2.28",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-customs-mcp": {
+      "exists": true,
+      "latest": "0.1.5",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-dataset-card": {
+      "exists": true,
+      "latest": "0.2.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-cut-edl": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-cv-screen": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-decision-record": {
+      "exists": true,
+      "latest": "0.1.13",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-data-quality": {
+      "exists": true,
+      "latest": "0.3.44",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-defend": {
+      "exists": true,
+      "latest": "0.5.6",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-doublecheck": {
+      "exists": true,
+      "latest": "0.10.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-deliverables": {
+      "exists": true,
+      "latest": "0.1.6",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-demurrage-ledger": {
+      "exists": true,
+      "latest": "0.2.28",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-desk-migrate": {
+      "exists": true,
+      "latest": "0.3.0",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-dida": {
+      "exists": true,
+      "latest": "0.2.20",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-dmp": {
+      "exists": true,
+      "latest": "0.1.19",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-docx-redline": {
       "exists": true,
       "latest": "0.2.16",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-hazplan-check": {
+    "dsh-doc-anchor": {
+      "exists": true,
+      "latest": "0.2.31",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-drill-script-check": {
+      "exists": true,
+      "latest": "0.2.26",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-ecom-recon": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-epub-desk": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-ecosystem-archive": {
+      "exists": false,
+      "status": 404
+    },
+    "dsh-ee-audit-evidence": {
+      "exists": true,
+      "latest": "0.1.3",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-eia-guide-check": {
+      "exists": true,
+      "latest": "0.2.28",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-einvoice": {
+      "exists": true,
+      "latest": "0.3.17",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-emergency-plan": {
+      "exists": true,
+      "latest": "0.2.27",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-enterprise-reference": {
+      "exists": false,
+      "status": 404
+    },
+    "dsh-essay-rubric-check": {
+      "exists": true,
+      "latest": "0.2.26",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-eval-pack": {
+      "exists": true,
+      "latest": "0.2.17",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-excel-reconcile": {
+      "exists": true,
+      "latest": "0.1.20",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-evidence-check": {
+      "exists": true,
+      "latest": "0.2.30",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-esign-track": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-expense-pack": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-export-ctl-check": {
+      "exists": true,
+      "latest": "0.2.29",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-famling": {
+      "exists": true,
+      "latest": "0.14.7",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-family-catalog": {
+      "exists": false,
+      "status": 404
+    },
+    "dsh-fast": {
+      "exists": true,
+      "latest": "0.2.45",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-fin-sources": {
+      "exists": true,
+      "latest": "0.1.6",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-fin-statement": {
+      "exists": true,
+      "latest": "0.2.7",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-finclose-workbench": {
+      "exists": true,
+      "latest": "0.1.6",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-fmea-table-check": {
+      "exists": true,
+      "latest": "0.2.26",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-finops-suite": {
+      "exists": true,
+      "latest": "0.2.11",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-forge-azure": {
+      "exists": true,
+      "latest": "0.1.7",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-forecast-penalty": {
+      "exists": true,
+      "latest": "0.2.28",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-forge-git": {
+      "exists": true,
+      "latest": "0.1.3",
+      "deprecated": false,
+      "provenance": false,
+      "license": "Apache-2.0"
+    },
+    "dsh-forge-bitbucket": {
+      "exists": true,
+      "latest": "0.1.7",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-forge-gitee": {
+      "exists": true,
+      "latest": "0.1.6",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-ghg": {
       "exists": true,
       "latest": "0.2.15",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-grant-cn": {
+    "dsh-freight-audit": {
       "exists": true,
-      "latest": "0.1.14",
+      "latest": "0.2.16",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-icd-rule-check": {
+    "dsh-fund-research": {
       "exists": true,
-      "latest": "0.2.15",
+      "latest": "0.6.6",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-hs-candidate": {
+    "dsh-gongwen-flow-check": {
       "exists": true,
-      "latest": "0.2.2",
+      "latest": "0.2.28",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-hs-classify": {
+    "dsh-github-bot": {
       "exists": true,
-      "latest": "0.2.15",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-ifc-qto": {
-      "exists": true,
-      "latest": "0.2.2",
+      "latest": "0.10.10",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
     "dsh-guard-plan-qc": {
       "exists": true,
-      "latest": "0.2.13",
+      "latest": "0.2.28",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-install-audit": {
-      "exists": false,
-      "status": 404
+    "dsh-grant-cn": {
+      "exists": true,
+      "latest": "0.2.8",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
     },
-    "dsh-install-ledger": {
-      "exists": false,
-      "status": 404
+    "dsh-hazchem-check": {
+      "exists": true,
+      "latest": "0.2.30",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
     },
-    "dsh-insurance-claim": {
-      "exists": false,
-      "status": 404
+    "dsh-hcb": {
+      "exists": true,
+      "latest": "0.16.3",
+      "deprecated": false,
+      "provenance": true,
+      "license": "MIT"
+    },
+    "dsh-hazplan-check": {
+      "exists": true,
+      "latest": "0.2.28",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-hcb-runtime-matrix": {
+      "exists": true,
+      "latest": "0.1.5",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-health-vault": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-home-docs": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-hs-candidate": {
+      "exists": true,
+      "latest": "0.2.16",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
     },
     "dsh-gongwen-word-check": {
+      "exists": true,
+      "latest": "0.3.12",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-hidden-risk-map": {
+      "exists": true,
+      "latest": "0.2.28",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-hitl-form": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-hs-classify": {
+      "exists": true,
+      "latest": "0.2.29",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-iac": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-icd-rule-check": {
+      "exists": true,
+      "latest": "0.2.30",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-image-integrity": {
+      "exists": true,
+      "latest": "0.1.20",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-ifc-qto": {
       "exists": true,
       "latest": "0.2.15",
       "deprecated": false,
@@ -519,147 +794,252 @@
     },
     "dsh-import-customs-check": {
       "exists": true,
-      "latest": "0.2.2",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-invoice-ledger": {
-      "exists": true,
-      "latest": "0.1.8",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-hidden-risk-map": {
-      "exists": true,
-      "latest": "0.2.13",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-irb": {
-      "exists": true,
-      "latest": "0.1.12",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-image-integrity": {
-      "exists": true,
-      "latest": "0.1.13",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-learning-gap-check": {
-      "exists": true,
-      "latest": "0.2.13",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-legal-clause": {
-      "exists": true,
-      "latest": "0.2.3",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-lc-doc-check": {
-      "exists": true,
-      "latest": "0.2.14",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-lawcite-adapter": {
-      "exists": true,
-      "latest": "0.2.15",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-laya": {
-      "exists": true,
-      "latest": "0.1.20",
+      "latest": "0.2.17",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
     "dsh-industry-research": {
       "exists": true,
-      "latest": "0.3.35",
+      "latest": "0.3.46",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-locator": {
+    "dsh-ingest": {
       "exists": true,
-      "latest": "0.22.3",
+      "latest": "0.1.2",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-lsp-actions": {
+    "dsh-install-audit": {
       "exists": true,
-      "latest": "0.5.33",
+      "latest": "0.1.13",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-install-ledger": {
+      "exists": true,
+      "latest": "0.1.13",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-insurance-claim": {
+      "exists": true,
+      "latest": "0.1.5",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-intelligence-workbench": {
+      "exists": true,
+      "latest": "0.1.6",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-ir": {
+      "exists": true,
+      "latest": "0.2.3",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-invoice-ledger": {
+      "exists": true,
+      "latest": "0.1.21",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-irb": {
+      "exists": true,
+      "latest": "0.1.19",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-keyseam": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-issues": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-laya": {
+      "exists": true,
+      "latest": "0.1.26",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
     "dsh-labor-contract": {
       "exists": true,
-      "latest": "0.2.2",
+      "latest": "0.2.16",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-lit-watch": {
+    "dsh-lawcite-adapter": {
       "exists": true,
-      "latest": "0.1.13",
+      "latest": "0.2.30",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-mcp-panel": {
+    "dsh-library": {
       "exists": true,
-      "latest": "0.6.46",
+      "latest": "0.4.14",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-lc-doc-check": {
+      "exists": true,
+      "latest": "0.2.27",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-learning-gap-check": {
+      "exists": true,
+      "latest": "0.2.26",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-legal-clause": {
+      "exists": true,
+      "latest": "0.3.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-legal-intake": {
+      "exists": true,
+      "latest": "0.2.17",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-lit-harvest": {
+      "exists": true,
+      "latest": "0.1.18",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-mailgate": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-liuyuyuan": {
+      "exists": true,
+      "latest": "0.0.1",
+      "deprecated": false,
+      "provenance": false,
+      "license": "MIT"
+    },
+    "dsh-local-ai": {
+      "exists": true,
+      "latest": "0.2.48",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-locator": {
+      "exists": true,
+      "latest": "0.24.10",
+      "deprecated": false,
+      "provenance": false,
+      "license": "Apache-2.0"
+    },
+    "dsh-lsp-actions": {
+      "exists": true,
+      "latest": "0.6.0",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
     "dsh-manuscript-check": {
       "exists": true,
-      "latest": "0.1.13",
+      "latest": "0.1.20",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-memento": {
+    "dsh-lit-watch": {
       "exists": true,
-      "latest": "0.5.43",
+      "latest": "0.1.20",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
     "dsh-mask": {
       "exists": true,
-      "latest": "0.2.37",
+      "latest": "0.3.4",
       "deprecated": false,
       "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-medrec-qc": {
+      "exists": true,
+      "latest": "0.2.30",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-mcp-extras": {
+      "exists": true,
+      "latest": "0.1.6",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-mcp-iframe": {
+      "exists": true,
+      "latest": "0.1.0",
+      "deprecated": false,
+      "provenance": false,
+      "license": "Apache-2.0"
+    },
+    "dsh-mcp-panel": {
+      "exists": true,
+      "latest": "0.8.0",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-memento": {
+      "exists": true,
+      "latest": "0.6.9",
+      "deprecated": false,
+      "provenance": false,
       "license": "Apache-2.0"
     },
     "dsh-meta-analysis": {
       "exists": true,
-      "latest": "0.1.15",
+      "latest": "0.1.23",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-local-ai": {
+    "dsh-notebook-capture": {
       "exists": true,
-      "latest": "0.2.41",
+      "latest": "0.1.20",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
@@ -668,65 +1048,58 @@
       "exists": false,
       "status": 404
     },
-    "dsh-lit-harvest": {
-      "exists": true,
-      "latest": "0.1.11",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-legal-intake": {
-      "exists": true,
-      "latest": "0.2.2",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-medrec-qc": {
-      "exists": true,
-      "latest": "0.2.16",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-nsfc-form-check": {
-      "exists": true,
-      "latest": "0.2.15",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
     "dsh-nurse-record-check": {
       "exists": true,
-      "latest": "0.2.16",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-notebook-capture": {
-      "exists": true,
-      "latest": "0.1.13",
+      "latest": "0.2.29",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
     "dsh-observe": {
       "exists": true,
-      "latest": "0.2.39",
+      "latest": "0.3.0",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-output-styles": {
+    "dsh-ops-pilot": {
       "exists": true,
-      "latest": "0.8.12",
+      "latest": "0.1.2",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
+    },
+    "dsh-nsfc-form-check": {
+      "exists": true,
+      "latest": "0.2.27",
+      "deprecated": false,
+      "provenance": false,
+      "license": "Apache-2.0"
+    },
+    "dsh-officegen": {
+      "exists": true,
+      "latest": "0.1.3",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-origin-rvc-check": {
+      "exists": true,
+      "latest": "0.2.29",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-os": {
+      "exists": true,
+      "latest": "0.0.1",
+      "deprecated": false,
+      "provenance": false,
+      "license": "MIT"
     },
     "dsh-ota-review-check": {
       "exists": true,
-      "latest": "0.2.15",
+      "latest": "0.2.28",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
@@ -735,90 +1108,135 @@
       "exists": false,
       "status": 404
     },
-    "dsh-library": {
+    "dsh-output-styles": {
       "exists": true,
-      "latest": "0.4.7",
+      "latest": "0.8.18",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-origin-rvc-check": {
+    "dsh-pan-bridge": {
       "exists": true,
-      "latest": "0.2.14",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-param-repair": {
-      "exists": true,
-      "latest": "1.0.12",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-permit-report-check": {
-      "exists": true,
-      "latest": "0.2.15",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-permission-rules": {
-      "exists": true,
-      "latest": "0.8.17",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-pipeline-check": {
-      "exists": true,
-      "latest": "0.2.12",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-pim-lint": {
-      "exists": true,
-      "latest": "0.2.2",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-personal-directive": {
-      "exists": true,
-      "latest": "0.2.14",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-phone-inbox": {
-      "exists": true,
-      "latest": "0.1.16",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-plugin-ci": {
-      "exists": false,
-      "status": 404
-    },
-    "dsh-pdf-table": {
-      "exists": true,
-      "latest": "0.2.2",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-plugin-guide": {
-      "exists": true,
-      "latest": "0.5.12",
+      "latest": "0.1.2",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
     "dsh-paper-doc-adapter": {
       "exists": true,
-      "latest": "0.2.13",
+      "latest": "0.2.26",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-param-repair": {
+      "exists": true,
+      "latest": "1.0.19",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-patent-fto": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-payroll-audit": {
+      "exists": true,
+      "latest": "0.1.19",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-pdf-table": {
+      "exists": true,
+      "latest": "0.2.18",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-permit-report-check": {
+      "exists": true,
+      "latest": "0.2.30",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-permission-rules": {
+      "exists": true,
+      "latest": "0.11.0",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-phone-inbox": {
+      "exists": true,
+      "latest": "0.1.22",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-pim-lint": {
+      "exists": true,
+      "latest": "0.2.17",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-pipeline-check": {
+      "exists": true,
+      "latest": "0.2.25",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-pkm": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-pleading-draft": {
+      "exists": true,
+      "latest": "0.2.27",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-plugin-ci": {
+      "exists": true,
+      "latest": "0.2.3",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-plugin-dev": {
+      "exists": true,
+      "latest": "0.3.18",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-phocinae": {
+      "exists": true,
+      "latest": "0.2.23",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-plugin-devtools": {
+      "exists": true,
+      "latest": "0.2.1",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-plugin-guide": {
+      "exists": true,
+      "latest": "0.6.14",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
@@ -830,136 +1248,184 @@
       "provenance": false,
       "license": "MIT"
     },
-    "dsh-plugin-dev": {
+    "dsh-plugin-ready": {
       "exists": true,
-      "latest": "0.3.1",
+      "latest": "0.2.10",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "@perrylink/dsh-plugin-certification": {
-      "exists": false,
-      "status": 404
-    },
-    "dsh-pleading-draft": {
+    "dsh-plugin-spec": {
       "exists": true,
-      "latest": "0.2.14",
+      "latest": "0.1.10",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-plugin-upgrade-015": {
+    "dsh-pod-brief": {
       "exists": true,
       "latest": "0.1.2",
-      "deprecated": false,
-      "provenance": false,
-      "license": "Apache-2.0"
-    },
-    "dsh-power-loss-split": {
-      "exists": true,
-      "latest": "0.3.2",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
     "dsh-plugin-tools": {
       "exists": true,
-      "latest": "0.2.2",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-power-ticket-check": {
-      "exists": true,
-      "latest": "0.2.13",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-plugin-upgrade-016": {
-      "exists": false,
-      "status": 404
-    },
-    "dsh-ppap-check": {
-      "exists": true,
-      "latest": "0.2.13",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-progress-payment": {
-      "exists": true,
-      "latest": "0.2.2",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-phocinae": {
-      "exists": true,
-      "latest": "0.2.7",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-protest-deadline": {
-      "exists": true,
-      "latest": "0.2.14",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-provider-params": {
-      "exists": true,
-      "latest": "0.2.2",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-primer": {
-      "exists": true,
-      "latest": "0.4.8",
+      "latest": "0.2.19",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
     "dsh-policy-brief-draft": {
       "exists": true,
-      "latest": "0.2.14",
+      "latest": "0.2.28",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-plugin-start": {
+      "exists": true,
+      "latest": "0.2.13",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
     "dsh-policy-ledger": {
       "exists": true,
-      "latest": "0.3.2",
+      "latest": "0.3.15",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-power-loss-split": {
+      "exists": true,
+      "latest": "0.3.15",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-policylens": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-power-ticket-check": {
+      "exists": true,
+      "latest": "0.2.26",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-ppap-check": {
+      "exists": true,
+      "latest": "0.2.27",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-prd-proto": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-primer": {
+      "exists": true,
+      "latest": "0.6.4",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-progress-payment": {
+      "exists": true,
+      "latest": "0.2.16",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-provider-params": {
+      "exists": true,
+      "latest": "0.2.17",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-protest-deadline": {
+      "exists": true,
+      "latest": "0.2.28",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-psb": {
+      "exists": true,
+      "latest": "0.1.3",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-qms-capa": {
+      "exists": true,
+      "latest": "0.2.15",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-quiz-forge": {
+      "exists": true,
+      "latest": "0.1.2",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
     "dsh-railway-window": {
       "exists": true,
-      "latest": "0.2.12",
+      "latest": "0.2.26",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
     "dsh-reach": {
       "exists": true,
-      "latest": "0.1.34",
+      "latest": "0.3.0",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-repair-order-qc": {
+    "dsh-read-inbox": {
       "exists": true,
-      "latest": "0.2.14",
+      "latest": "0.1.2",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-research-report": {
+    "dsh-read-vocab": {
       "exists": true,
-      "latest": "0.4.14",
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-readiness-kit": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-realty-calc": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-repro-audit": {
+      "exists": true,
+      "latest": "0.1.22",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
@@ -968,107 +1434,376 @@
       "exists": false,
       "status": 404
     },
-    "dsh-repro-audit": {
+    "dsh-repair-order-qc": {
       "exists": true,
-      "latest": "0.1.15",
+      "latest": "0.2.28",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
     "dsh-research-core": {
       "exists": true,
-      "latest": "0.1.20",
-      "deprecated": false,
-      "provenance": false,
-      "license": "Apache-2.0"
-    },
-    "dsh-qms-capa": {
-      "exists": true,
-      "latest": "0.2.2",
+      "latest": "0.1.24",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-research-skills": {
+    "dsh-research-pack": {
       "exists": true,
-      "latest": "0.1.11",
+      "latest": "0.1.31",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
-    },
-    "dsh-review-lenses": {
-      "exists": false,
-      "status": 404
     },
     "dsh-rep-mcp": {
-      "exists": true,
-      "latest": "0.1.0",
-      "deprecated": false,
-      "provenance": false,
-      "license": "Apache-2.0"
-    },
-    "dsh-retraction-watch": {
       "exists": true,
       "latest": "0.1.12",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-review-reply-check": {
+    "dsh-research-report": {
       "exists": true,
-      "latest": "0.2.12",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-rulefile-check": {
-      "exists": true,
-      "latest": "0.2.12",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-rfq-compare": {
-      "exists": true,
-      "latest": "0.2.2",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-review-inbox": {
-      "exists": false,
-      "status": 404
-    },
-    "dsh-safety-brief-check": {
-      "exists": true,
-      "latest": "0.2.13",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-sanctions": {
-      "exists": false,
-      "status": 404
-    },
-    "dsh-safety-ledger-check": {
-      "exists": true,
-      "latest": "0.1.5",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-score": {
-      "exists": true,
-      "latest": "0.2.38",
+      "latest": "0.5.10",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
     "dsh-response-letter": {
       "exists": true,
-      "latest": "0.1.12",
+      "latest": "0.1.19",
       "deprecated": false,
       "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-research-skills": {
+      "exists": true,
+      "latest": "0.1.17",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-review-inbox": {
+      "exists": true,
+      "latest": "0.2.5",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-retraction-watch": {
+      "exists": true,
+      "latest": "0.1.19",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-review-lenses": {
+      "exists": true,
+      "latest": "0.2.3",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-review-miner": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-review-reply-check": {
+      "exists": true,
+      "latest": "0.2.26",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-rfq-compare": {
+      "exists": true,
+      "latest": "0.2.16",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-rulefile-check": {
+      "exists": true,
+      "latest": "0.2.26",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-safety-ledger-check": {
+      "exists": true,
+      "latest": "0.1.18",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-rulepacks": {
+      "exists": false,
+      "status": 404
+    },
+    "dsh-safety-brief-check": {
+      "exists": true,
+      "latest": "0.2.26",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-sanctions": {
+      "exists": true,
+      "latest": "0.1.5",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-scaffold": {
+      "exists": true,
+      "latest": "0.2.11",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-sbom": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-score": {
+      "exists": true,
+      "latest": "0.2.44",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-settlement-docs": {
+      "exists": true,
+      "latest": "0.2.16",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-sherlock": {
+      "exists": true,
+      "latest": "0.5.15",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-session-sync": {
+      "exists": true,
+      "latest": "0.4.4",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-site-log-check": {
+      "exists": true,
+      "latest": "0.3.17",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-security-pack-workspace": {
+      "exists": false,
+      "status": 404
+    },
+    "dsh-skill-graft": {
+      "exists": true,
+      "latest": "0.2.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-sku-prep": {
+      "exists": true,
+      "latest": "0.1.3",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-soe-decision-check": {
+      "exists": true,
+      "latest": "0.2.31",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-solo-crm": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-sop-sync-check": {
+      "exists": true,
+      "latest": "0.2.25",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-source-cnki": {
+      "exists": true,
+      "latest": "0.1.19",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-spc-gbt-adapter": {
+      "exists": true,
+      "latest": "0.2.26",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-soilwater-check": {
+      "exists": true,
+      "latest": "0.2.25",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-sqlbox": {
+      "exists": true,
+      "latest": "0.1.3",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-sr-ledger": {
+      "exists": true,
+      "latest": "0.2.19",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-standards": {
+      "exists": true,
+      "latest": "1.9.5",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-store-replenish": {
+      "exists": true,
+      "latest": "0.2.16",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-statcheck": {
+      "exists": true,
+      "latest": "0.1.19",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-std-diff": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-table-ingest": {
+      "exists": true,
+      "latest": "0.2.20",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-tender-extract": {
+      "exists": true,
+      "latest": "0.2.29",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-tender-matrix": {
+      "exists": true,
+      "latest": "0.2.32",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-talk": {
+      "exists": true,
+      "latest": "0.3.46",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-tender-requirements": {
+      "exists": true,
+      "latest": "0.2.21",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-test-drive": {
+      "exists": true,
+      "latest": "0.3.43",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-translate": {
+      "exists": true,
+      "latest": "0.4.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-test-harness": {
+      "exists": true,
+      "latest": "0.1.19",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-trip-kit": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-warranty-calc": {
+      "exists": true,
+      "latest": "0.2.27",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-travel-recon": {
+      "exists": true,
+      "latest": "0.2.16",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-yuque-sync": {
+      "exists": true,
+      "latest": "0.1.2",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-zotero-bridge": {
+      "exists": true,
+      "latest": "0.1.19",
+      "deprecated": false,
+      "provenance": true,
+      "license": "Apache-2.0"
+    },
+    "dsh-background-agents": {
+      "exists": true,
+      "latest": "0.10.3",
+      "deprecated": true,
+      "provenance": false,
       "license": "Apache-2.0"
     },
     "dsh-session-pin": {
@@ -1078,136 +1813,16 @@
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-settlement-docs": {
+    "dsh-draw": {
       "exists": true,
-      "latest": "0.2.2",
+      "latest": "0.2.40",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-skill-pack-security": {
-      "exists": false,
-      "status": 404
-    },
-    "dsh-session-sync": {
+    "dsh-budget": {
       "exists": true,
-      "latest": "0.3.19",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-security-pack-workspace": {
-      "exists": false,
-      "status": 404
-    },
-    "dsh-scaffold": {
-      "exists": true,
-      "latest": "0.2.6",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-site-log-check": {
-      "exists": true,
-      "latest": "0.3.4",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-sop-sync-check": {
-      "exists": true,
-      "latest": "0.2.12",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-soe-decision-check": {
-      "exists": true,
-      "latest": "0.2.18",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-soilwater-check": {
-      "exists": true,
-      "latest": "0.2.12",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-source-cnki": {
-      "exists": true,
-      "latest": "0.1.12",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-store-replenish": {
-      "exists": true,
-      "latest": "0.2.2",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-spc-gbt-adapter": {
-      "exists": true,
-      "latest": "0.2.12",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-table-ingest": {
-      "exists": true,
-      "latest": "0.2.6",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-sherlock": {
-      "exists": true,
-      "latest": "0.5.9",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0 AND MIT"
-    },
-    "dsh-sr-ledger": {
-      "exists": true,
-      "latest": "0.2.12",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-statcheck": {
-      "exists": true,
-      "latest": "0.1.12",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-talk": {
-      "exists": true,
-      "latest": "0.3.40",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-tender-extract": {
-      "exists": true,
-      "latest": "0.2.15",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-translate": {
-      "exists": true,
-      "latest": "0.3.17",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-tender-requirements": {
-      "exists": true,
-      "latest": "0.2.7",
+      "latest": "0.4.41",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
@@ -1215,76 +1830,20 @@
     "dsh-team-rooms": {
       "exists": true,
       "latest": "1.0.9",
-      "deprecated": false,
+      "deprecated": true,
       "provenance": false,
       "license": "Apache-2.0"
     },
-    "dsh-test-drive": {
+    "dsh-autotier": {
       "exists": true,
-      "latest": "0.3.37",
+      "latest": "0.3.1",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"
     },
-    "dsh-warranty-calc": {
+    "dsh-cert-mcp": {
       "exists": true,
-      "latest": "0.2.14",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-tender-matrix": {
-      "exists": true,
-      "latest": "0.2.18",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-travel-recon": {
-      "exists": true,
-      "latest": "0.2.2",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-wechat": {
-      "exists": true,
-      "latest": "0.17.2",
-      "deprecated": false,
-      "provenance": true,
-      "license": "MIT"
-    },
-    "dsh-zotero-bridge": {
-      "exists": true,
-      "latest": "0.1.11",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-payroll-audit": {
-      "exists": true,
-      "latest": "0.1.6",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-claim-verify": {
-      "exists": true,
-      "latest": "0.1.23",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-test-harness": {
-      "exists": true,
-      "latest": "0.1.14",
-      "deprecated": false,
-      "provenance": true,
-      "license": "Apache-2.0"
-    },
-    "dsh-research-pack": {
-      "exists": true,
-      "latest": "0.1.27",
+      "latest": "0.2.27",
       "deprecated": false,
       "provenance": true,
       "license": "Apache-2.0"

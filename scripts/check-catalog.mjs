@@ -1,5 +1,7 @@
 import { readFileSync } from 'node:fs'
-const ROOT='/mnt/d/Projects/dsh/plugins'
+import { dirname, resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..')
 const catalog=JSON.parse(readFileSync(ROOT+'/perrylink-dsh-kit/data/catalog.json','utf8'))
 const errors=[]
 if(catalog.schema!=='dsh-catalog/1') errors.push('schema')

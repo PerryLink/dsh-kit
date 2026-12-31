@@ -138,8 +138,9 @@ async function fetchNpm(names) {
 // scan checkouts
 const repos = [];
 const seen = new Set();
+const EXCLUDED_DIRS = new Set(['dsh-research-hub', 'dsh-plugin-devtools-archive']);
 for (const entry of readdirSync(WORKSPACE, { withFileTypes: true })) {
-  if (!entry.isDirectory() || entry.name.startsWith('.')) continue;
+  if (!entry.isDirectory() || entry.name.startsWith('.') || EXCLUDED_DIRS.has(entry.name)) continue;
   const abs = join(WORKSPACE, entry.name);
   if (!exists(join(abs, '.git'))) continue;
   const pkgPath = join(abs, 'package.json');
